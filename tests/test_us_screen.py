@@ -97,20 +97,53 @@ def test_dropped_names_are_the_ones_missing_today():
 
 
 def test_home_page_groups_studies_and_links_the_private_playbook():
+    catalog = {
+        "updated": "2026-11-25",
+        "folders": [
+            {
+                "id": "event-studies",
+                "name": "Event Studies",
+                "description": "Forward-return studies.",
+                "items": [
+                    {
+                        "id": "crash-rebound-double-fade",
+                        "title": "Crash → rebound → double fade",
+                        "summary": "Crash, rip, then two down days",
+                        "tags": ["crash"],
+                        "href": "reports/crash-rebound-double-fade.html",
+                    }
+                ],
+            },
+            {
+                "id": "hk-dividend",
+                "name": "HK Dividend Equity",
+                "description": "High-yield Hong Kong names.",
+                "items": [
+                    {
+                        "id": "ndx-rally-below-ma50",
+                        "title": "NDX +3% Rally Below MA50",
+                        "summary": "Forward returns after that rally.",
+                        "tags": ["NDX"],
+                        "href": None,
+                    }
+                ],
+            },
+        ],
+    }
     page = build_site.index_html("2026-11-20", {
         "session": "2026-12-19",
         "generated_at_hkt": "2026-12-20T06:42:00+08:00",
         "previous_session": "2026-12-18",
         "counts": {"after_rs80_final": 42},
         "names": [{"rs": 90, "dv": 30_000_000, "new80": True}, {"rs": 70, "dv": 30_000_000, "new80": True}],
-    })
+    }, catalog)
     assert page.count("crash-rebound-double-fade.html") == 1
     assert "The Futu screener is not here" not in page
+    assert 'href="library.html"' not in page
     assert "Daily workflow" in page
     assert "Daily US screener" in page
     assert "42 names" in page
     assert "1 new" in page
-    assert "Research library" in page
     assert "Momentum Trading Knowledge Base" in page
     assert build_site.KNOWLEDGE_BASE_URL in page
     assert 'target="_blank"' in page
@@ -118,9 +151,68 @@ def test_home_page_groups_studies_and_links_the_private_playbook():
     assert "Private" in page
     assert "apple-mobile-web-app-capable" in page
     assert "apple-mobile-web-app-title" in page
+    assert 'rel="manifest"' in page
     assert "Tight breakout journal" in page
-    assert page.index("Daily US screener") < page.index("Research library")
-    assert page.index("Research library") < page.index("crash-rebound-double-fade.html")
+    assert "HK Dividend Equity" in page
+    assert "<details" in page
+    assert "No phone page" in page
+    assert page.index("Daily US screener") < page.index("Momentum Trading Knowledge Base")
+    assert page.index("Momentum Trading Knowledge Base") < page.index("crash-rebound-double-fade.html")
+    assert page.index("Daily workflow") < page.index('id="research"')
+
+
+def test_home_page_without_a_catalog_still_lists_featured_studies():
+    page = build_site.index_html("2026-11-20", None, {"folders": []})
+    assert "Daily workflow" in page
+    assert "crash-rebound-double-fade.html" in page
+    assert 'href="library.html"' not in page
+    assert "Momentum Trading Knowledge Base" in page
+
+
+def test_library_parse_keeps_report_links_and_desk_notes():
+    sample = """
+    <button type="button" class="folder" data-folder="soxx"><span class="folder-name">SOXX / Semiconductors</span></button>
+    <article class="card" data-folder="soxx" data-id="soxx-gap-fill">
+      <h2><a href="output/reports/soxx-gap-fill.html">SOXX Range Gap Fill</a></h2>
+      <p class="summary">Gap fills over the last 100 sessions.</p>
+      <span class="tag">SOXX</span>
+      <a href="soxx_gap_fill.csv">CSV</a>
+    </article>
+    <article class="card" data-folder="macros" data-id="jpy-carry">
+      <h2>JPY Carry / JGB Yields vs Equities</h2>
+      <p class="summary">Carry shocks versus equity returns.</p>
+      <a href="jpy_carry_equity_summary.csv">Summary CSV</a>
+    </article>
+    <script>const folderMeta = {"soxx": {"name": "SOXX / Semiconductors", "description": "Gap studies."}, "macros": {"name": "Macro Overlays", "description": "Cross-asset studies."}};</script>
+    """
+    catalog = build_site.parse_library(sample)
+    by_id = {item["id"]: item for folder in catalog["folders"] for item in folder["items"]}
+    assert by_id["soxx-gap-fill"]["href"] == "reports/soxx-gap-fill.html"
+    assert by_id["soxx-gap-fill"]["tags"] == ["SOXX"]
+    assert by_id["jpy-carry"]["href"] is None
+    assert [folder["id"] for folder in catalog["folders"]] == ["soxx", "macros"]
+
+
+def test_saved_catalog_covers_the_phone_reports():
+    catalog = build_site.load_catalog()
+    items = [item for folder in catalog["folders"] for item in folder["items"]]
+    assert len(items) >= 61
+    hrefs = {item["href"] for item in items if item.get("href")}
+    reports = {f"reports/{path.name}" for path in (build_site.SITE / "reports").glob("*.html")}
+    assert reports <= hrefs
+    assert any(item["id"] == "hk-dividend-pack" for item in items)
+    assert any(item["id"] == "0941-china-mobile-dividend" for item in items)
+    assert any(item["href"] is None and item["summary"] for item in items)
+
+
+def test_library_redirect_and_report_back_links():
+    page = build_site.library_redirect_html()
+    assert 'url=./' in page
+    assert 'href="./"' in page
+    retargeted = build_site.retarget_library_links('<a href="../library.html">← Analysis library</a>')
+    assert 'href="../index.html#research"' in retargeted
+    assert "← Home" in retargeted
+    assert "library.html" not in retargeted
 
 
 def test_screener_page_embeds_filters_and_market_context():

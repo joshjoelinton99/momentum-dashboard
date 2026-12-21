@@ -4,4 +4,5 @@ __pycache__/
 output/
 data/cache/
 data/history/
+data/screener/cache/
 .DS_Store

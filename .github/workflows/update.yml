@@ -10,7 +10,7 @@ on:
     - cron: "30 22 * * 1-5"
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -20,8 +20,9 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name != 'push' || !contains(github.event.head_commit.message || '', '[skip ci]')
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,15 +31,37 @@ jobs:
           cache: pip
       - name: Install
         run: pip install -r requirements.txt
-      - name: Refresh the books
+      - name: Cache screener prices
+        if: github.event_name != 'push'
+        uses: actions/cache@v4
+        with:
+          path: data/screener/cache
+          key: us-screener-prices-${{ github.run_id }}
+          restore-keys: |
+            us-screener-prices-
+      - name: Refresh the books and the US screen
         if: github.event_name != 'push'
         run: |
+          python us_daily_screen.py --workers 8
           python momentum_pullback.py --start 2018-01-01 --side long --skip-months none --no-dashboard
           python momentum_pullback.py --start 2018-01-01 --side short --skip-months none --no-dashboard
           python build_site.py
-      - uses: actions/upload-pages-artifact@v3
+      - name: Publish the site
+        uses: actions/upload-pages-artifact@v3
         with:
           path: site
+      - name: Save the screener snapshot
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/screener/latest.json data/screener/shortlist.csv data/screener/history site/screener.html site/index.html site/favicon.svg site/icon-180.png site/icon-512.png site/manifest.webmanifest
+          if git diff --staged --quiet; then
+            echo "No screener changes to commit"
+            exit 0
+          fi
+          git commit -m "Update daily US screener [skip ci]"
+          git push
 
   deploy:
     needs: build

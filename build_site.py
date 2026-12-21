@@ -31,11 +31,21 @@ KNOWLEDGE_BASE_URL = (
     "d63eac9c-84af-4f2c-9f01-c7839e6028ca"
 )
 
+CATALOG_PATH = ROOT / "data" / "research_catalog.json"
+HOME_PAGE_NOTE = "Long and short books, the daily US screener, and the research pages are on the home page."
+PUBLISHED_PAGES = {
+    "breakout_dashboard.html",
+    "breadth.html",
+    "short.html",
+    "long.html",
+    "screener.html",
+}
+
 MOMENTUM_LINKS = {
     "market_breadth_dashboard.html": "breadth.html",
     "momentum_long.html": "long.html",
     "momentum_pullback.html": "short.html",
-    "analysis_library.html": "library.html",
+    "analysis_library.html": "index.html#research",
 }
 
 NAV_ITEMS = (
@@ -44,7 +54,6 @@ NAV_ITEMS = (
     ("breadth.html", "Breadth"),
     ("long.html", "Long"),
     ("short.html", "Short"),
-    ("library.html", "Research"),
 )
 
 FEATURED = (
@@ -112,7 +121,11 @@ def breadth_for_phone(text: str) -> str:
     text = text.replace(" The Futu screener is not on this page.", "")
     text = text.replace(
         "Long and short books, and the rest of the research, are on the home page. The Futu screener stays on the computer.",
+        HOME_PAGE_NOTE,
+    )
+    text = text.replace(
         "Long and short books, the daily US screener, and the research library are on the home page.",
+        HOME_PAGE_NOTE,
     )
     return text
 
@@ -177,6 +190,255 @@ def new_names(payload: dict | None) -> int:
     return sum(1 for row in payload.get("names") or [] if row.get("new80") and (row.get("rs") or 0) >= 80)
 
 
+def _plain(fragment: str) -> str:
+    text = re.sub(r"<[^>]+>", "", fragment)
+    for _ in range(3):
+        unescaped = html.unescape(text)
+        if unescaped == text:
+            break
+        text = unescaped
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def normalize_href(href: str) -> str:
+    href = html.unescape(href).strip()
+    if href.startswith("./"):
+        href = href[2:]
+    if href.startswith("output/reports/"):
+        href = "reports/" + href[len("output/reports/") :]
+    elif href.startswith("output/"):
+        href = href[len("output/") :]
+    swaps = {
+        "market_breadth_dashboard.html": "breadth.html",
+        "momentum_pullback.html": "short.html",
+        "momentum_long.html": "long.html",
+    }
+    return swaps.get(href, href)
+
+
+def published_href(href: str) -> str | None:
+    href = normalize_href(href).split("#", 1)[0].split("?", 1)[0]
+    if href.startswith("reports/") and href.endswith(".html") and ".." not in href:
+        return href
+    if href in PUBLISHED_PAGES:
+        return href
+    return None
+
+
+def parse_library(text: str) -> dict:
+    """Turn the Futu analysis library into folder groups for the home page."""
+    text = drop_local_files(text)
+    updated = ""
+    stamp = re.search(r"Updated ([0-9]{4}-[0-9]{2}-[0-9]{2})", text)
+    if stamp:
+        updated = stamp.group(1)
+    meta: dict = {}
+    meta_match = re.search(r"const folderMeta = (\{.*?\});", text)
+    if meta_match:
+        try:
+            loaded = json.loads(meta_match.group(1))
+        except json.JSONDecodeError:
+            loaded = {}
+        if isinstance(loaded, dict):
+            meta = loaded
+    names = {
+        fid: _plain(name)
+        for fid, name in re.findall(r'data-folder="([^"]+)"><span class="folder-name">([^<]*)</span>', text)
+    }
+    order: list[str] = []
+    for fid in re.findall(r'<button[^>]*data-folder="([^"]+)"', text):
+        if fid.startswith("__") or fid in order:
+            continue
+        order.append(fid)
+    grouped: dict[str, list[dict]] = {fid: [] for fid in order}
+    article_re = re.compile(
+        r'<article class="card" data-folder="(?P<folder>[^"]+)" data-id="(?P<id>[^"]+)"(?P<body>[\s\S]*?)</article>'
+    )
+    for match in article_re.finditer(text):
+        body = match.group("body")
+        title_match = re.search(r"<h2>([\s\S]*?)</h2>", body)
+        summary_match = re.search(r'<p class="summary">([\s\S]*?)</p>', body)
+        title = _plain(title_match.group(1)) if title_match else match.group("id")
+        summary = _plain(summary_match.group(1)) if summary_match else ""
+        tags = [_plain(tag) for tag in re.findall(r'<span class="tag">([\s\S]*?)</span>', body)]
+        href = None
+        for raw in re.findall(r'<a[^>]+href="([^"]+)"', body):
+            href = published_href(raw)
+            if href:
+                break
+        item = {"id": match.group("id"), "title": title, "summary": summary, "tags": tags, "href": href}
+        grouped.setdefault(match.group("folder"), []).append(item)
+        if match.group("folder") not in order:
+            order.append(match.group("folder"))
+    folders = []
+    for fid in order:
+        items = grouped.get(fid) or []
+        if not items:
+            continue
+        info = meta.get(fid) if isinstance(meta.get(fid), dict) else {}
+        folders.append(
+            {
+                "id": fid,
+                "name": (info or {}).get("name") or names.get(fid) or fid,
+                "description": (info or {}).get("description") or "",
+                "items": items,
+            }
+        )
+    return {"updated": updated, "folders": folders}
+
+
+def load_catalog() -> dict:
+    if not CATALOG_PATH.exists():
+        return {"updated": "", "folders": []}
+    try:
+        payload = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return {"updated": "", "folders": []}
+    return payload if isinstance(payload, dict) else {"updated": "", "folders": []}
+
+
+def refresh_catalog(source: str | None) -> dict:
+    if source and '<article class="card"' in source:
+        catalog = parse_library(source)
+        if any(folder.get("items") for folder in catalog.get("folders") or []):
+            CATALOG_PATH.parent.mkdir(parents=True, exist_ok=True)
+            CATALOG_PATH.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            return catalog
+    return load_catalog()
+
+
+def library_source() -> str | None:
+    fresh = LOCAL_OUTPUT / "analysis_library.html"
+    if fresh.exists():
+        text = drop_local_files(fresh.read_text(encoding="utf-8"))
+        text = text.replace("market_breadth_dashboard.html", "breadth.html")
+        text = text.replace("momentum_pullback.html", "short.html")
+        text = text.replace("momentum_long.html", "long.html")
+        return text
+    current = SITE / "library.html"
+    if not current.exists():
+        return None
+    text = current.read_text(encoding="utf-8")
+    if '<article class="card"' in text:
+        return text
+    return None
+
+
+def _search_blob(item: dict) -> str:
+    parts = [item.get("title") or "", item.get("summary") or "", " ".join(item.get("tags") or [])]
+    return html.escape(" ".join(parts).lower())
+
+
+def study_row(item: dict) -> str:
+    title = html.escape(item.get("title") or "Study")
+    summary = html.escape(item.get("summary") or "")
+    blob = _search_blob(item)
+    href = item.get("href") or ""
+    if href:
+        return (
+            f'<a class="study" href="{html.escape(href)}" data-search="{blob}">'
+            f"<strong>{title}</strong><em>{summary}</em></a>"
+        )
+    return (
+        f'<div class="study note" data-search="{blob}">'
+        f"<strong>{title}</strong><em>{summary}</em>"
+        f'<span class="desk">No phone page — the files stay on the computer.</span></div>'
+    )
+
+
+def catalog_html(catalog: dict) -> str:
+    blocks = []
+    for folder in catalog.get("folders") or []:
+        items = folder.get("items") or []
+        if not items:
+            continue
+        description = folder.get("description") or ""
+        blurb = f'<p class="blurb">{html.escape(description)}</p>' if description else ""
+        rows = "".join(study_row(item) for item in items)
+        blocks.append(
+            f'<details class="folder" id="research-{html.escape(str(folder.get("id") or ""))}">'
+            f'<summary><span>{html.escape(folder.get("name") or "Studies")}<em>{len(items)}</em></span>'
+            f'<i aria-hidden="true">›</i></summary>{blurb}{rows}</details>'
+        )
+    updated = catalog.get("updated") or ""
+    when = f'<p class="catalog-when">Catalog updated {html.escape(pretty_day(updated))}</p>' if updated else ""
+    return f"""{when}
+    <input id="study-search" class="study-search" type="search" placeholder="Search studies and dividend notes" aria-label="Search studies and dividend notes" autocomplete="off"/>
+    <div class="shelf" id="study-shelf">
+      {"".join(blocks)}
+    </div>
+    <p class="empty" id="study-empty" hidden>Nothing matches that search.</p>
+    <script>
+    (function () {{
+      var input = document.getElementById("study-search");
+      var shelf = document.getElementById("study-shelf");
+      var empty = document.getElementById("study-empty");
+      if (!input || !shelf) return;
+      input.addEventListener("input", function () {{
+        var q = input.value.trim().toLowerCase();
+        var any = false;
+        shelf.querySelectorAll("details.folder").forEach(function (folder) {{
+          var shown = 0;
+          folder.querySelectorAll("[data-search]").forEach(function (row) {{
+            var ok = !q || (row.getAttribute("data-search") || "").indexOf(q) !== -1;
+            row.hidden = !ok;
+            if (ok) shown += 1;
+          }});
+          folder.hidden = shown === 0;
+          folder.open = !!q && shown > 0;
+          if (shown) any = true;
+        }});
+        if (empty) empty.hidden = any;
+      }});
+    }})();
+    </script>"""
+
+
+def featured_html() -> str:
+    groups = []
+    for heading, links in FEATURED:
+        items = []
+        for href, title, note in links:
+            items.append(f'<a href="{href}"><strong>{html.escape(title)}</strong><em>{html.escape(note)}</em></a>')
+        groups.append(f'<div class="group"><h3>{html.escape(heading)}</h3>{"".join(items)}</div>')
+    return f'<div class="studies">{"".join(groups)}</div>'
+
+
+def research_html(catalog: dict | None) -> str:
+    folders = (catalog or {}).get("folders") or []
+    if any(folder.get("items") for folder in folders):
+        return catalog_html(catalog or {})
+    return featured_html()
+
+
+def library_redirect_html() -> str:
+    return """<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta http-equiv="refresh" content="0; url=./"/>
+  <link rel="canonical" href="./"/>
+  <title>Research library</title>
+  <script>location.replace("./");</script>
+</head>
+<body>
+  <p><a href="./">Open the dashboard</a></p>
+</body>
+</html>
+"""
+
+
+def retarget_library_links(text: str) -> str:
+    text = text.replace('href="../analysis_library.html"', 'href="../index.html#research"')
+    text = text.replace('href="analysis_library.html"', 'href="index.html#research"')
+    text = text.replace('href="../library.html"', 'href="../index.html#research"')
+    text = text.replace('href="library.html"', 'href="index.html#research"')
+    text = text.replace("← Analysis library", "← Home")
+    text = text.replace("← Research library", "← Home")
+    return text
+
+
 def phone_head(title: str, app_title: str) -> str:
     return f"""  <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
@@ -191,7 +453,7 @@ def phone_head(title: str, app_title: str) -> str:
   <link rel="manifest" href="manifest.webmanifest"/>"""
 
 
-def index_html(momentum_date: str, payload: dict | None) -> str:
+def index_html(momentum_date: str, payload: dict | None, catalog: dict | None = None) -> str:
     session = (payload or {}).get("session") or ""
     generated = (payload or {}).get("generated_at_hkt") or ""
     count = shortlist_count(payload)
@@ -233,14 +495,9 @@ def index_html(momentum_date: str, payload: dict | None) -> str:
             f'<em>{html.escape(note)}</em></span><i aria-hidden="true">›</i></a>'
         )
 
-    groups = []
-    for heading, links in FEATURED:
-        items = []
-        for href, title, note in links:
-            items.append(
-                f'<a href="{href}"><strong>{html.escape(title)}</strong><em>{html.escape(note)}</em></a>'
-            )
-        groups.append(f'<div class="group"><h3>{html.escape(heading)}</h3>{"".join(items)}</div>')
+    if catalog is None:
+        catalog = load_catalog()
+    studies = research_html(catalog)
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -349,10 +606,6 @@ def index_html(momentum_date: str, payload: dict | None) -> str:
     a.short {{ box-shadow: inset 3px 0 0 var(--bad); }}
     a.breadth {{ box-shadow: inset 3px 0 0 var(--blue); }}
     a.breakout {{ box-shadow: inset 3px 0 0 var(--ink-soft); }}
-    .pair {{ display: grid; gap: 8px; }}
-    @media (min-width: 640px) {{
-      .pair {{ grid-template-columns: 1fr 1fr; }}
-    }}
     a.entry {{
       display: block;
       text-decoration: none;
@@ -360,6 +613,7 @@ def index_html(momentum_date: str, payload: dict | None) -> str:
       border: 1px solid var(--line);
       border-radius: 14px;
       padding: 14px;
+      margin-top: 8px;
       min-height: 96px;
     }}
     a.entry strong {{ display: block; font-size: 1.05rem; margin: 6px 0 4px; }}
@@ -401,6 +655,65 @@ def index_html(momentum_date: str, payload: dict | None) -> str:
     }}
     .group a strong {{ display: block; font-size: 0.98rem; }}
     .group a em {{ display: block; color: var(--muted); font-style: normal; font-size: 0.82rem; margin-top: 1px; }}
+    .catalog-when {{ margin: 0; color: var(--muted); font-size: 0.82rem; }}
+    .study-search {{
+      width: 100%;
+      margin-top: 10px;
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--ink);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 16px;
+      min-height: 48px;
+    }}
+    .study-search::placeholder {{ color: var(--muted); }}
+    .shelf {{ display: grid; gap: 8px; margin-top: 10px; }}
+    details.folder {{
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 0 14px 2px;
+    }}
+    details.folder summary {{
+      list-style: none;
+      cursor: pointer;
+      min-height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-weight: 700;
+    }}
+    details.folder summary::-webkit-details-marker {{ display: none; }}
+    details.folder summary span em {{
+      margin-left: 8px;
+      color: var(--muted);
+      font-style: normal;
+      font-weight: 650;
+      font-size: 0.82rem;
+    }}
+    details.folder summary i {{
+      display: inline-block;
+      color: var(--muted);
+      font-style: normal;
+      font-size: 1.3rem;
+      line-height: 1;
+    }}
+    details.folder[open] summary i {{ transform: rotate(90deg); }}
+    .blurb {{ margin: 0 0 8px; color: var(--muted); font-size: 0.86rem; line-height: 1.4; }}
+    .study {{
+      display: block;
+      text-decoration: none;
+      padding: 10px 0;
+      border-top: 1px solid var(--line);
+      min-height: 44px;
+    }}
+    .study strong {{ display: block; font-size: 0.98rem; }}
+    .study em {{ display: block; margin-top: 2px; color: var(--muted); font-style: normal; font-size: 0.82rem; line-height: 1.35; }}
+    .study .desk {{ display: block; margin-top: 4px; color: var(--muted); font-size: 0.75rem; }}
+    .empty {{ margin: 10px 0 0; color: var(--muted); font-size: 0.9rem; }}
+    [hidden] {{ display: none !important; }}
   </style>
 </head>
 <body>
@@ -416,14 +729,9 @@ def index_html(momentum_date: str, payload: dict | None) -> str:
     </a>
     {"".join(daily_html)}
 
-    <h2>Research &amp; studies</h2>
-    <div class="pair">
-      <a class="entry" href="library.html"><strong>Research library</strong><em>Studies and the Hong Kong dividend pages</em></a>
-      <a class="entry" href="{html.escape(KNOWLEDGE_BASE_URL)}" target="_blank" rel="noopener"><span class="private">Private</span><strong>Momentum Trading Knowledge Base</strong><em>Private playbook — Minervini, O'Neil, Livermore, J Law &amp; Martin Luk notes</em></a>
-    </div>
-    <div class="studies">
-      {"".join(groups)}
-    </div>
+    <h2 id="research">Research &amp; studies</h2>
+    <a class="entry" href="{html.escape(KNOWLEDGE_BASE_URL)}" target="_blank" rel="noopener"><span class="private">Private</span><strong>Momentum Trading Knowledge Base</strong><em>Private playbook — Minervini, O'Neil, Livermore, J Law &amp; Martin Luk notes</em></a>
+    {studies}
   </div>
 </body>
 </html>
@@ -508,33 +816,38 @@ def write_momentum(output: Path) -> str:
     return as_of(long_page)
 
 
-def patch_existing_nav() -> None:
+def patch_existing_pages() -> None:
     for name in ("long.html", "short.html", "breadth.html"):
         path = SITE / name
         if not path.exists():
             continue
         text = path.read_text(encoding="utf-8")
-        updated = install_nav(text, name)
+        updated = install_nav(retarget_library_links(text), name)
         if name == "breadth.html":
             updated = updated.replace(" The Futu screener is not on this page.", "")
             updated = updated.replace(
                 "Long and short books, and the rest of the research, are on the home page. The Futu screener stays on the computer.",
+                HOME_PAGE_NOTE,
+            )
+            updated = updated.replace(
                 "Long and short books, the daily US screener, and the research library are on the home page.",
+                HOME_PAGE_NOTE,
             )
         if updated != text:
             path.write_text(updated, encoding="utf-8")
+    reports = SITE / "reports"
+    if not reports.is_dir():
+        return
+    for page in reports.glob("*.html"):
+        text = page.read_text(encoding="utf-8")
+        updated = retarget_library_links(text)
+        if updated != text:
+            page.write_text(updated, encoding="utf-8")
 
 
 def copy_static() -> None:
     if not LOCAL_OUTPUT.is_dir():
         return
-    library = LOCAL_OUTPUT / "analysis_library.html"
-    if library.exists():
-        text = drop_local_files(library.read_text(encoding="utf-8"))
-        text = text.replace("market_breadth_dashboard.html", "breadth.html")
-        text = text.replace("momentum_pullback.html", "short.html")
-        text = text.replace("momentum_long.html", "long.html")
-        (SITE / "library.html").write_text(text, encoding="utf-8")
     breadth = LOCAL_OUTPUT / "market_breadth_dashboard.html"
     if breadth.exists():
         (SITE / "breadth.html").write_text(
@@ -544,7 +857,7 @@ def copy_static() -> None:
     breakout = LOCAL_OUTPUT / "breakout_dashboard.html"
     if breakout.exists():
         (SITE / "breakout_dashboard.html").write_text(
-            breakout.read_text(encoding="utf-8"),
+            retarget_library_links(breakout.read_text(encoding="utf-8")),
             encoding="utf-8",
         )
     reports = LOCAL_OUTPUT / "reports"
@@ -554,8 +867,7 @@ def copy_static() -> None:
             shutil.rmtree(dest)
         shutil.copytree(reports, dest)
         for page in dest.glob("*.html"):
-            text = page.read_text(encoding="utf-8")
-            text = text.replace("../analysis_library.html", "../library.html")
+            text = retarget_library_links(page.read_text(encoding="utf-8"))
             page.write_text(text, encoding="utf-8")
 
 
@@ -567,17 +879,21 @@ def main() -> None:
         output = ROOT / "output"
     if (output / "momentum_long.html").exists():
         write_momentum(output)
+    source = library_source()
     copy_static()
-    patch_existing_nav()
+    catalog = refresh_catalog(source)
+    patch_existing_pages()
     payload = load_screener()
-    (SITE / "index.html").write_text(index_html(momentum_as_of(), payload), encoding="utf-8")
+    (SITE / "index.html").write_text(index_html(momentum_as_of(), payload, catalog), encoding="utf-8")
     page_payload = dict(payload or {})
     history = history_for_page(load_count_history())
     if history:
         page_payload["count_history"] = history
     (SITE / "screener.html").write_text(render_screener(page_payload or None), encoding="utf-8")
+    if any(folder.get("items") for folder in catalog.get("folders") or []):
+        (SITE / "library.html").write_text(library_redirect_html(), encoding="utf-8")
     write_brand_assets()
-    print(f"Wrote {SITE / 'index.html'} and {SITE / 'screener.html'}")
+    print(f"Wrote {SITE / 'index.html'}, {SITE / 'screener.html'}, and {SITE / 'library.html'}")
 
 
 if __name__ == "__main__":

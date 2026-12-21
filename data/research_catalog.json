@@ -1,0 +1,781 @@
+{
+  "updated": "2026-11-25",
+  "folders": [
+    {
+      "id": "tight-breakouts",
+      "name": "Tight Breakouts",
+      "description": "Weekly journal of observed breakouts. Track stop distance, volume, and 5d/10d/1m/3m follow-through. Target: SL < 8% with volume.",
+      "items": [
+        {
+          "id": "tight-breakout-journal",
+          "title": "Tight Breakout Journal",
+          "summary": "Living weekly log of good breakouts (BO date, BO point, stop). Scores risk vs 8% cap, BO-day volume vs 20d average, stop hits, and 5d/10d/1m/3m returns from the BO point. Week of 2026-10-02: MXL, SYNA, AZTA — all tight with volume.",
+          "tags": [
+            "breakout",
+            "journal",
+            "volume",
+            "stop-loss"
+          ],
+          "href": "breakout_dashboard.html"
+        }
+      ]
+    },
+    {
+      "id": "soxx",
+      "name": "SOXX / Semiconductors",
+      "description": "Gap-fill studies, unfilled gap-ups, MA200 filter, and Jul’24 vs Jun’26 path analog.",
+      "items": [
+        {
+          "id": "soxx-period-analog",
+          "title": "SOXX Jul 2024 vs Jun 2026 Analog",
+          "summary": "Overlays the current Jun’26 episode on Jul’24→mid’25. Peak-aligned shape rhyme is moderate; day-to-day returns barely correlate. Analog map from today: ~−8% into Feb’25 point, ~−31% into Apr’25 trough.",
+          "tags": [
+            "SOXX",
+            "analog",
+            "drawdown"
+          ],
+          "href": "reports/soxx-period-analog.html"
+        },
+        {
+          "id": "soxx-gap-fill",
+          "title": "SOXX Range Gap Fill (Last 100)",
+          "summary": "Hard range gaps: Open beyond PrevHigh/PrevLow by >0.5%. Fill = re-enter prior day’s range within 5 sessions. Last 100: ~77% fill; gap-downs fill more often than gap-ups.",
+          "tags": [
+            "SOXX",
+            "gap",
+            "fill"
+          ],
+          "href": "reports/soxx-gap-fill.html"
+        },
+        {
+          "id": "soxx-gap-up-unfilled",
+          "title": "SOXX Gap Up — Not Filled Same Day",
+          "summary": "Among last 100 gap-ups, 58 did not fill same day. Mild average forward drift; split dominates: later fill ≤5d fades (~−3.4% next 5d), no fill ≤5d continues (~+3.8%).",
+          "tags": [
+            "SOXX",
+            "gap-up",
+            "continuation"
+          ],
+          "href": "reports/soxx-gap-up-unfilled.html"
+        },
+        {
+          "id": "soxx-gap-up-ma200",
+          "title": "SOXX Gap Up Above 200MA",
+          "summary": "Same unfilled-same-day gap-up study filtered to prior close > 200 SMA. Story unchanged: hold above PrevHigh for several days is the edge; MA filter alone is mild.",
+          "tags": [
+            "SOXX",
+            "gap-up",
+            "MA200"
+          ],
+          "href": "reports/soxx-gap-up-ma200.html"
+        },
+        {
+          "id": "soxx-oneday-10pct",
+          "title": "SOXX One-Day Drop ≥10% — What Next",
+          "summary": "SOXX −12.6% on 2026-11-05 (6th day ≤−10% since 2001). Prior 5: next day med +7.6% (4/5 up); 1m med +17.6% (5/5 up); all reclaimed event close within ≤4 sessions. Tiny sample — crash/COVID analogues, not a sizing base rate.",
+          "tags": [
+            "SOXX",
+            "crash",
+            "one-day",
+            "forward"
+          ],
+          "href": "reports/soxx-oneday-10pct.html"
+        }
+      ]
+    },
+    {
+      "id": "chip-crash",
+      "name": "Chip Names · Crash Aftermath",
+      "description": "Peak-to-trough ≥40% inside ~1 month: forward returns from the trough for INTC, MU, and peers.",
+      "items": [
+        {
+          "id": "intc-crash-40pct-month",
+          "title": "INTC After ≥40% Drop in ~1 Month",
+          "summary": "Peak-to-trough ≥40% inside 30 sessions (5 episodes since 1980). From the trough: median +12% next month, +22% next year; +20% bounce often within ~1–5 weeks. Full reclaim of the pre-crash peak is slow (median ~463 sessions). 2026-07-29 episode already bounced hard off the lows.",
+          "tags": [
+            "INTC",
+            "crash",
+            "drawdown",
+            "recovery"
+          ],
+          "href": "reports/intc-crash-40pct-month.html"
+        },
+        {
+          "id": "mu-crash-40pct-month",
+          "title": "MU After ≥40% Drop in ~1 Month",
+          "summary": "Peak-to-trough ≥40% inside 30 sessions (20 episodes). From the trough: median +26% next month, +66% next year; +20% bounce median ~8 sessions. All 20 eventually reclaimed the prior peak (median ~207 sessions). Recent 6m peak→trough ~−39% (just shy of the 40% cut) — not yet a formal episode.",
+          "tags": [
+            "MU",
+            "crash",
+            "drawdown",
+            "recovery"
+          ],
+          "href": "reports/mu-crash-40pct-month.html"
+        },
+        {
+          "id": "qcom2000-mu2026-analog",
+          "title": "QCOM 2000 vs MU 2026 Price Analog",
+          "summary": "Peak-aligned melt-up rhymes (last 6m ~5.0× vs ~4.4×; level corr ~0.97) but day-to-day returns barely match (~0.08). 79 sessions after the peak MU is still ~72% of the high; QCOM was already ~54% and still falling. Full-year blow-off was much larger for QCOM (26× vs 9.5×).",
+          "tags": [
+            "QCOM",
+            "MU",
+            "analog",
+            "2000"
+          ],
+          "href": "reports/qcom2000-mu2026-analog.html"
+        }
+      ]
+    },
+    {
+      "id": "event-studies",
+      "name": "Event Studies",
+      "description": "Forward-return studies around market signals (divergence, rallies, banks, FX/yields, geopolitics).",
+      "items": [
+        {
+          "id": "qqq-drop5-below-ma200",
+          "title": "QQQ −5% Below 200MA — What Next",
+          "summary": "QQQ −6.5% and −4.8% below 200MA on 2026-11-05 (48th such day). Unlike SOXX −10%: 1w bounce is real (med +2.2%, 70% up) but 3m med −4.8%; further dd med −19%. Event close reclaimed fast; back above 200MA took med ~130 sessions.",
+          "tags": [
+            "QQQ",
+            "MA200",
+            "crash",
+            "forward"
+          ],
+          "href": "reports/qqq-drop5-below-ma200.html"
+        },
+        {
+          "id": "ma-extension",
+          "title": "MA Extension — How Wide / What Next",
+          "summary": "NDX −14.4% / SOXX −26.6% / SPX −9.4% vs MA50 as of 2026-11-20. SOXX near hist MA50 floor (−31.9%); NDX still has room to −35%. After similar stretches: SOXX forwards strongly positive (n≈10); NDX mixed/soft; SPX mild positive drift.",
+          "tags": [
+            "NDX",
+            "SPX",
+            "SOXX",
+            "MA50",
+            "MA200",
+            "extension",
+            "forward"
+          ],
+          "href": "reports/ma-extension.html"
+        },
+        {
+          "id": "crash-then-rebound",
+          "title": "Crash Then Huge Rebound — What Next",
+          "summary": "2026-11-20→23: NDX −5.6%/+7.1%, SOXX −10.6%/+13.7%. After NDX crash+rebound (n=19): next 1–5d usually give back (med −2.5%/+1d, −3.6%/+5d; ~80% red day-1). 3–6M median mildly positive. Exact NDX+SOXX super pair only Mar’20 before today — that case also sold hard for a week then recovered by 1–3M.",
+          "tags": [
+            "NDX",
+            "SOXX",
+            "crash",
+            "rebound",
+            "forward"
+          ],
+          "href": "reports/crash-then-rebound.html"
+        },
+        {
+          "id": "crash-rebound-fade",
+          "title": "Crash → Rebound → Fade — What Next",
+          "summary": "2026-11-20→23→24: NDX −5.6%/+6.9%/−2.3%, SOXX −10.6%/+13.6%/−8.1%. After NDX 3-day path (n=12): next 1–3d still soft (med ~−2%), 1M/3M med +2.9%/+8.9%. Exact SOXX super + NDX+SOXX combo only Mar’20 before today — that analog bounced next day and ran hard into 1–3M.",
+          "tags": [
+            "NDX",
+            "SOXX",
+            "crash",
+            "rebound",
+            "fade",
+            "forward"
+          ],
+          "href": "reports/crash-rebound-fade.html"
+        },
+        {
+          "id": "crash-rebound-double-fade",
+          "title": "Crash → Rebound → Double Fade — What Next",
+          "summary": "2026-11-20→25: NDX −5.6%/+6.9%/−2.0%/−3.3%, SOXX −10.6%/+13.6%/−8.3%/−5.5%. Exact SOXX 4-day path and NDX+SOXX combo are unique historically. Soft SOXX (−5%/+6%/−3%/−3%) adds only Mar’20, which bounced +10.7% next day then ran into 1–3M. NDX alone n=8: +5d med ~+3%, but 1–6M medians weak/mixed.",
+          "tags": [
+            "NDX",
+            "SOXX",
+            "crash",
+            "rebound",
+            "fade",
+            "forward"
+          ],
+          "href": "reports/crash-rebound-double-fade.html"
+        },
+        {
+          "id": "spy-buy-point-r",
+          "title": "SPY Good Buy Points (3R before stop)",
+          "summary": "Scan every SPY day since 1994: next-open entry, stop ATR×2 (also 3% / ADR×2), good buy = hit +3R before stop within 63d. Baseline hit ~26%, exp +0.34R. Clearest edge: above 200MA + deep pullback ≤−10% (hit ~41%, exp +0.95R, edge score 0.74). Near-high buys ≈ baseline. Edge score = hit_3R × mean MFE_R.",
+          "tags": [
+            "SPY",
+            "R-multiple",
+            "buy-point",
+            "ATR",
+            "stop-loss"
+          ],
+          "href": "reports/spy-buy-point-r.html"
+        },
+        {
+          "id": "rut-ndx-divergence",
+          "title": "RUT vs NDX Sustained Divergence",
+          "summary": "One index near its 60d high while the other is ≥3% below its own. Multi-week stretches are rare (~5% of streaks last ≥10 sessions; 26 episodes since 1987). After ≥2w, the gap usually widens over the next month (esp. when NDX leads / RUT lags — matches today). Catch-up is the minority path.",
+          "tags": [
+            "RUT",
+            "NDX",
+            "divergence",
+            "breadth"
+          ],
+          "href": "reports/rut-ndx-divergence.html"
+        },
+        {
+          "id": "spx-weak-breadth-near-high",
+          "title": "SPX Near Highs with Weak Breadth",
+          "summary": "SPX within 2% of highs while % above 50MA is weak and NHL<0. Today: ~24% above 50MA, NHL −19 — extreme vs history. Milder past analogues (18 episodes) still had positive median SPX forwards; not a reliable crash clock. Extreme pct50<40 has almost no completed comps.",
+          "tags": [
+            "SPX",
+            "breadth",
+            "NHL",
+            "divergence"
+          ],
+          "href": "reports/spx-weak-breadth-near-high.html"
+        },
+        {
+          "id": "ipo-lockup-expiration",
+          "title": "IPO Lock-up Expiration (SPCX + Sample)",
+          "summary": "SPCX day-120 unlock (~328M / 7%) on Oct 9. Its prior 7% tranches: soft unlock day (med −2%) but +5d/+10d recovered in all 4 past cases. Broader 180d IPO sample (n=70): mild day-0 drag, wide dispersion — not a mechanical crash. More supply still ahead (Oct 24, post-Q3, Dec 8).",
+          "tags": [
+            "SPCX",
+            "IPO",
+            "lock-up",
+            "event"
+          ],
+          "href": "reports/ipo-lockup-expiration.html"
+        },
+        {
+          "id": "ndx-rally-below-ma50",
+          "title": "NDX +3% Rally Below MA50",
+          "summary": "Event days where ^NDX rose >3% and closed below its 50-day MA; forward returns vs SPX at 1W/1M/3M/6M.",
+          "tags": [
+            "NDX",
+            "MA50",
+            "event"
+          ],
+          "href": null
+        },
+        {
+          "id": "dow-ndx-divergence",
+          "title": "DOW Up / NDX Down Divergence",
+          "summary": "Same-day DOW >+0.5% while NDX <−0.5%; forward returns at multiple horizons.",
+          "tags": [
+            "DOW",
+            "NDX",
+            "divergence"
+          ],
+          "href": null
+        },
+        {
+          "id": "us-china-summit",
+          "title": "US–China Summit Window",
+          "summary": "Equity behavior around US–China summit event windows (summary + event table).",
+          "tags": [
+            "geopolitics",
+            "event"
+          ],
+          "href": null
+        }
+      ]
+    },
+    {
+      "id": "market-ops",
+      "name": "Market Ops & Breadth",
+      "description": "Daily breadth, weekly screener reports, the live HTML dashboard, and the momentum pullback backtest.",
+      "items": [
+        {
+          "id": "weekly-market-dashboard",
+          "title": "Weekly Market Dashboard",
+          "summary": "Live weekly market desk: MarketInOut-style index price + Advance/Decline Line, VIX / realized vol / ATR% regime for stop-loss context, % advancing and SMA participation, screener sector concentration, weekly risers ≥5%, and top relative strength vs SPX. Refresh with daily_breadth.py + weekly_report.py.",
+          "tags": [
+            "weekly",
+            "breadth",
+            "dashboard",
+            "screener"
+          ],
+          "href": "breadth.html"
+        },
+        {
+          "id": "momentum-pullback",
+          "title": "Momentum Pullback Backtest",
+          "summary": "Martin Luk-style momentum pullback on the S&P 500 and Nasdaq 100. Trend is 9 EMA > 21 EMA > 50 EMA; the setup is a pullback to a rising 9 or 21 EMA; the stop sits under the recent low or that EMA and is hard-capped at 0.5×ADR%; each trade risks 0.4% of equity; the exit is a close below the EMA that triggered the entry. History is Yahoo Finance. Refresh with momentum_pullback.py.",
+          "tags": [
+            "momentum",
+            "pullback",
+            "backtest",
+            "EMA",
+            "screener"
+          ],
+          "href": "short.html"
+        },
+        {
+          "id": "weekly-screener",
+          "title": "Weekly Sector / Screener Reports",
+          "summary": "Recurring Futu screener exports: sector rankings, risers, relative strength, Excel packs (latest stamp).",
+          "tags": [
+            "weekly",
+            "screener",
+            "sectors"
+          ],
+          "href": null
+        },
+        {
+          "id": "daily-breadth",
+          "title": "Daily Breadth History",
+          "summary": "Yahoo-based daily breadth history used by the Weekly Market Dashboard (run daily_breadth.py / backfill_history.py).",
+          "tags": [
+            "breadth",
+            "history"
+          ],
+          "href": null
+        }
+      ]
+    },
+    {
+      "id": "macros",
+      "name": "Macro Overlays",
+      "description": "Cross-asset studies: JPY carry, Treasury yields, late-cycle banks.",
+      "items": [
+        {
+          "id": "bank-late-cycle",
+          "title": "Banks Extended Late Cycle",
+          "summary": "XLF strong+extended near SPX highs vs later NDX/SPX forward returns.",
+          "tags": [
+            "XLF",
+            "late-cycle"
+          ],
+          "href": null
+        },
+        {
+          "id": "jpy-carry",
+          "title": "JPY Carry / JGB Yields vs Equities",
+          "summary": "USD/JPY moves and rising JGB yields vs subsequent NDX/SPX returns when SPX is near highs.",
+          "tags": [
+            "JPY",
+            "carry",
+            "JGB"
+          ],
+          "href": null
+        },
+        {
+          "id": "tlt-spx-correlation",
+          "title": "TLT vs SPX Correlation",
+          "summary": "Bond–stock corr flipped from negative (classic hedge) to positive since 2022. Today rolling 21d/63d corr is strongly positive (~+0.64 / +0.49) — yields and equities moving together. TLT −5%/21d episodes: SPX median still up by 3–6m historically.",
+          "tags": [
+            "TLT",
+            "SPX",
+            "correlation",
+            "yields"
+          ],
+          "href": "reports/tlt-spx-correlation.html"
+        },
+        {
+          "id": "treasury-5pct-equity",
+          "title": "10Y Treasury ≥5% vs Stock Indices",
+          "summary": "DGS10 just broke back above 5% (5.11%, post-2020 high) — first sustained episode since 2007. Post-2000 episode starts: soft 1–3m for equities (NDX worse than SPX); 6m often recovered. Tiny sample; case history not a crash clock.",
+          "tags": [
+            "Treasury",
+            "yields",
+            "SPX",
+            "NDX"
+          ],
+          "href": "reports/treasury-5pct-equity.html"
+        },
+        {
+          "id": "treasury-yields",
+          "title": "Treasury Yield Moves vs Equities",
+          "summary": "FRED yield shifts vs subsequent equity returns.",
+          "tags": [
+            "Treasury",
+            "yields"
+          ],
+          "href": null
+        }
+      ]
+    },
+    {
+      "id": "hk-dividend",
+      "name": "HK Dividend Equity",
+      "description": "High-yield equity research for Hong Kong listed names (telcos, utilities, REITs).",
+      "items": [
+        {
+          "id": "0941-china-mobile-dividend",
+          "title": "0941.HK China Mobile — Dividend Research",
+          "summary": "Core HK high-yield name: ~6.7–6.9% yield, FY25 DPS HK$5.27 (payout 75%), rising DPS with stable-to-rising FY26 guidance, net-cash balance sheet, beta 0.26. Near-term earnings soft (VAT + legacy telecom); digital/AI offset. Keep on high-yield shortlist as income hold.",
+          "tags": [
+            "0941",
+            "China Mobile",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/0941-china-mobile-dividend.html"
+        },
+        {
+          "id": "hk-dividend-pack",
+          "title": "HK Dividend Pack — Ranked Screen",
+          "summary": "Yahoo indicated-yield ranking of 29 HK names from the dividend screen, with a linked research page per ticker.",
+          "tags": [
+            "HK",
+            "dividend",
+            "yield",
+            "screen"
+          ],
+          "href": "reports/hk-dividend-pack.html"
+        },
+        {
+          "id": "0857-petrochina-dividend",
+          "title": "0857.HK PETROCHINA — Dividend Research",
+          "summary": "Indicated yield 6.2%, payout 49%, P/E 8.5x, Oil & Gas Integrated.",
+          "tags": [
+            "0857",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/0857-petrochina-dividend.html"
+        },
+        {
+          "id": "3968-cm-bank-dividend",
+          "title": "3968.HK CM BANK — Dividend Research",
+          "summary": "Indicated yield 8.7%, payout 34%, P/E 7.5x, Banks - Regional.",
+          "tags": [
+            "3968",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/3968-cm-bank-dividend.html"
+        },
+        {
+          "id": "0728-china-telecom-dividend",
+          "title": "0728.HK CHINA TELECOM — Dividend Research",
+          "summary": "Indicated yield 6.4%, payout 85%, P/E 12.0x, Telecom Services.",
+          "tags": [
+            "0728",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/0728-china-telecom-dividend.html"
+        },
+        {
+          "id": "2328-picc-p-c-dividend",
+          "title": "2328.HK PICC P&C — Dividend Research",
+          "summary": "Indicated yield 4.8%, payout 31%, P/E 6.3x, Insurance - Property & Casualty.",
+          "tags": [
+            "2328",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/2328-picc-p-c-dividend.html"
+        },
+        {
+          "id": "6690-haier-smarthome-dividend",
+          "title": "6690.HK HAIER SMARTHOME — Dividend Research",
+          "summary": "Indicated yield 6.5%, payout 14%, P/E 8.9x, Furnishings, Fixtures & Appliances.",
+          "tags": [
+            "6690",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/6690-haier-smarthome-dividend.html"
+        },
+        {
+          "id": "0762-china-unicom-dividend",
+          "title": "0762.HK CHINA UNICOM — Dividend Research",
+          "summary": "Indicated yield 8.5%, payout 80%, P/E 8.9x, Telecom Services.",
+          "tags": [
+            "0762",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/0762-china-unicom-dividend.html"
+        },
+        {
+          "id": "0788-china-tower-dividend",
+          "title": "0788.HK CHINA TOWER — Dividend Research",
+          "summary": "Indicated yield 4.9%, payout 59%, P/E 9.9x, Telecom Services.",
+          "tags": [
+            "0788",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/0788-china-tower-dividend.html"
+        },
+        {
+          "id": "3606-fuyao-glass-dividend",
+          "title": "3606.HK FUYAO GLASS — Dividend Research",
+          "summary": "Indicated yield 4.6%, payout 64%, P/E 14.1x, Auto Parts.",
+          "tags": [
+            "3606",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/3606-fuyao-glass-dividend.html"
+        },
+        {
+          "id": "1972-swireproperties-dividend",
+          "title": "1972.HK SWIREPROPERTIES — Dividend Research",
+          "summary": "Indicated yield 4.8%, payout 2%, P/E 42.0x, Real Estate Services.",
+          "tags": [
+            "1972",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/1972-swireproperties-dividend.html"
+        },
+        {
+          "id": "1913-prada-dividend",
+          "title": "1913.HK PRADA — Dividend Research",
+          "summary": "Indicated yield 4.0%, payout 53%, P/E 13.1x, Luxury Goods.",
+          "tags": [
+            "1913",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/1913-prada-dividend.html"
+        },
+        {
+          "id": "3618-cqrc-bank-dividend",
+          "title": "3618.HK CQRC BANK — Dividend Research",
+          "summary": "Indicated yield 5.7%, payout 29%, P/E 4.9x, Banks - Regional.",
+          "tags": [
+            "3618",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/3618-cqrc-bank-dividend.html"
+        },
+        {
+          "id": "0168-tsingtao-br-500-dividend",
+          "title": "0168.HK TSINGTAO BR-500 — Dividend Research",
+          "summary": "Indicated yield 6.7%, payout 69%, P/E 9.9x, Beverages - Brewers.",
+          "tags": [
+            "0168",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/0168-tsingtao-br-500-dividend.html"
+        },
+        {
+          "id": "3998-bosideng-dividend",
+          "title": "3998.HK BOSIDENG — Dividend Research",
+          "summary": "Indicated yield 7.8%, payout 75%, P/E 9.8x, Apparel Manufacturing.",
+          "tags": [
+            "3998",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/3998-bosideng-dividend.html"
+        },
+        {
+          "id": "0598-sinotrans-dividend",
+          "title": "0598.HK SINOTRANS — Dividend Research",
+          "summary": "Indicated yield 7.5%, payout 56%, P/E 7.1x, Integrated Freight & Logistics.",
+          "tags": [
+            "0598",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/0598-sinotrans-dividend.html"
+        },
+        {
+          "id": "3360-fe-horizon-dividend",
+          "title": "3360.HK FE HORIZON — Dividend Research",
+          "summary": "Indicated yield 7.8%, payout 60%, P/E 6.4x, Credit Services.",
+          "tags": [
+            "3360",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/3360-fe-horizon-dividend.html"
+        },
+        {
+          "id": "2368-eagle-nice-dividend",
+          "title": "2368.HK EAGLE NICE — Dividend Research",
+          "summary": "Indicated yield 9.0%, payout 93%, P/E 9.7x, Apparel Manufacturing.",
+          "tags": [
+            "2368",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/2368-eagle-nice-dividend.html"
+        },
+        {
+          "id": "0874-baiyunshan-ph-dividend",
+          "title": "0874.HK BAIYUNSHAN PH — Dividend Research",
+          "summary": "Indicated yield 6.5%, payout 54%, P/E 7.1x, Medical Distribution.",
+          "tags": [
+            "0874",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/0874-baiyunshan-ph-dividend.html"
+        },
+        {
+          "id": "2356-dahsing-banking-dividend",
+          "title": "2356.HK DAHSING BANKING — Dividend Research",
+          "summary": "Indicated yield 5.6%, payout 45%, P/E 8.1x, Banks - Regional.",
+          "tags": [
+            "2356",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/2356-dahsing-banking-dividend.html"
+        },
+        {
+          "id": "0142-first-pacific-dividend",
+          "title": "0142.HK FIRST PACIFIC — Dividend Research",
+          "summary": "Indicated yield 5.4%, payout 26%, P/E 4.5x, Packaged Foods.",
+          "tags": [
+            "0142",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/0142-first-pacific-dividend.html"
+        },
+        {
+          "id": "0564-zczl-dividend",
+          "title": "0564.HK ZCZL — Dividend Research",
+          "summary": "Indicated yield 12.7%, payout 64%, P/E 4.9x, Farm & Heavy Construction Machinery.",
+          "tags": [
+            "0564",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/0564-zczl-dividend.html"
+        },
+        {
+          "id": "0440-dah-sing-dividend",
+          "title": "0440.HK DAH SING — Dividend Research",
+          "summary": "Indicated yield 5.7%, payout 43%, P/E 7.4x, Banks - Regional.",
+          "tags": [
+            "0440",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/0440-dah-sing-dividend.html"
+        },
+        {
+          "id": "2669-china-ovs-ppt-dividend",
+          "title": "2669.HK CHINA OVS PPT — Dividend Research",
+          "summary": "Indicated yield 6.0%, payout 43%, P/E 7.1x, Real Estate Services.",
+          "tags": [
+            "2669",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/2669-china-ovs-ppt-dividend.html"
+        },
+        {
+          "id": "0506-china-foods-dividend",
+          "title": "0506.HK CHINA FOODS — Dividend Research",
+          "summary": "Indicated yield 4.7%, payout 47%, P/E 9.6x, Beverages - Non-Alcoholic.",
+          "tags": [
+            "0506",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/0506-china-foods-dividend.html"
+        },
+        {
+          "id": "1523-plover-bay-tech-dividend",
+          "title": "1523.HK PLOVER BAY TECH — Dividend Research",
+          "summary": "Indicated yield 4.4%, payout 79%, P/E 20.0x, Communication Equipment.",
+          "tags": [
+            "1523",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/1523-plover-bay-tech-dividend.html"
+        },
+        {
+          "id": "3316-binjiang-ser-dividend",
+          "title": "3316.HK BINJIANG SER — Dividend Research",
+          "summary": "Indicated yield 9.1%, payout 72%, P/E 7.9x, Real Estate Services.",
+          "tags": [
+            "3316",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/3316-binjiang-ser-dividend.html"
+        },
+        {
+          "id": "0752-pico-far-east-dividend",
+          "title": "0752.HK PICO FAR EAST — Dividend Research",
+          "summary": "Indicated yield 6.8%, payout 42%, P/E 6.2x, Advertising Agencies.",
+          "tags": [
+            "0752",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/0752-pico-far-east-dividend.html"
+        },
+        {
+          "id": "8371-tastegourmet-gp-dividend",
+          "title": "8371.HK TASTEGOURMET GP — Dividend Research",
+          "summary": "Indicated yield 8.5%, payout 52%, P/E 6.7x, Restaurants.",
+          "tags": [
+            "8371",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/8371-tastegourmet-gp-dividend.html"
+        },
+        {
+          "id": "0640-infinity-dev-dividend",
+          "title": "0640.HK INFINITY DEV — Dividend Research",
+          "summary": "Indicated yield 7.8%, payout 52%, P/E 5.9x, Specialty Chemicals.",
+          "tags": [
+            "0640",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/0640-infinity-dev-dividend.html"
+        },
+        {
+          "id": "2230-medialink-group-dividend",
+          "title": "2230.HK MEDIALINK GROUP — Dividend Research",
+          "summary": "Indicated yield 7.6%, payout 51%, P/E 6.4x, Entertainment.",
+          "tags": [
+            "2230",
+            "dividend",
+            "HK",
+            "yield"
+          ],
+          "href": "reports/2230-medialink-group-dividend.html"
+        }
+      ]
+    }
+  ]
+}

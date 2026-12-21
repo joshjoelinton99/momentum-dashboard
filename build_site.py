@@ -17,6 +17,7 @@ import zlib
 from datetime import datetime
 from pathlib import Path
 
+from screener_history import history_for_page, load_count_history
 from screener_page import render_screener
 
 ROOT = Path(__file__).resolve().parent
@@ -570,7 +571,11 @@ def main() -> None:
     patch_existing_nav()
     payload = load_screener()
     (SITE / "index.html").write_text(index_html(momentum_as_of(), payload), encoding="utf-8")
-    (SITE / "screener.html").write_text(render_screener(payload), encoding="utf-8")
+    page_payload = dict(payload or {})
+    history = history_for_page(load_count_history())
+    if history:
+        page_payload["count_history"] = history
+    (SITE / "screener.html").write_text(render_screener(page_payload or None), encoding="utf-8")
     write_brand_assets()
     print(f"Wrote {SITE / 'index.html'} and {SITE / 'screener.html'}")
 

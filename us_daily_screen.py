@@ -14,6 +14,7 @@ Outputs:
   data/screener/latest.json          page payload and the prior-run snapshot
   data/screener/shortlist.csv        default shortlist (RS >= 80, $20M+)
   data/screener/history/<session>.json
+  data/screener/count_history.json   daily pass counts (one new live session appended)
   data/screener/cache/               prices and the full symbol dump (not committed)
 """
 
@@ -865,6 +866,10 @@ def run(session: str | None, refresh: bool, workers: int, force: bool = False) -
         flush=True,
     )
     print(f"short list ({len(final)}). files: {SHORTLIST_PATH}, {LATEST_PATH}", flush=True)
+    from screener_history import append_live_snapshot
+
+    if append_live_snapshot(latest):
+        print(f"count history: recorded {session}", flush=True)
     return latest
 
 

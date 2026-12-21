@@ -6,7 +6,10 @@ publishing stays a plain file with no model calls and no extra hosting.
 
 from __future__ import annotations
 
+import html
 import json
+
+from screener_history import default_readout
 
 TEMPLATE = r"""<!DOCTYPE html>
 <html lang="en">
@@ -187,19 +190,73 @@ TEMPLATE = r"""<!DOCTYPE html>
       color: var(--muted);
       font-weight: 700;
     }
-    .pills { display: flex; flex-wrap: wrap; gap: 6px; }
-    .pills button {
+    .pills, .seg { display: flex; flex-wrap: wrap; gap: 6px; }
+    .pills button, .seg button {
       min-height: 40px;
       border-radius: 999px;
       border: 1px solid var(--line);
       background: var(--card);
       padding: 8px 12px;
     }
-    .pills button[aria-pressed="true"] {
+    .pills button[aria-pressed="true"], .seg button[aria-pressed="true"] {
       background: var(--accent);
       border-color: var(--accent);
       color: var(--accent-ink);
       font-weight: 700;
+    }
+    .history {
+      margin: 12px 0 4px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 12px 12px 10px;
+      box-shadow: var(--shadow);
+    }
+    .history[hidden] { display: none !important; }
+    .history-now {
+      margin: 2px 0 0;
+      font-size: 1.05rem;
+      font-weight: 750;
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+    }
+    .history-sub {
+      margin: 3px 0 0;
+      color: var(--muted);
+      font-size: 0.84rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .history .seg { margin-top: 8px; }
+    .history-chart {
+      width: 100%;
+      height: 212px;
+      display: block;
+      margin-top: 6px;
+      touch-action: pan-y;
+      user-select: none;
+    }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 0.75rem;
+      font-weight: 650;
+    }
+    .legend i {
+      display: inline-block;
+      width: 14px;
+      height: 3px;
+      border-radius: 999px;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+    .history-note {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 0.75rem;
+      line-height: 1.4;
     }
     .dropped {
       margin: 12px 0;
@@ -297,6 +354,28 @@ TEMPLATE = r"""<!DOCTYPE html>
       </div>
       <a class="home" href="index.html">Home</a>
     </header>
+    <section class="history" id="history" __HISTORY_HIDDEN__>
+      <p class="kicker">Passing each day</p>
+      <p class="history-now" id="history-now">__HISTORY_NOW__</p>
+      <p class="history-sub" id="history-sub">__HISTORY_SUB__</p>
+      <div class="seg" data-history="rs" role="group" aria-label="Relative strength on the chart">
+        <button type="button" data-value="80" aria-pressed="true">RS ≥ 80</button>
+        <button type="button" data-value="70" aria-pressed="false">RS ≥ 70</button>
+      </div>
+      <div class="seg" data-history="dv" role="group" aria-label="Dollar volume on the chart">
+        <button type="button" data-value="20" aria-pressed="true">$20M+</button>
+        <button type="button" data-value="50" aria-pressed="false">$50M+</button>
+        <button type="button" data-value="100" aria-pressed="false">$100M+</button>
+      </div>
+      <div class="seg" data-history="span" role="group" aria-label="How far back the chart goes">
+        <button type="button" data-value="2y" aria-pressed="false">2Y</button>
+        <button type="button" data-value="5y" aria-pressed="false">5Y</button>
+        <button type="button" data-value="all" aria-pressed="true">All</button>
+      </div>
+      <svg id="history-chart" class="history-chart" role="img" aria-label="Daily count of stocks passing the screen"></svg>
+      <div class="legend" id="history-legend"></div>
+      <p class="history-note" id="history-note">__HISTORY_NOTE__</p>
+    </section>
     <div id="market"></div>
     <div class="controls">
       <input class="search" id="q" type="search" placeholder="Search ticker or name" autocomplete="off" enterkeyhint="search" aria-label="Search ticker or name"/>
@@ -715,6 +794,285 @@ TEMPLATE = r"""<!DOCTYPE html>
       select.value = state.sort + ":" + state.dir;
     }
 
+    const historyState = { rs: 80, dv: 20, span: "all" };
+    let historyLayout = null;
+    let historyPointer = null;
+
+    function historyData() {
+      const data = payload.count_history;
+      if (!data || !data.dates || !data.dates.length) return null;
+      return data;
+    }
+    function historySeriesKey() {
+      if (historyState.dv === 20) return historyState.rs >= 80 ? "rs80" : "rs70";
+      if (historyState.dv === 50) return historyState.rs >= 80 ? "dv50" : "rs70_dv50";
+      return historyState.rs >= 80 ? "dv100" : "rs70_dv100";
+    }
+    function movingAverage(values, window) {
+      const out = new Array(values.length).fill(null);
+      let total = 0;
+      for (let i = 0; i < values.length; i++) {
+        total += values[i];
+        if (i >= window) total -= values[i - window];
+        if (i >= window - 1) out[i] = total / window;
+      }
+      return out;
+    }
+    function formatAverage(value) {
+      if (value == null || !isFinite(value)) return null;
+      const scaled = Math.round(value * 10);
+      if (scaled % 10 === 0) return String(scaled / 10);
+      return (scaled / 10).toFixed(1);
+    }
+    function formatCount(value) {
+      if (value == null || !isFinite(value)) return "—";
+      return Math.round(value).toLocaleString("en-US");
+    }
+    function historyReadout(index) {
+      const data = historyData();
+      const values = data[historySeriesKey()] || [];
+      const windows = data.ma || [10, 21];
+      const averages = windows.map(window => movingAverage(values, window));
+      const i = index == null ? values.length - 1 : index;
+      const parts = [];
+      windows.forEach((window, n) => {
+        const text = formatAverage(averages[n][i]);
+        if (text != null) parts.push(window + "-day average " + text);
+      });
+      return {
+        now: sessionLabel(data.dates[i]) + " · " + formatCount(values[i]) + " passing",
+        sub: parts.join(" · ")
+      };
+    }
+    function svgEl(name, attrs) {
+      const node = document.createElementNS("http://www.w3.org/2000/svg", name);
+      Object.keys(attrs).forEach(key => node.setAttribute(key, String(attrs[key])));
+      return node;
+    }
+    function niceMax(peak) {
+      if (!(peak > 0)) return 4;
+      const padded = peak * 1.12;
+      const rough = padded / 4;
+      const pow = Math.pow(10, Math.floor(Math.log10(rough)));
+      const steps = [1, 2, 2.5, 5, 10];
+      for (let s = 0; s < steps.length; s++) {
+        const size = steps[s] * pow;
+        if (size * 4 >= padded) return size * 4;
+      }
+      return steps[steps.length - 1] * pow * 4;
+    }
+    function axisDate(iso, span) {
+      const parts = iso.split("-");
+      if (span === "all") return parts[0];
+      const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+      return months[Number(parts[1]) - 1] + " " + parts[0];
+    }
+    function drawHistory() {
+      const data = historyData();
+      const svg = document.getElementById("history-chart");
+      if (!data || !svg) return;
+      const readoutIndex = historyPointer;
+      const readout = historyReadout(readoutIndex);
+      document.getElementById("history-now").textContent = readout.now;
+      document.getElementById("history-sub").textContent = readout.sub;
+      svg.setAttribute("aria-label", readout.now + ". " + readout.sub);
+      const rect = svg.getBoundingClientRect();
+      const width = Math.max(280, Math.round(rect.width || 0));
+      const height = 212;
+      if (rect.width < 40) {
+        if (!svg.dataset.redraw) {
+          svg.dataset.redraw = "1";
+          requestAnimationFrame(drawHistory);
+        }
+        return;
+      }
+      svg.dataset.redraw = "";
+      const key = historySeriesKey();
+      const values = data[key] || [];
+      const dates = data.dates;
+      const windows = data.ma || [10, 21];
+      const averages = windows.map(window => movingAverage(values, window));
+      const last = dates[dates.length - 1];
+      let start = 0;
+      if (historyState.span !== "all") {
+        const years = historyState.span === "2y" ? 2 : 5;
+        const [y, m, d] = last.split("-").map(Number);
+        const from = new Date(Date.UTC(y - years, m - 1, d)).toISOString().slice(0, 10);
+        while (start < dates.length && dates[start] < from) start += 1;
+      }
+      const end = dates.length - 1;
+      if (start > end) start = end;
+      const left = 44;
+      const right = 8;
+      const top = 12;
+      const bottom = 22;
+      const plotW = Math.max(10, width - left - right);
+      const plotH = height - top - bottom;
+      let peak = 0;
+      for (let i = start; i <= end; i++) {
+        peak = Math.max(peak, values[i] || 0);
+        windows.forEach((window, n) => {
+          if (averages[n][i] != null) peak = Math.max(peak, averages[n][i]);
+        });
+      }
+      const yMax = niceMax(peak);
+      function xAt(i) {
+        if (end === start) return left + plotW / 2;
+        return left + (i - start) / (end - start) * plotW;
+      }
+      function yAt(value) {
+        return top + (1 - value / yMax) * plotH;
+      }
+      historyLayout = { start, end, left, plotW, width, xAt };
+      svg.setAttribute("viewBox", "0 0 " + width + " " + height);
+      svg.replaceChildren();
+      const rootStyle = getComputedStyle(document.documentElement);
+      function paint(name, fallback) {
+        return rootStyle.getPropertyValue(name).trim() || fallback;
+      }
+      const muted = paint("--muted", "#5c6b64");
+      const line = paint("--line", "#e1e7e3");
+      const accent = paint("--accent", "#0f6e56");
+      const maColor = [paint("--new", "#1d4e89"), paint("--warn", "#8a5a10")];
+      const ink = paint("--ink", "#14211c");
+      for (let tick = 0; tick <= 4; tick++) {
+        const value = yMax * tick / 4;
+        const y = yAt(value);
+        svg.appendChild(svgEl("line", { x1: left, x2: left + plotW, y1: y, y2: y, stroke: line, "stroke-width": 1 }));
+        const label = svgEl("text", { x: left - 6, y: y + 3, "text-anchor": "end", fill: muted, "font-size": 10 });
+        label.textContent = formatCount(value);
+        svg.appendChild(label);
+      }
+      [start, Math.round((start + end) / 2), end].forEach((i, n) => {
+        if (n === 1 && end - start < 4) return;
+        const label = svgEl("text", {
+          x: n === 0 ? left : n === 2 ? left + plotW : xAt(i),
+          y: height - 4,
+          "text-anchor": n === 0 ? "start" : n === 2 ? "end" : "middle",
+          fill: muted,
+          "font-size": 10
+        });
+        label.textContent = axisDate(dates[i], historyState.span);
+        svg.appendChild(label);
+      });
+      const grouped = new Map();
+      for (let i = start; i <= end; i++) {
+        const x = Math.round(xAt(i));
+        let bucket = grouped.get(x);
+        if (!bucket) grouped.set(x, { x, min: values[i], max: values[i], last: i });
+        else {
+          bucket.min = Math.min(bucket.min, values[i]);
+          bucket.max = Math.max(bucket.max, values[i]);
+          bucket.last = i;
+        }
+      }
+      const cols = [...grouped.values()].sort((a, b) => a.x - b.x);
+      if (cols.length) {
+        const band = cols.map(col => col.x + "," + yAt(col.max)).concat(cols.slice().reverse().map(col => col.x + "," + yAt(col.min)));
+        svg.appendChild(svgEl("polygon", { points: band.join(" "), fill: accent, opacity: "0.14" }));
+        svg.appendChild(svgEl("polyline", {
+          points: cols.map(col => col.x + "," + yAt(values[col.last])).join(" "),
+          fill: "none", stroke: accent, "stroke-width": 1.7, "stroke-linejoin": "round", "stroke-linecap": "round"
+        }));
+      }
+      windows.forEach((window, n) => {
+        const points = [];
+        cols.forEach(col => {
+          const value = averages[n][col.last];
+          if (value == null) return;
+          points.push(col.x + "," + yAt(value));
+        });
+        if (!points.length) return;
+        const attrs = {
+          points: points.join(" "),
+          fill: "none",
+          stroke: maColor[n] || maColor[1],
+          "stroke-width": n === 0 ? 1.5 : 1.7,
+          "stroke-linejoin": "round",
+          "stroke-linecap": "round"
+        };
+        if (n === 1) attrs["stroke-dasharray"] = "4 3";
+        svg.appendChild(svgEl("polyline", attrs));
+      });
+      if (historyPointer != null && historyPointer >= start && historyPointer <= end) {
+        const x = xAt(historyPointer);
+        svg.appendChild(svgEl("line", { x1: x, x2: x, y1: top, y2: top + plotH, stroke: ink, "stroke-width": 1, opacity: "0.45" }));
+        const value = values[historyPointer];
+        if (value != null) {
+          svg.appendChild(svgEl("circle", { cx: x, cy: yAt(value), r: 3.5, fill: accent }));
+        }
+      }
+      const legend = document.getElementById("history-legend");
+      if (!legend.childElementCount) {
+        [[ "Count", accent ], [ windows[0] + "-day", maColor[0] ], [ windows[1] + "-day", maColor[1] ]].forEach(([text, color]) => {
+          const span = document.createElement("span");
+          const swatch = document.createElement("i");
+          swatch.style.background = color;
+          span.appendChild(swatch);
+          span.append(" " + text);
+          legend.appendChild(span);
+        });
+      }
+    }
+    function historyIndex(event) {
+      if (!historyLayout) return null;
+      const svg = document.getElementById("history-chart");
+      const rect = svg.getBoundingClientRect();
+      if (!rect.width) return historyLayout.end;
+      const x = (event.clientX - rect.left) * (historyLayout.width / rect.width);
+      let best = historyLayout.start;
+      let bestDist = Infinity;
+      for (let i = historyLayout.start; i <= historyLayout.end; i++) {
+        const dist = Math.abs(historyLayout.xAt(i) - x);
+        if (dist < bestDist) {
+          bestDist = dist;
+          best = i;
+        }
+      }
+      return best;
+    }
+    function setupHistory() {
+      const data = historyData();
+      const section = document.getElementById("history");
+      if (!data) return;
+      section.hidden = false;
+      const note = document.getElementById("history-note");
+      if (data.note) note.textContent = data.note;
+      document.querySelectorAll(".seg button").forEach(button => {
+        button.addEventListener("click", () => {
+          const kind = button.parentElement.dataset.history;
+          if (kind === "rs") historyState.rs = Number(button.dataset.value);
+          else if (kind === "dv") historyState.dv = Number(button.dataset.value);
+          else historyState.span = button.dataset.value;
+          historyPointer = null;
+          document.querySelectorAll(".seg").forEach(group => {
+            const groupKind = group.dataset.history;
+            group.querySelectorAll("button").forEach(item => {
+              let on = false;
+              if (groupKind === "rs") on = Number(item.dataset.value) === historyState.rs;
+              else if (groupKind === "dv") on = Number(item.dataset.value) === historyState.dv;
+              else on = item.dataset.value === historyState.span;
+              item.setAttribute("aria-pressed", on ? "true" : "false");
+            });
+          });
+          const legend = document.getElementById("history-legend");
+          legend.replaceChildren();
+          drawHistory();
+        });
+      });
+      const svg = document.getElementById("history-chart");
+      function pointAt(event) {
+        historyPointer = historyIndex(event);
+        drawHistory();
+      }
+      svg.addEventListener("pointermove", pointAt);
+      svg.addEventListener("pointerdown", pointAt);
+      svg.addEventListener("pointerleave", () => { historyPointer = null; drawHistory(); });
+      svg.addEventListener("pointerup", () => { historyPointer = null; drawHistory(); });
+      window.addEventListener("resize", () => drawHistory());
+      drawHistory();
+    }
+
     function boot() {
       const params = new URLSearchParams(location.search);
       if (params.get("rs") === "70") state.rs = 70;
@@ -782,8 +1140,10 @@ TEMPLATE = r"""<!DOCTYPE html>
           (counts.after_rs80_final || 0).toLocaleString("en-US") + " have RS ≥ 80.");
       }
       bits.push("US common stocks and ADRs only. Price at least $5, market cap at least $1bn, 20-day average dollar volume at least $20M. Full Minervini trend template, including a 200-day average that is rising over about a month. Relative strength is a 1–99 rank of the 3/6/9/12-month return, weighted 40/20/20/20. Names pulling back to the 21-day EMA stay on the list. Luk tier is Leading, Mediocre, or Lagging and is not a filter by default.");
+      if (payload.count_history && payload.count_history.note) bits.push(payload.count_history.note);
       method.textContent = bits.join(" ");
       renderMarket();
+      setupHistory();
       syncPills();
       syncSort();
       draw();
@@ -800,4 +1160,18 @@ def render_screener(payload: dict | None) -> str:
     data = data.replace("<", "\\u003c")
     session = (payload or {}).get("session")
     title = f"US screen {session}" if session else "US screen"
-    return TEMPLATE.replace("__TITLE__", title).replace("__DATA__", data)
+    history = (payload or {}).get("count_history") or {}
+    if history.get("dates"):
+        now, sub = default_readout(history)
+        hidden = ""
+        note = history.get("note") or ""
+    else:
+        now, sub, hidden, note = "", "", "hidden", ""
+    return (
+        TEMPLATE.replace("__TITLE__", title)
+        .replace("__HISTORY_HIDDEN__", hidden)
+        .replace("__HISTORY_NOW__", html.escape(now))
+        .replace("__HISTORY_SUB__", html.escape(sub))
+        .replace("__HISTORY_NOTE__", html.escape(note))
+        .replace("__DATA__", data)
+    )

@@ -1010,6 +1010,12 @@
    "price": 725.56
   },
   {
+   "ticker": "KNTK",
+   "name": "Kinetik Holdings Inc.",
+   "rs": 90,
+   "price": 58.4
+  },
+  {
    "ticker": "CGON",
    "name": "CG Oncology, Inc.",
    "rs": 90,
@@ -1146,12 +1152,6 @@
    "name": "Molina Healthcare, Inc.",
    "rs": 89,
    "price": 220.09
-  },
-  {
-   "ticker": "KNTK",
-   "name": "Kinetik Holdings Inc.",
-   "rs": 89,
-   "price": 58.4
   },
   {
    "ticker": "BAX",
@@ -1676,6 +1676,12 @@
    "price": 185.23
   },
   {
+   "ticker": "EMR",
+   "name": "Emerson Electric Co.",
+   "rs": 82,
+   "price": 162.6
+  },
+  {
    "ticker": "BR",
    "name": "Broadridge Financial Solutions, Inc.",
    "rs": 82,
@@ -1716,12 +1722,6 @@
    "name": "Payoneer Global Inc.",
    "rs": 82,
    "price": 7.21
-  },
-  {
-   "ticker": "EMR",
-   "name": "Emerson Electric Co.",
-   "rs": 81,
-   "price": 162.6
   },
   {
    "ticker": "SXT",
@@ -2770,6 +2770,12 @@
    "price": 725.56
   },
   {
+   "ticker": "KNTK",
+   "name": "Kinetik Holdings Inc.",
+   "rs": 90,
+   "price": 58.4
+  },
+  {
    "ticker": "CGON",
    "name": "CG Oncology, Inc.",
    "rs": 90,
@@ -2906,12 +2912,6 @@
    "name": "Molina Healthcare, Inc.",
    "rs": 89,
    "price": 220.09
-  },
-  {
-   "ticker": "KNTK",
-   "name": "Kinetik Holdings Inc.",
-   "rs": 89,
-   "price": 58.4
   },
   {
    "ticker": "BAX",
@@ -3436,6 +3436,12 @@
    "price": 185.23
   },
   {
+   "ticker": "EMR",
+   "name": "Emerson Electric Co.",
+   "rs": 82,
+   "price": 162.6
+  },
+  {
    "ticker": "BR",
    "name": "Broadridge Financial Solutions, Inc.",
    "rs": 82,
@@ -3476,12 +3482,6 @@
    "name": "Payoneer Global Inc.",
    "rs": 82,
    "price": 7.21
-  },
-  {
-   "ticker": "EMR",
-   "name": "Emerson Electric Co.",
-   "rs": 81,
-   "price": 162.6
   },
   {
    "ticker": "SXT",

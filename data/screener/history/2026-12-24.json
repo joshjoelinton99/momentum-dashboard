@@ -1370,12 +1370,6 @@
    "price": 286.67
   },
   {
-   "ticker": "DRI",
-   "name": "Darden Restaurants, Inc.",
-   "rs": 87,
-   "price": 244.86
-  },
-  {
    "ticker": "EXPD",
    "name": "Expeditors International of Washington, Inc.",
    "rs": 87,
@@ -1470,6 +1464,12 @@
    "name": "Fox Corporation",
    "rs": 86,
    "price": 74.13
+  },
+  {
+   "ticker": "DRI",
+   "name": "Darden Restaurants, Inc.",
+   "rs": 86,
+   "price": 244.86
   },
   {
    "ticker": "AER",
@@ -1701,7 +1701,7 @@
   },
   {
    "ticker": "TX",
-   "name": "Ternium S.A.",
+   "name": "Ternium S.A. Ternium S.A. American Depositary Shares (each representing ten shares, USD1.00 par value)",
    "rs": 84,
    "price": 53.35
   },
@@ -1838,12 +1838,6 @@
    "price": 164.39
   },
   {
-   "ticker": "NBIX",
-   "name": "Neurocrine Biosciences, Inc.",
-   "rs": 81,
-   "price": 164.42
-  },
-  {
    "ticker": "TOST",
    "name": "Toast, Inc.",
    "rs": 81,
@@ -1892,6 +1886,12 @@
    "price": 239.49
   },
   {
+   "ticker": "NBIX",
+   "name": "Neurocrine Biosciences, Inc.",
+   "rs": 80,
+   "price": 164.42
+  },
+  {
    "ticker": "GEHC",
    "name": "GE HealthCare Technologies Inc.",
    "rs": 80,
@@ -1932,12 +1932,6 @@
    "name": "Casella Waste Systems, Inc.",
    "rs": 80,
    "price": 97.67
-  },
-  {
-   "ticker": "CUZ",
-   "name": "Cousins Properties Incorporated",
-   "rs": 80,
-   "price": 30.05
   },
   {
    "ticker": "IMAX",
@@ -3322,12 +3316,6 @@
    "price": 286.67
   },
   {
-   "ticker": "DRI",
-   "name": "Darden Restaurants, Inc.",
-   "rs": 87,
-   "price": 244.86
-  },
-  {
    "ticker": "EXPD",
    "name": "Expeditors International of Washington, Inc.",
    "rs": 87,
@@ -3422,6 +3410,12 @@
    "name": "Fox Corporation",
    "rs": 86,
    "price": 74.13
+  },
+  {
+   "ticker": "DRI",
+   "name": "Darden Restaurants, Inc.",
+   "rs": 86,
+   "price": 244.86
   },
   {
    "ticker": "AER",
@@ -3653,7 +3647,7 @@
   },
   {
    "ticker": "TX",
-   "name": "Ternium S.A.",
+   "name": "Ternium S.A. Ternium S.A. American Depositary Shares (each representing ten shares, USD1.00 par value)",
    "rs": 84,
    "price": 53.35
   },
@@ -3790,12 +3784,6 @@
    "price": 164.39
   },
   {
-   "ticker": "NBIX",
-   "name": "Neurocrine Biosciences, Inc.",
-   "rs": 81,
-   "price": 164.42
-  },
-  {
    "ticker": "TOST",
    "name": "Toast, Inc.",
    "rs": 81,
@@ -3844,6 +3832,12 @@
    "price": 239.49
   },
   {
+   "ticker": "NBIX",
+   "name": "Neurocrine Biosciences, Inc.",
+   "rs": 80,
+   "price": 164.42
+  },
+  {
    "ticker": "GEHC",
    "name": "GE HealthCare Technologies Inc.",
    "rs": 80,
@@ -3886,12 +3880,6 @@
    "price": 97.67
   },
   {
-   "ticker": "CUZ",
-   "name": "Cousins Properties Incorporated",
-   "rs": 80,
-   "price": 30.05
-  },
-  {
    "ticker": "IMAX",
    "name": "IMAX Corporation",
    "rs": 80,
@@ -3928,6 +3916,12 @@
    "price": 24.63
   },
   {
+   "ticker": "CUZ",
+   "name": "Cousins Properties Incorporated",
+   "rs": 79,
+   "price": 30.05
+  },
+  {
    "ticker": "SPNT",
    "name": "SiriusPoint Ltd.",
    "rs": 79,
@@ -3952,12 +3946,6 @@
    "price": 355.52
   },
   {
-   "ticker": "DXCM",
-   "name": "DexCom, Inc.",
-   "rs": 77,
-   "price": 81.62
-  },
-  {
    "ticker": "SSNC",
    "name": "SS&C Technologies Holdings, Inc.",
    "rs": 77,
@@ -3980,6 +3968,12 @@
    "name": "Badger Meter, Inc.",
    "rs": 77,
    "price": 159.41
+  },
+  {
+   "ticker": "DXCM",
+   "name": "DexCom, Inc.",
+   "rs": 76,
+   "price": 81.62
   },
   {
    "ticker": "TARS",

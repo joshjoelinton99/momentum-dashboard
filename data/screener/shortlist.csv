@@ -156,7 +156,7 @@ rank,ticker,name,price,pct_from_52w_high,pct_above_52w_low,rs,avg_dollar_volume_
 155,PTGX,"Protagonist Therapeutics, Inc.",152.44,-5.2,98.0,91,110053464,9949775872,Leading,5.6,Above,new
 156,MSGK,MSG Knickerbockers Corp.,338.85,-0.6,80.0,91,76892779,8172729344,Leading,4.4,Above,new
 157,LIVN,LivaNova PLC,96.04,-4.3,70.2,91,57322649,5290536960,Leading,0.2,Pulling back,new
-158,TPC,Tutor Perini Corporation,102.36,-1.9,53.3,91,55851955,5380974592,Leading,4.9,Above,kept
+158,TPC,Tutor Perini Corporation,102.36,-1.9,53.3,91,55851955,5385640960,Leading,4.9,Above,kept
 159,EWTX,"Edgewise Therapeutics, Inc.",43.52,-12.8,96.5,91,55186317,4764689920,Mediocre,-2.5,Below,new
 160,PVLA,"Palvella Therapeutics, Inc.",167.54,-11.8,132.0,91,39110205,2449176064,Leading,1.0,Pulling back,new
 161,HURN,Huron Consulting Group Inc.,180.03,-11.5,112.1,91,35033012,2841008384,Leading,0.6,Pulling back,new
@@ -227,23 +227,23 @@ rank,ticker,name,price,pct_from_52w_high,pct_above_52w_low,rs,avg_dollar_volume_
 226,MRSH,"Marsh & McLennan Companies, Inc.",214.29,-2.6,36.8,87,490752288,101897961472,Leading,2.2,Pulling back,kept
 227,EW,Edwards Lifesciences Corporation,106.12,-2.6,42.1,87,402452294,61019000832,Leading,0.8,Pulling back,kept
 228,AJG,Arthur J. Gallagher & Co.,286.67,-3.5,50.3,87,390625247,73506496512,Leading,2.0,Pulling back,kept
-229,DRI,"Darden Restaurants, Inc.",244.86,-2.3,33.6,87,282605235,27704250368,Leading,3.2,Above,kept
-230,EXPD,"Expeditors International of Washington, Inc.",202.91,-3.1,56.6,87,222038369,26197846016,Leading,1.4,Pulling back,kept
-231,CLF,Cleveland-Cliffs Inc.,13.65,-11.1,76.6,87,216474124,7788484608,Leading,14.4,Above,kept
-232,IOT,Samsara Inc.,43.14,-4.8,84.5,87,208834143,25344739328,Leading,2.9,Pulling back,new
-233,G,Genpact Limited,43.35,-10.5,61.5,87,104589155,7249289728,Leading,0.4,Pulling back,kept
-234,CXW,"CoreCivic, Inc.",31.3,-14.4,98.9,87,45614018,2707389952,Mediocre,-0.8,Below,kept
-235,PRVA,"Privia Health Group, Inc.",26.49,-8.1,40.0,87,41600783,3384581888,Leading,0.7,Pulling back,new
-236,CPA,"Copa Holdings, S.A.",160.29,-1.0,49.2,87,40976150,6543265280,Leading,4.9,Above,kept
-237,BH.A,Biglari Holdings Inc.,2220.25,-11.6,79.3,87,35555900,1465833472,Leading,8.1,Above,new
-238,LION,Lionsgate Studios Corp.,13.34,-20.1,69.1,87,35111276,3973418240,Leading,0.5,Pulling back,new
-239,PLUS,ePlus inc.,105.45,-1.1,44.3,87,24655560,2739441920,Leading,5.3,Above,kept
-240,SKWD,"Skyward Specialty Insurance Group, Inc.",64.1,-3.5,57.9,87,20994676,2846902016,Leading,2.6,Pulling back,new
-241,PLGO,Pelagos Insurance Capital Limit,27.22,-8.4,50.7,87,20023146,2159778560,Leading,1.5,Pulling back,new
-242,URI,"United Rentals, Inc.",1139.31,-5.2,62.4,86,576393050,70542188544,Leading,4.1,Above,kept
-243,LYV,"Live Nation Entertainment, Inc.",197.5,-0.3,44.8,86,523641963,46550069248,Leading,3.6,Above,kept
-244,GWW,"W.W. Grainger, Inc.",1433.16,-5.8,43.9,86,382042750,67092164608,Leading,0.6,Pulling back,kept
-245,FOXA,Fox Corporation,74.13,-3.0,53.4,86,377668070,42098855936,Leading,6.2,Above,new
+229,EXPD,"Expeditors International of Washington, Inc.",202.91,-3.1,56.6,87,222038369,26197846016,Leading,1.4,Pulling back,kept
+230,CLF,Cleveland-Cliffs Inc.,13.65,-11.1,76.6,87,216474124,7788484608,Leading,14.4,Above,kept
+231,IOT,Samsara Inc.,43.14,-4.8,84.5,87,208834143,25344739328,Leading,2.9,Pulling back,new
+232,G,Genpact Limited,43.35,-10.5,61.5,87,104589155,7249289728,Leading,0.4,Pulling back,kept
+233,CXW,"CoreCivic, Inc.",31.3,-14.4,98.9,87,45614018,2707389952,Mediocre,-0.8,Below,kept
+234,PRVA,"Privia Health Group, Inc.",26.49,-8.1,40.0,87,41600783,3384581888,Leading,0.7,Pulling back,new
+235,CPA,"Copa Holdings, S.A.",160.29,-1.0,49.2,87,40976150,6543265280,Leading,4.9,Above,kept
+236,BH.A,Biglari Holdings Inc.,2220.25,-11.6,79.3,87,35555900,1465833472,Leading,8.1,Above,new
+237,LION,Lionsgate Studios Corp.,13.34,-20.1,69.1,87,35111276,3973418240,Leading,0.5,Pulling back,new
+238,PLUS,ePlus inc.,105.45,-1.1,44.3,87,24655560,2739441920,Leading,5.3,Above,kept
+239,SKWD,"Skyward Specialty Insurance Group, Inc.",64.1,-3.5,57.9,87,20994676,2846902016,Leading,2.6,Pulling back,new
+240,PLGO,Pelagos Insurance Capital Limit,27.22,-8.4,50.7,87,20023146,2159778560,Leading,1.5,Pulling back,new
+241,URI,"United Rentals, Inc.",1139.31,-5.2,62.4,86,576393050,70542188544,Leading,4.1,Above,kept
+242,LYV,"Live Nation Entertainment, Inc.",197.5,-0.3,44.8,86,523641963,46550069248,Leading,3.6,Above,kept
+243,GWW,"W.W. Grainger, Inc.",1433.16,-5.8,43.9,86,382042750,67092164608,Leading,0.6,Pulling back,kept
+244,FOXA,Fox Corporation,74.13,-3.0,53.4,86,377668070,42098855936,Leading,6.2,Above,new
+245,DRI,"Darden Restaurants, Inc.",244.86,-2.3,33.6,86,282605235,27704250368,Leading,3.2,Above,kept
 246,AER,AerCap Holdings N.V.,176.88,-3.5,35.7,86,275755503,26861633536,Leading,2.8,Pulling back,kept
 247,MTD,Mettler-Toledo International Inc.,1692.52,-6.3,65.4,86,253912066,33664907264,Leading,0.8,Pulling back,new
 248,FWONK,Formula One Group,112.65,-4.4,40.5,86,221774259,28678649856,Leading,2.6,Pulling back,new
@@ -282,7 +282,7 @@ rank,ticker,name,price,pct_from_52w_high,pct_above_52w_low,rs,avg_dollar_volume_
 281,CR,Crane Company,232.79,-0.7,45.9,84,79865270,13462980608,Leading,4.9,Above,new
 282,AXTA,Axalta Coating Systems Ltd.,37.7,-4.6,51.2,84,59198987,8069500416,Leading,1.2,Pulling back,new
 283,GIB,CGI Inc.,85.78,-9.9,43.9,84,34982933,17508509696,Leading,2.5,Pulling back,kept
-284,TX,Ternium S.A.,53.35,-11.4,44.5,84,21704849,10473014272,Leading,3.8,Above,kept
+284,TX,"Ternium S.A. Ternium S.A. American Depositary Shares (each representing ten shares, USD1.00 par value)",53.35,-11.4,44.5,84,21704849,,Leading,3.8,Above,kept
 285,AMZN,"Amazon.com, Inc.",274.21,-4.5,39.9,83,10414852981,2965070413824,Leading,4.9,Above,kept
 286,VRSK,"Verisk Analytics, Inc.",215.45,-4.8,38.2,83,398526882,27639308288,Leading,3.9,Above,kept
 287,ZBH,"Zimmer Biomet Holdings, Inc.",106.63,-5.3,34.8,83,202468749,20180142080,Leading,1.4,Pulling back,kept
@@ -305,15 +305,15 @@ rank,ticker,name,price,pct_from_52w_high,pct_above_52w_low,rs,avg_dollar_volume_
 304,META,"Meta Platforms, Inc.",736.89,-5.5,41.6,81,9445567238,1883668611072,Leading,8.3,Above,new
 305,GM,General Motors Company,91.67,-2.2,30.2,81,929766947,77328179200,Leading,6.9,Above,new
 306,EMR,Emerson Electric Co.,164.39,-4.6,34.0,81,493398184,90256179200,Leading,2.1,Pulling back,kept
-307,NBIX,"Neurocrine Biosciences, Inc.",164.42,-11.7,34.6,81,272867026,16642368512,Leading,0.3,Pulling back,new
-308,TOST,"Toast, Inc.",34.37,-7.6,54.4,81,246109508,19968968704,Leading,2.8,Pulling back,new
-309,CCK,"Crown Holdings, Inc.",122.12,-3.4,33.7,81,105503384,13195245568,Leading,1.0,Pulling back,kept
-310,TNL,Travel + Leisure Co.,79.77,-7.6,30.8,81,64770887,4806515712,Leading,-0.1,Below,kept
-311,ICUI,"ICU Medical, Inc.",170.53,-11.6,50.4,81,40901925,4264972288,Leading,0.5,Pulling back,kept
-312,PAYO,Payoneer Global Inc.,7.2,-0.8,76.5,81,24808411,2454616576,Leading,-0.0,Below,new
-313,IBM,International Business Machines Corporation,284.53,-14.4,42.8,80,1927231965,268915228672,Leading,5.7,Above,kept
-314,SPGI,S&P Global Inc.,470.15,-10.0,30.2,80,723353406,136296480768,Leading,1.9,Pulling back,new
-315,DHR,Danaher Corporation,239.49,-1.4,48.8,80,696025128,168488599552,Leading,3.3,Above,kept
+307,TOST,"Toast, Inc.",34.37,-7.6,54.4,81,246109508,19968968704,Leading,2.8,Pulling back,new
+308,CCK,"Crown Holdings, Inc.",122.12,-3.4,33.7,81,105503384,13195245568,Leading,1.0,Pulling back,kept
+309,TNL,Travel + Leisure Co.,79.77,-7.6,30.8,81,64770887,4806515712,Leading,-0.1,Below,kept
+310,ICUI,"ICU Medical, Inc.",170.53,-11.6,50.4,81,40901925,4264972288,Leading,0.5,Pulling back,kept
+311,PAYO,Payoneer Global Inc.,7.2,-0.8,76.5,81,24808411,2454616576,Leading,-0.0,Below,new
+312,IBM,International Business Machines Corporation,284.53,-14.4,42.8,80,1927231965,268915228672,Leading,5.7,Above,kept
+313,SPGI,S&P Global Inc.,470.15,-10.0,30.2,80,723353406,136296480768,Leading,1.9,Pulling back,new
+314,DHR,Danaher Corporation,239.49,-1.4,48.8,80,696025128,168488599552,Leading,3.3,Above,kept
+315,NBIX,"Neurocrine Biosciences, Inc.",164.42,-11.7,34.6,80,272867026,16642368512,Leading,0.3,Pulling back,new
 316,GEHC,GE HealthCare Technologies Inc.,79.63,-11.3,35.5,80,257087224,36003733504,Leading,0.3,Pulling back,new
 317,DT,"Dynatrace, Inc.",52.82,-20.3,67.0,80,238707940,15156388864,Leading,6.0,Above,new
 318,BRO,"Brown & Brown, Inc.",74.2,-8.9,37.9,80,165864488,24611532800,Leading,1.2,Pulling back,kept
@@ -321,6 +321,5 @@ rank,ticker,name,price,pct_from_52w_high,pct_above_52w_low,rs,avg_dollar_volume_
 320,SOLV,Solventum Corporation,90.23,-4.2,44.6,80,93882675,15335211008,Leading,3.4,Above,new
 321,HRI,Herc Holdings Inc.,152.71,-18.9,72.7,80,55308303,5110195200,Leading,3.7,Above,new
 322,CWST,"Casella Waste Systems, Inc.",97.67,-9.5,31.9,80,49331029,6216123392,Leading,0.8,Pulling back,new
-323,CUZ,Cousins Properties Incorporated,30.05,-8.8,42.9,80,48825217,4947000832,Leading,2.1,Pulling back,new
-324,IMAX,IMAX Corporation,50.02,-13.4,52.9,80,45187171,2761249024,Leading,1.5,Pulling back,new
-325,WAY,Waystar Holding Corp.,28.23,-18.5,63.6,80,39832091,5431216640,Leading,2.1,Pulling back,new
+323,IMAX,IMAX Corporation,50.02,-13.4,52.9,80,45187171,2761249024,Leading,1.5,Pulling back,new
+324,WAY,Waystar Holding Corp.,28.23,-18.5,63.6,80,39832091,5431216640,Leading,2.1,Pulling back,new

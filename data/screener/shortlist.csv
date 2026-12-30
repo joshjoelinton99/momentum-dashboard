@@ -1,319 +1,318 @@
 rank,ticker,name,price,pct_from_52w_high,pct_above_52w_low,rs,avg_dollar_volume_20d,market_cap,luk_tier,pct_vs_ema21,ema21_state,change
-1,MRNA,"Moderna, Inc.",234.82,-16.9,708.1,99,2629157265,95013093376,Leading,-1.7,Below,kept
-2,NTSK,"Netskope, Inc.",40.38,-0.9,426.8,99,463278651,16821447680,Leading,15.5,Above,kept
-3,CDNA,"CareDx, Inc.",81.28,-13.1,422.4,99,162815207,4270677504,Leading,-2.3,Below,kept
-4,PANW,"Palo Alto Networks, Inc.",500.11,-1.3,258.3,98,3709433658,410590281728,Leading,10.4,Above,kept
-5,S,"SentinelOne, Inc.",34.83,-0.7,194.9,98,436840884,12083105792,Leading,11.3,Above,kept
-6,GKOS,Glaukos Corporation,278.36,-1.1,196.3,98,348777364,16478040064,Leading,5.3,Above,kept
-7,BB,BlackBerry Limited,13.04,-4.3,317.9,98,209061654,7615647744,Leading,13.4,Above,kept
-8,ORKA,"Oruka Therapeutics, Inc.",119.57,-3.9,373.9,98,205277809,9383977984,Leading,7.8,Above,kept
-9,TENB,"Tenable Holdings, Inc.",57.96,-1.3,268.5,98,176840139,6057261568,Leading,9.1,Above,kept
-10,HNGE,"Hinge Health, Inc.",130.76,-2.4,334.7,98,171268612,10627035136,Leading,5.8,Above,kept
-11,KOD,Kodiak Sciences Inc.,112.68,-23.0,439.7,98,154312310,7819490816,Leading,-2.7,Below,kept
-12,LIFE,Ethos Technologies Inc.,46.58,-6.8,392.9,98,81585635,3028408064,Leading,13.5,Above,kept
-13,REPL,"Replimune Group, Inc.",23.24,-14.7,1449.3,98,59531565,2203161344,Leading,-0.6,Below,kept
-14,XNCR,"Xencor, Inc.",35.86,-17.2,245.6,98,53153056,2690923264,Leading,-4.4,Below,kept
-15,XERS,"Xeris Biopharma Holdings, Inc.",20.46,-4.0,289.7,98,47724800,3738042368,Leading,5.9,Above,kept
-16,ETON,"Eton Pharmaceuticals, Inc.",66.83,-11.3,368.3,98,46347603,1927525376,Leading,0.6,Pulling back,kept
-17,RPD,"Rapid7, Inc.",21.53,-1.9,333.2,98,44996335,1475575168,Leading,14.6,Above,kept
-18,ATEX,Anterix Inc.,102.9,-11.3,388.1,98,35981533,2024222080,Leading,0.2,Pulling back,kept
-19,PRCH,"Porch Group, Inc.",23.72,-2.4,273.0,98,33177313,2711952128,Leading,4.3,Above,kept
-20,GDYN,"Grid Dynamics Holdings, Inc.",15.44,-3.5,202.2,98,21526472,1240925824,Leading,4.8,Above,kept
-21,OKTA,"Okta, Inc.",230.97,-5.7,268.6,97,815832488,40411607040,Leading,7.2,Above,kept
-22,SN,"SharkNinja, Inc.",248.53,-7.7,156.6,97,670144392,35020734464,Leading,2.2,Pulling back,kept
-23,RBRK,"Rubrik, Inc.",143.73,-0.3,240.2,97,577984642,30064543744,Leading,16.1,Above,kept
-24,QLYS,"Qualys, Inc.",242.76,-5.2,225.8,97,183318506,8474609664,Leading,6.4,Above,kept
-25,ALKS,Alkermes plc,66.84,-4.4,147.6,97,158698565,11232029696,Leading,12.5,Above,kept
-26,NAVN,"Navan, Inc.",31.87,-8.8,293.2,97,155500438,8419203584,Leading,3.1,Above,kept
-27,LIND,"Lindblad Expeditions Holdings, Inc.",40.38,-0.9,190.3,97,136868819,2651405568,Leading,2.7,Pulling back,kept
-28,MGNI,"Magnite, Inc.",33.19,-2.1,206.7,97,129567277,4764738560,Leading,7.6,Above,kept
-29,BRZE,"Braze, Inc.",46.65,-0.3,205.7,97,126309651,5351651840,Leading,0.6,Pulling back,kept
-30,RLAY,"Relay Therapeutics, Inc.",25.21,-4.0,259.6,97,92512998,5570387968,Leading,12.7,Above,kept
-31,ATEN,"A10 Networks, Inc.",46.3,-2.8,175.6,97,88857696,3702755328,Leading,16.0,Above,kept
-32,AXGN,"Axogen, Inc.",67.73,-0.4,145.9,97,81902309,4045561600,Leading,6.9,Above,kept
-33,VRDN,"Viridian Therapeutics, Inc.",40.49,-2.3,207.2,97,80484243,4597413888,Leading,5.3,Above,kept
-34,KNSA,"Kiniksa Pharmaceuticals International, plc",103.92,-6.7,180.7,97,63818337,8165171200,Leading,0.6,Pulling back,kept
-35,SG,"Sweetgreen, Inc.",12.69,-12.4,182.6,97,61237372,1512794368,Leading,0.7,Pulling back,kept
-36,ECO,Okeanis Eco Tankers Corp.,91.83,-10.5,189.2,97,49869798,3585470720,Leading,9.1,Above,kept
-37,UPBD,"Upbound Group, Inc.",31.12,-8.6,107.7,97,46585603,1814370176,Leading,4.1,Above,kept
-38,APPN,Appian Corporation,57.1,-2.8,206.5,97,45464761,4075991552,Leading,3.0,Above,kept
-39,SGRY,"Surgery Partners, Inc.",27.53,-1.3,141.3,97,44556075,3603160064,Leading,4.0,Above,kept
-40,AMPL,"Amplitude, Inc.",18.91,-8.0,243.2,97,40694640,2410986240,Leading,1.0,Pulling back,kept
-41,VIA,"Via Transportation, Inc.",42.3,-12.5,226.6,97,39570923,3480946688,Leading,0.5,Pulling back,kept
-42,AZTA,"Azenta, Inc.",50.07,-3.7,214.3,97,36993066,2103215616,Leading,3.3,Above,kept
-43,RDWR,Radware Ltd.,48.88,-1.7,122.0,97,29464641,2056992000,Leading,13.4,Above,kept
-44,CRWD,"CrowdStrike Holdings, Inc.",259.28,-9.7,202.6,96,2735337972,267213078528,Leading,5.4,Above,kept
-45,ZS,"Zscaler, Inc.",289.85,-6.4,152.9,96,660320377,47572705280,Leading,8.0,Above,kept
-46,U,Unity Software Inc.,53.79,-4.3,220.6,96,499234985,23873546240,Leading,5.9,Above,kept
-47,P,"Everpure, Inc.",137.76,-12.6,142.6,96,324813156,46096584704,Leading,12.1,Above,kept
-48,FROG,JFrog Ltd.,116.29,-6.3,241.5,96,324083536,14492352512,Leading,2.7,Pulling back,kept
-49,CRL,"Charles River Laboratories International, Inc.",361.4,-4.8,147.2,96,298661482,17317371904,Leading,4.9,Above,kept
-50,ANF,Abercrombie & Fitch Co.,193.04,-2.3,177.0,96,227890344,8053613056,Leading,7.8,Above,kept
-51,SAIL,"SailPoint, Inc.",28.04,-3.0,172.2,96,212555248,16132020224,Leading,9.7,Above,kept
-52,GMAB,Genmab A/S,53.17,-13.0,125.1,96,186334906,32891750400,Leading,-0.9,Below,kept
-53,ZETA,Zeta Global Holdings Corp.,36.55,-7.1,154.4,96,155200048,9610658816,Leading,2.1,Pulling back,kept
-54,LFST,"LifeStance Health Group, Inc.",14.52,-7.3,134.0,96,138391743,5505110528,Leading,-0.3,Below,kept
-55,RXO,"RXO, Inc.",29.8,-0.7,166.5,96,107419399,4916683264,Leading,1.6,Pulling back,kept
-56,SYRE,"Spyre Therapeutics, Inc.",102.57,-7.7,266.3,96,107080017,9740989440,Leading,-0.9,Below,kept
-57,MBX,"MBX Biosciences, Inc.",68.44,-20.3,161.8,96,105201226,3812861952,Leading,-1.7,Below,kept
-58,NSIT,"Insight Enterprises, Inc.",175.91,-3.4,176.5,96,98491109,5068047872,Leading,5.2,Above,kept
-59,XMTR,"Xometry, Inc.",119.96,-5.9,234.5,96,71571563,6914244096,Leading,5.0,Above,kept
-60,HAE,Haemonetics Corporation,134.94,-1.0,164.6,96,69745798,6144832000,Leading,4.4,Above,kept
-61,FIGS,"FIGS, Inc.",21.96,-9.5,139.5,96,67801505,3640344576,Leading,-0.7,Below,kept
-62,EXTR,"Extreme Networks, Inc.",33.26,-3.0,146.7,96,52518495,4363408896,Leading,10.0,Above,new
-63,ADPT,Adaptive Biotechnologies Corporation,31.59,-6.0,163.3,96,50749996,5113684480,Leading,1.9,Pulling back,kept
-64,CON,"Concentra Group Holdings Parent, Inc.",46.1,-0.4,142.0,96,44722759,5795587584,Leading,4.8,Above,kept
-65,AMLX,"Amylyx Pharmaceuticals, Inc.",32.02,-22.2,195.7,96,41218059,4116584192,Leading,-0.0,Below,kept
-66,VCEL,Vericel Corporation,62.43,-3.2,115.6,96,38575721,3185788416,Leading,2.2,Pulling back,kept
-67,VSTS,Vestis Corporation,16.63,-4.2,175.8,96,36879070,2197947904,Leading,2.7,Pulling back,kept
-68,PD,"PagerDuty, Inc.",16.91,-6.4,196.7,96,30392380,1319897984,Leading,3.5,Above,kept
-69,IRWD,"Ironwood Pharmaceuticals, Inc.",6.33,-4.7,114.6,96,23283643,1047936256,Leading,6.8,Above,kept
-70,IBTA,"Ibotta, Inc.",55.05,-17.1,188.2,96,22755513,1296275456,Leading,-1.1,Below,kept
-71,NET,"Cloudflare, Inc.",393.82,-1.6,148.0,95,2121690436,141142048768,Leading,9.9,Above,kept
-72,HUM,Humana Inc.,439.91,-5.0,169.7,95,553761502,52834619392,Leading,3.2,Above,kept
-73,KYMR,"Kymera Therapeutics, Inc.",152.08,-16.6,129.7,95,313574169,15018675200,Leading,-1.7,Below,kept
-74,GTLB,GitLab Inc.,52.87,-9.6,182.3,95,226504375,8792281088,Leading,3.5,Above,kept
-75,TGTX,"TG Therapeutics, Inc.",64.76,-9.7,142.0,95,183758108,9788333056,Leading,-1.2,Below,kept
-76,BOX,"Box, Inc.",45.08,-11.8,111.2,95,143132295,6230665216,Leading,-1.5,Below,kept
-77,FRO,Frontline plc,52.09,-12.8,154.5,95,128655236,11596426240,Leading,8.2,Above,kept
-78,CVLT,"Commvault Systems, Inc.",187.38,-0.5,161.2,95,125044805,7666201600,Leading,7.8,Above,kept
-79,ADT,ADT Inc.,9.97,-0.3,65.3,95,119640402,7292608000,Leading,0.9,Pulling back,kept
-80,MANE,"Veradermics, Incorporated",149.08,-4.8,365.9,95,75973842,6290501120,Leading,5.5,Above,kept
-81,CRTO,Criteo S.A.,26.53,-0.7,90.2,95,65694580,1307333248,Leading,9.9,Above,kept
-82,VAC,Marriott Vacations Worldwide Corporation,125.59,-4.4,139.3,95,63073861,4322677248,Leading,4.7,Above,kept
-83,ACHC,"Acadia Healthcare Company, Inc.",36.58,-7.9,220.0,95,54762173,3400721664,Leading,3.2,Above,kept
-84,TBBB,BBB Foods Inc.,64.18,-8.7,113.2,95,52458735,7737718784,Leading,-1.7,Below,kept
-85,PGNY,"Progyny, Inc.",38.32,-1.5,138.0,95,42427906,2822166016,Leading,4.1,Above,kept
-86,AVPT,"AvePoint, Inc.",18.97,-3.2,114.7,95,41273884,3985154560,Leading,3.6,Above,kept
-87,BHC,Bausch Health Companies Inc.,8.61,-9.1,98.8,95,28992421,3222436352,Leading,-0.0,Below,kept
-88,FTRE,Fortrea Holdings Inc.,23.26,-11.1,172.0,95,28477854,2244590080,Leading,7.4,Above,kept
-89,ULCC,"Frontier Group Holdings, Inc.",8.1,-15.6,168.2,95,25511815,1866382208,Leading,-0.9,Below,kept
-90,ANET,"Arista Networks, Inc.",234.69,-0.7,103.3,94,1555373398,296507899904,Leading,12.1,Above,kept
-91,ROIV,Roivant Sciences Ltd.,43.85,-8.0,111.0,94,613701528,31772018688,Leading,1.9,Pulling back,kept
-92,BIIB,Biogen Inc.,303.62,-2.3,89.3,94,470759321,44881174528,Leading,4.3,Above,kept
-93,GEN,Gen Digital Inc.,32.56,-1.5,83.1,94,296801699,19317069824,Leading,3.4,Above,kept
-94,BAH,Booz Allen Hamilton Holding Corporation,107.92,-4.1,81.4,94,285673506,12799596544,Leading,5.7,Above,new
-95,CHYM,"Chime Financial, Inc.",33.66,-8.9,112.0,94,247950646,12918093824,Leading,-0.2,Below,kept
-96,CDW,CDW Corporation,188.68,-1.4,94.3,94,230301049,23549022208,Leading,5.6,Above,kept
-97,THC,Tenet Healthcare Corporation,310.89,-1.4,97.3,94,204870398,24743114752,Leading,6.2,Above,kept
-98,PCOR,"Procore Technologies, Inc.",75.21,-9.3,97.8,94,181008913,11251322880,Leading,0.2,Pulling back,kept
-99,BILL,"BILL Holdings, Inc.",61.67,-7.4,96.3,94,173685534,5306562048,Leading,0.9,Pulling back,kept
-100,BIP,Brookfield Infrastructure Partners Inc.,51.1,-1.4,53.9,94,149262673,57540489216,Leading,8.2,Above,kept
-101,PCTY,Paylocity Holding Corporation,181.01,-5.7,94.7,94,99837229,9405879296,Leading,1.7,Pulling back,kept
-102,RELY,"Remitly Global, Inc.",27.06,-4.7,123.6,94,98161188,5791180288,Leading,7.0,Above,kept
-103,GEO,"The GEO Group, Inc.",33.13,-5.8,164.8,94,87014463,4360557056,Leading,-0.2,Below,kept
-104,INSW,"International Seaways, Inc.",111.36,-11.8,141.6,94,75886297,5696659456,Leading,7.3,Above,kept
-105,FLYW,Flywire Corporation,22.44,-8.5,112.7,94,54609118,2791898368,Leading,0.4,Pulling back,kept
-106,CHEF,"The Chefs' Warehouse, Inc.",118.03,-2.0,108.7,94,50517177,5129925632,Leading,4.8,Above,kept
-107,EXPO,"Exponent, Inc.",94.28,-1.0,81.6,94,41628897,4483245056,Leading,2.1,Pulling back,kept
-108,NEO,"NeoGenomics, Inc.",18.15,-9.9,156.7,94,33334162,2348418816,Leading,2.2,Pulling back,kept
-109,TRMD,TORM plc,39.51,-8.8,104.3,94,32320949,4064627456,Leading,8.0,Above,kept
-110,BBNX,"Beta Bionics, Inc.",25.77,-20.9,192.8,94,29852645,1401039360,Leading,16.7,Above,kept
-111,AVAH,Aveanna Healthcare Holdings Inc.,13.3,-9.6,124.3,94,25974960,2904847616,Leading,4.2,Above,kept
-112,ANRO,"Alto Neuroscience, Inc.",34.35,-8.4,146.9,94,23109757,1377799680,Leading,7.4,Above,kept
-113,CMBT,Cmb.Tech NV,20.83,-1.7,122.3,94,20565057,6044236288,Leading,8.6,Above,kept
-114,VLO,Valero Energy Corporation,366.07,-20.7,127.4,93,959998347,102091218944,Leading,3.4,Above,new
-115,REGN,"Regeneron Pharmaceuticals, Inc.",1040.0,-2.6,75.8,93,838073162,107585773568,Leading,2.3,Pulling back,kept
-116,NTAP,"NetApp, Inc.",200.73,-16.7,114.2,93,386027845,39232147456,Leading,7.4,Above,kept
-117,CPAY,"Corpay, Inc.",470.14,-2.0,67.2,93,301293782,30075715584,Leading,2.9,Pulling back,kept
-118,PTC,PTC Inc.,196.95,-0.1,81.5,93,252680840,21472608256,Leading,0.4,Pulling back,kept
-119,ICLR,ICON Public Limited Company,215.68,-1.5,224.0,93,154127459,16148363264,Leading,3.7,Above,kept
-120,RVTY,"Revvity, Inc.",158.08,-8.0,94.6,93,150667461,17647855616,Leading,2.0,Pulling back,kept
-121,ONC,BeOne Medicines AG,446.82,-2.4,75.9,93,139250587,51038498816,Leading,1.7,Pulling back,kept
-122,RAL,Ralliant Corporation,81.03,-1.1,117.4,93,110486030,8984628224,Leading,8.0,Above,kept
-123,DHT,"DHT Holdings, Inc.",24.35,-9.5,109.2,93,84062674,4338216960,Leading,8.7,Above,kept
-124,PI,"Impinj, Inc.",201.83,-7.2,131.0,93,82035096,6228388864,Leading,4.2,Above,kept
-125,EXLS,"ExlService Holdings, Inc.",45.78,-2.5,84.2,93,77143810,6903108096,Leading,3.2,Above,kept
-126,AMRX,"Amneal Pharmaceuticals, Inc.",22.18,-7.1,89.4,93,52245535,7727794688,Leading,1.0,Pulling back,kept
-127,GRDN,"Guardian Pharmacy Services, Inc.",51.09,-7.7,94.0,93,48075654,3236751872,Leading,-0.4,Below,kept
-128,PLMR,"Palomar Holdings, Inc.",177.35,-0.5,75.9,93,41959864,4663409152,Leading,5.4,Above,kept
-129,NAT,Nordic American Tankers Limited,7.79,-12.3,131.8,93,41655931,1649537664,Leading,11.6,Above,kept
-130,PRG,"PROG Holdings, Inc.",46.21,-3.2,83.5,93,25032067,1802036352,Leading,5.4,Above,kept
-131,VERX,"Vertex, Inc.",17.44,-14.9,70.8,93,21598654,2829950208,Leading,-0.1,Below,kept
-132,CRAI,"CRA International, Inc.",234.91,-2.6,77.7,93,20088824,1474557824,Leading,2.7,Pulling back,new
-133,NUE,Nucor Corporation,278.66,-3.1,79.6,92,390687299,62682943488,Leading,6.2,Above,kept
-134,GH,"Guardant Health, Inc.",175.23,-8.3,135.1,92,308223424,23706159104,Leading,3.5,Above,kept
-135,ILMN,"Illumina, Inc.",234.18,-24.3,107.9,92,293979302,35408015360,Leading,5.2,Above,kept
-136,LH,Labcorp Holdings Inc.,382.61,-1.6,56.2,92,243505881,31067930624,Leading,1.4,Pulling back,kept
-137,BTSG,"BrightSpring Health Services, Inc.",69.1,-6.3,87.4,92,239225912,13749835776,Leading,1.6,Pulling back,kept
-138,DUOL,"Duolingo, Inc.",172.68,-10.5,96.5,92,158328255,8146741760,Leading,4.4,Above,kept
-139,SIRI,Sirius XM Holdings Inc.,33.55,-2.6,69.7,92,122162328,11289128960,Leading,3.7,Above,kept
-140,VNT,Vontier Corporation,44.58,-7.5,63.6,92,78592235,5920224256,Leading,2.4,Pulling back,new
-141,WEN,The Wendy's Company,9.61,-2.8,61.8,92,61113309,1837844224,Leading,2.6,Pulling back,kept
-142,PRGO,Perrigo Company plc,16.58,-2.9,79.6,92,31474945,2301335040,Leading,2.9,Pulling back,kept
-143,LPG,Dorian LPG Ltd.,49.52,-17.4,107.5,92,28427938,2127541504,Leading,2.7,Pulling back,kept
-144,BJRI,"BJ's Restaurants, Inc.",66.03,-11.5,97.9,92,24504515,1446047744,Leading,3.6,Above,kept
-145,DIS,The Walt Disney Company,135.3,-1.0,46.8,91,1669898637,231096418304,Leading,4.1,Above,kept
-146,MCK,McKesson Corporation,1098.5,-2.1,51.8,91,726903932,126829142016,Leading,2.9,Pulling back,kept
-147,ADP,"Automatic Data Processing, Inc.",319.25,-2.4,69.7,91,704344859,126026948608,Leading,2.4,Pulling back,kept
-148,MSI,"Motorola Solutions, Inc.",569.8,-0.8,51.9,91,606662487,94207270912,Leading,3.2,Above,kept
-149,ARGX,argenx SE,1152.58,-5.2,74.1,91,417993443,72481226752,Leading,3.4,Above,kept
-150,HPQ,HP Inc.,32.7,-9.7,86.2,91,388214495,28966105088,Leading,7.0,Above,kept
-151,DLTR,"Dollar Tree, Inc.",153.58,-2.2,78.8,91,326119583,28553521152,Leading,4.7,Above,kept
-152,CHKP,Check Point Software Technologies Ltd.,186.31,-4.7,66.0,91,246868071,19022368768,Leading,7.6,Above,kept
-153,IBN,ICICI Bank Limited,37.1,-2.7,47.9,91,230566659,133326913536,Leading,1.5,Pulling back,kept
-154,CLF,Cleveland-Cliffs Inc.,13.7,-10.7,77.2,91,224372112,7817013760,Leading,13.3,Above,kept
-155,SYNA,Synaptics Incorporated,117.39,-21.3,81.9,91,139096359,4663730688,Leading,0.4,Pulling back,kept
-156,LIVN,LivaNova PLC,96.16,-4.2,70.4,91,57774769,5297147904,Leading,0.3,Pulling back,kept
-157,TPC,Tutor Perini Corporation,103.71,-1.2,55.3,91,57514108,5451942912,Leading,5.7,Above,kept
-158,TGLS,Tecnoglass Holdings Inc.,55.04,-8.1,61.6,91,39410046,2441822976,Leading,1.0,Pulling back,kept
-159,HURN,Huron Consulting Group Inc.,180.76,-11.1,113.0,91,35266153,2852528384,Leading,0.9,Pulling back,kept
-160,PACS,"PACS Group, Inc.",51.26,-2.0,74.6,91,30901687,8136167936,Leading,4.5,Above,kept
-161,WWW,"Wolverine World Wide, Inc.",23.47,-12.9,67.6,91,28951615,1926577920,Leading,-0.5,Below,kept
-162,UFPT,"UFP Technologies, Inc.",329.88,-3.6,89.7,91,28006696,2555575808,Leading,4.2,Above,kept
-163,ENR,"Energizer Holdings, Inc.",27.11,-7.3,72.1,91,26843594,1868964480,Leading,1.1,Pulling back,kept
-164,PLTR,Palantir Technologies Inc.,206.82,-2.9,94.4,90,3583222568,498332303360,Leading,8.5,Above,kept
-165,SHOP,Shopify Inc.,175.07,-5.1,86.2,90,2839385442,225231405056,Leading,7.6,Above,kept
-166,V,Visa Inc.,447.08,-0.3,52.1,90,2682268914,833490845696,Leading,3.6,Above,kept
-167,NDAQ,"Nasdaq, Inc.",114.51,-2.9,49.6,90,411573956,63548784640,Leading,2.6,Pulling back,kept
-168,IDXX,"IDEXX Laboratories, Inc.",730.1,-0.7,45.8,90,358732024,57521848320,Leading,2.8,Pulling back,kept
-169,TLN,Talen Energy Corporation,444.7,-1.1,59.0,90,358183400,19346812928,Leading,12.3,Above,kept
-170,RYTM,"Rhythm Pharmaceuticals, Inc.",127.8,-0.9,71.5,90,310637404,8879419392,Leading,3.3,Above,kept
-171,VRSN,"VeriSign, Inc.",343.37,-0.1,64.4,90,305163090,30800287744,Leading,4.2,Above,kept
-172,A,"Agilent Technologies, Inc.",184.84,-2.2,70.6,90,303241320,52097044480,Leading,1.6,Pulling back,kept
-173,DGX,Quest Diagnostics Incorporated,271.42,-1.3,58.6,90,249667645,29861378048,Leading,1.6,Pulling back,kept
-174,AHR,"American Healthcare REIT, Inc.",65.73,-1.5,46.7,90,218409822,15253858304,Leading,5.3,Above,kept
-175,EAT,"Brinker International, Inc.",216.7,-15.0,73.4,90,190731104,9002302464,Leading,2.6,Pulling back,kept
-176,ARMK,Aramark,61.37,-2.0,70.3,90,148762753,16166452224,Leading,3.8,Above,kept
-177,MOH,"Molina Healthcare, Inc.",230.78,-5.8,90.6,90,141221571,12046715904,Leading,6.5,Above,kept
-178,BAX,Baxter International Inc.,26.3,-12.3,67.2,90,131021240,13606256640,Leading,1.2,Pulling back,kept
-179,PTGX,"Protagonist Therapeutics, Inc.",149.41,-7.1,94.0,90,111976413,9752007680,Leading,3.2,Above,kept
-180,TFX,Teleflex Incorporated,163.02,-4.6,62.7,90,105880602,6465579008,Leading,-0.4,Below,kept
-181,ZIM,ZIM Integrated Shipping Services Ltd.,33.6,-0.7,67.4,90,45896773,4053808640,Leading,4.2,Above,kept
-182,SONO,"Sonos, Inc.",20.31,-3.3,63.3,90,38155504,2389278464,Leading,5.5,Above,kept
-183,SLDE,"Slide Insurance Holdings, Inc.",26.32,-9.7,67.4,90,37001651,3085984512,Leading,2.2,Pulling back,kept
-184,TNK,Teekay Tankers Ltd.,96.14,-13.1,88.7,90,26279854,3335455744,Leading,6.0,Above,kept
-185,TXN,Texas Instruments Incorporated,295.19,-11.6,70.2,89,2080617150,269735854080,Leading,3.0,Above,kept
-186,AMGN,Amgen Inc.,474.83,-2.8,49.2,89,1332703565,256840990720,Leading,0.8,Pulling back,kept
-187,TMO,Thermo Fisher Scientific Inc.,727.25,-0.3,67.1,89,1248054065,269457670144,Leading,3.3,Above,kept
-188,ABNB,"Airbnb, Inc.",182.44,-7.8,57.9,89,818564010,108869648384,Leading,-0.2,Below,kept
-189,CAH,"Cardinal Health, Inc.",279.77,-2.3,55.0,89,552760273,64665100288,Leading,3.1,Above,kept
-190,TRGP,Targa Resources Corp.,315.61,-0.9,81.8,89,430940173,67687112704,Leading,4.0,Above,kept
-191,WAT,Waters Corporation,485.06,-1.4,71.5,89,376682222,47674429440,Leading,2.0,Pulling back,kept
-192,BDX,"Becton, Dickinson and Company",213.05,-4.4,52.1,89,345841703,57865736192,Leading,1.2,Pulling back,kept
-193,IQV,IQVIA Holdings Inc.,275.4,-3.2,78.3,89,309974502,45385920512,Leading,3.5,Above,kept
-194,KNTK,Kinetik Holdings Inc.,59.22,-2.8,70.9,89,141625967,10199537664,Leading,2.7,Pulling back,kept
-195,WMG,Warner Music Group Corp.,34.05,-3.9,45.9,89,56638332,17910861824,Leading,2.5,Pulling back,kept
-196,CXW,"CoreCivic, Inc.",32.01,-12.4,103.4,89,45844384,2768803328,Leading,1.3,Pulling back,kept
-197,PVLA,"Palvella Therapeutics, Inc.",163.05,-14.2,125.8,89,40302373,2383539456,Leading,-1.6,Below,kept
-198,ARQT,"Arcutis Biotherapeutics, Inc.",33.27,-4.4,72.4,89,40078083,4207159040,Leading,4.4,Above,kept
-199,TDOC,"Teladoc Health, Inc.",8.18,-17.3,85.9,89,32385925,1491162368,Leading,0.3,Pulling back,kept
-200,FWONA,Formula One Group,108.49,-4.8,47.2,89,28269243,27619588096,Leading,2.2,Pulling back,kept
-201,MA,Mastercard Incorporated,682.01,-0.6,46.8,88,1889197181,594150817792,Leading,2.9,Pulling back,kept
-202,LNG,"Cheniere Energy, Inc.",314.16,-5.0,67.0,88,1589895728,64152702976,Leading,1.1,Pulling back,kept
-203,AJG,Arthur J. Gallagher & Co.,287.76,-3.2,50.9,88,389347488,73785982976,Leading,2.2,Pulling back,kept
-204,DRI,"Darden Restaurants, Inc.",245.98,-1.8,34.2,88,287504526,27830970368,Leading,3.3,Above,kept
-205,VLTO,Veralto Corporation,117.88,-3.4,47.3,88,230694858,28661557248,Leading,1.2,Pulling back,kept
-206,IOT,Samsara Inc.,43.28,-4.5,85.1,88,207797264,25426989056,Leading,3.0,Pulling back,kept
-207,CACI,CACI International Inc,702.52,-5.3,61.6,88,168896082,15604259840,Leading,0.7,Pulling back,kept
-208,COKE,"Coca-Cola Consolidated, Inc.",232.42,-0.1,62.7,88,121027763,15470873600,Leading,6.5,Above,kept
-209,G,Genpact Limited,43.27,-10.6,61.2,88,102992737,7235912192,Leading,0.2,Pulling back,kept
-210,MSGK,MSG Knickerbockers Corp.,332.54,-2.5,76.6,88,78508037,8020538368,Leading,2.2,Pulling back,kept
-211,RELX,RELX PLC,42.78,-2.1,55.2,88,68115794,74110345216,Leading,2.9,Pulling back,kept
-212,FRHC,Freedom Holdings Corp.,186.37,-7.0,72.6,88,54854628,11891298304,Leading,2.2,Pulling back,kept
-213,OUT,OUTFRONT Media Inc.,34.24,-2.1,45.3,88,50373977,6031967744,Leading,3.0,Above,kept
-214,UNFI,"United Natural Foods, Inc.",54.25,-6.1,69.2,88,45141628,3257925376,Leading,1.9,Pulling back,kept
-215,BATRK,"Atlanta Braves Holdings, Inc.",59.13,-0.8,55.1,88,27155087,3813826816,Leading,4.2,Above,kept
-216,SMA,"SmartStop Self Storage REIT, Inc.",39.33,-5.4,33.7,88,26904444,2257974528,Leading,0.2,Pulling back,kept
-217,PLUS,ePlus inc.,105.83,-0.7,44.8,88,24825681,2749314048,Leading,5.2,Above,kept
-218,PAY,"Paymentus Holdings, Inc.",35.08,-22.6,74.4,88,23087557,4423979520,Leading,0.8,Pulling back,kept
-219,WELL,Welltower Inc.,265.3,-0.9,46.2,87,804852549,194626682880,Leading,4.2,Above,kept
-220,SPOT,Spotify Technology S.A.,619.51,-5.8,53.0,87,728184625,127325077504,Leading,0.7,Pulling back,kept
-221,CTAS,Cintas Corporation,229.5,-1.7,42.4,87,510617904,91160616960,Leading,2.6,Pulling back,kept
-222,MRSH,"Marsh & McLennan Companies, Inc.",214.74,-2.3,37.1,87,485923471,102111952896,Leading,2.2,Pulling back,kept
-223,EW,Edwards Lifesciences Corporation,105.39,-3.3,41.2,87,404837481,60599250944,Leading,0.1,Pulling back,kept
-224,AER,AerCap Holdings N.V.,177.82,-2.9,36.4,87,276482732,27004387328,Leading,3.1,Above,kept
-225,EXPD,"Expeditors International of Washington, Inc.",203.71,-2.7,57.2,87,222092979,26301134848,Leading,1.7,Pulling back,kept
-226,BBIO,"BridgeBio Pharma, Inc.",86.28,-7.6,38.0,87,208994247,16807411712,Leading,-1.8,Below,kept
-227,CCC,CCC Intelligent Solutions Holdings Inc.,7.75,-10.7,90.0,87,91515186,4583614464,Leading,0.4,Pulling back,kept
-228,R,"Ryder System, Inc.",278.17,-9.4,50.3,87,81773614,10631301120,Leading,0.2,Pulling back,new
-229,TAK,Takeda Pharmaceutical Company Limited,21.55,-7.2,45.2,87,74642182,68850049024,Leading,-0.7,Below,kept
-230,BCO,The Brink's Company,127.3,-6.7,39.8,87,64679732,5244861952,Leading,2.0,Pulling back,kept
-231,CPA,"Copa Holdings, S.A.",159.16,-1.7,48.1,87,39353806,6497137152,Leading,3.7,Above,kept
-232,LION,Lionsgate Studios Corp.,13.32,-20.2,68.8,87,35356287,3967461120,Leading,0.3,Pulling back,kept
-233,BH.A,Biglari Holdings Inc.,2203.81,-12.3,78.0,87,34918752,1454979584,Leading,6.6,Above,kept
-234,HNI,HNI Corporation,50.94,-3.5,76.1,87,32739430,3681602816,Leading,2.4,Pulling back,kept
-235,GRND,Grindr Inc.,17.68,-6.6,81.7,87,31053854,3124578304,Leading,5.2,Above,new
-236,TAC,TransAlta Corporation,15.48,-1.3,36.0,87,29202688,4896324096,Leading,5.5,Above,kept
-237,JOYY,JOYY Inc.,85.11,-3.1,56.9,87,28330311,4051073792,Leading,2.9,Pulling back,kept
-238,SKWD,"Skyward Specialty Insurance Group, Inc.",64.15,-3.4,58.0,87,20315088,2849122816,Leading,2.5,Pulling back,kept
-239,PLGO,Pelagos Insurance Capital Limit,27.28,-8.1,51.1,87,20198284,2164539392,Leading,1.5,Pulling back,kept
-240,URI,"United Rentals, Inc.",1137.0,-5.4,62.1,86,574019193,70399164416,Leading,3.5,Above,kept
-241,FOXA,Fox Corporation,73.84,-3.3,52.8,86,379316517,41934159872,Leading,5.2,Above,kept
-242,VIK,Viking Holdings Ltd,96.61,-12.2,47.2,86,341631172,42742398976,Leading,-0.4,Below,kept
-243,TYL,"Tyler Technologies, Inc.",412.16,-11.2,52.3,86,262540241,16387286016,Leading,0.6,Pulling back,kept
-244,FWONK,Formula One Group,112.54,-4.5,40.4,86,223646701,28650645504,Leading,2.3,Pulling back,kept
-245,WTW,Willis Towers Watson Public Limited Company,356.28,-1.5,48.1,86,208141320,32854798336,Leading,2.5,Pulling back,kept
-246,USFD,US Foods Holding Corp.,110.46,-4.6,49.0,86,203236506,23714850816,Leading,0.1,Pulling back,kept
-247,MTCH,"Match Group, Inc.",43.28,-7.3,50.2,86,151818320,9847475200,Leading,2.3,Pulling back,kept
-248,KNSL,"Kinsale Capital Group, Inc.",410.87,-2.6,43.1,86,81260013,9248660480,Leading,2.1,Pulling back,kept
-249,RYAN,"Ryan Specialty Holdings, Inc.",47.25,-11.7,61.4,86,75174110,11974624256,Leading,0.7,Pulling back,kept
-250,LOAR,Loar Holdings Inc.,79.45,-3.7,49.5,86,65971512,7443707904,Leading,4.5,Above,kept
-251,LLYVK,"Liberty Live Holdings, Inc.",115.55,-1.0,46.9,86,44809292,10631221248,Leading,2.5,Pulling back,kept
-252,SIGI,"Selective Insurance Group, Inc.",103.13,-2.7,41.7,86,43913008,6084280832,Leading,1.4,Pulling back,kept
-253,PRVA,"Privia Health Group, Inc.",26.28,-8.8,38.9,86,41987367,3357750784,Leading,-0.1,Below,kept
-254,BWIN,"The Baldwin Insurance Group, Inc.",32.27,-1.3,103.2,86,37739441,4562052608,Leading,0.1,Pulling back,kept
-255,ABBV,AbbVie Inc.,293.21,-3.2,53.7,85,1657380194,518282739712,Leading,1.5,Pulling back,kept
-256,LYV,"Live Nation Entertainment, Inc.",195.33,-1.4,43.2,85,533893489,46038605824,Leading,2.3,Pulling back,kept
-257,GWW,"W.W. Grainger, Inc.",1423.18,-6.5,42.8,85,387478012,66624962560,Leading,-0.1,Below,kept
-258,BR,"Broadridge Financial Solutions, Inc.",197.42,-14.1,47.5,85,281958506,22329434112,Leading,2.8,Pulling back,kept
-259,OMC,Omnicom Group Inc.,90.6,-6.2,36.6,85,272695533,24719978496,Leading,1.5,Pulling back,kept
-260,SJM,The J. M. Smucker Company,130.72,-5.7,48.1,85,184949581,13980681216,Leading,1.4,Pulling back,new
-261,CSL,Carlisle Companies Incorporated,405.32,-6.4,30.6,85,158255946,15664668672,Leading,1.2,Pulling back,new
-262,PFGC,Performance Food Group Company,112.26,-4.4,38.9,85,128755632,17712891904,Leading,1.3,Pulling back,kept
-263,COLD,"Americold Realty Trust, Inc.",16.15,-4.6,50.9,85,115723654,4633408512,Leading,4.0,Above,kept
-264,FOX,Fox Corporation,65.86,-3.4,49.4,85,79050862,27779840000,Leading,5.0,Above,kept
-265,ALH,Alliance Laundry Holdings Inc.,26.36,-6.6,41.4,85,62929924,5143168000,Leading,1.2,Pulling back,new
-266,PAG,"Penske Automotive Group, Inc.",214.6,-5.5,53.2,85,62270675,14091006976,Leading,0.6,Pulling back,kept
-267,AXTA,Axalta Coating Systems Ltd.,37.73,-4.5,51.3,85,59927270,8075921920,Leading,1.2,Pulling back,kept
-268,IRON,"Disc Medicine, Inc.",82.18,-10.1,105.5,85,45464472,3742546176,Leading,-1.2,Below,kept
-269,PBA,Pembina Pipeline Corporation,52.47,-0.7,44.9,85,45284404,30515974144,Leading,3.1,Above,kept
-270,GIB,CGI Inc.,85.66,-10.0,43.7,85,34136863,17484017664,Leading,2.1,Pulling back,kept
-271,HMC,"Honda Motor Co., Ltd.",35.01,-5.1,50.6,85,21623678,45431504896,Leading,1.8,Pulling back,kept
-272,AMZN,"Amazon.com, Inc.",274.04,-4.6,39.8,84,10360186921,2963232522240,Leading,4.4,Above,kept
-273,ALL,The Allstate Corporation,263.74,-6.2,38.0,84,487495791,65262329856,Leading,1.6,Pulling back,kept
-274,VRSK,"Verisk Analytics, Inc.",215.0,-5.0,37.9,84,400247225,27581579264,Leading,3.3,Above,kept
-275,MSCI,MSCI Inc.,652.29,-4.2,30.2,84,325956406,46638735360,Leading,1.5,Pulling back,kept
-276,ITT,ITT Inc.,230.13,-1.5,33.2,84,229205286,20527595520,Leading,2.4,Pulling back,kept
-277,CCEP,Coca-Cola Europacific Partners PLC,116.6,-5.2,37.7,84,202323280,51107430400,Leading,-0.3,Below,kept
-278,RGEN,Repligen Corporation,181.19,-8.9,79.4,84,129942478,11582342144,Leading,2.7,Pulling back,kept
-279,BEKE,KE Holdings Inc.,18.83,-5.3,36.4,84,83577170,20616964096,Leading,1.3,Pulling back,kept
-280,CR,Crane Company,231.63,-1.2,45.1,84,81963565,13395895296,Leading,4.0,Above,kept
-281,CVCO,"Cavco Industries, Inc.",661.43,-8.1,49.2,84,75398637,5046982656,Leading,-0.0,Below,kept
-282,GSAT,"Globalstar, Inc.",87.55,-0.5,63.1,84,60560289,11348175872,Leading,0.7,Pulling back,kept
-283,MSGE,Madison Square Garden Entertainment Corp.,81.26,-10.1,54.6,84,40056987,3853848576,Leading,-0.7,Below,kept
-284,MMM,3M Company,189.33,-3.8,35.9,83,539759963,97832411136,Leading,2.1,Pulling back,kept
-285,ZBH,"Zimmer Biomet Holdings, Inc.",106.03,-5.8,34.0,83,203516147,20066588672,Leading,0.7,Pulling back,kept
-286,MEDP,"Medpace Holdings, Inc.",646.18,-6.9,73.2,83,147479690,18074744832,Leading,2.3,Pulling back,kept
-287,SONY,Sony Group Corporation,26.39,-7.9,36.6,83,125960385,153546309632,Leading,1.0,Pulling back,kept
-288,VVV,Valvoline Inc.,36.94,-10.1,40.9,83,104950839,4663587840,Leading,-0.6,Below,kept
-289,HQY,"HealthEquity, Inc.",103.51,-6.1,42.3,83,85225423,8470666752,Leading,3.5,Above,kept
-290,STNG,Scorpio Tankers Inc.,82.53,-13.7,68.7,83,55440583,4215537664,Leading,3.9,Above,new
-291,TX,Ternium S.A.,52.94,-12.1,43.4,83,21468271,10392527872,Leading,2.8,Pulling back,kept
-292,META,"Meta Platforms, Inc.",729.11,-6.5,40.1,82,9412045030,1863780925440,Leading,6.5,Above,kept
-293,GRMN,Garmin Ltd.,286.43,-8.9,44.9,82,227634915,55193710592,Leading,2.0,Pulling back,kept
-294,CCK,"Crown Holdings, Inc.",122.43,-3.1,34.1,82,106457741,13228741632,Leading,1.2,Pulling back,kept
-295,TNL,Travel + Leisure Co.,80.15,-7.1,31.4,82,65144616,4829412864,Leading,0.4,Pulling back,kept
-296,MIDD,The Middleby Corporation,132.3,-10.9,30.2,82,59125962,5762391552,Leading,1.3,Pulling back,new
-297,HRI,Herc Holdings Inc.,152.27,-19.2,72.2,82,54884857,5095471616,Leading,3.1,Above,kept
-298,NATL,NCR Atleos Corporation,50.0,-1.3,39.1,82,47628131,3696994048,Leading,1.0,Pulling back,kept
-299,LTC,"LTC Properties, Inc.",45.13,-3.8,33.3,82,31943864,2535930112,Leading,3.5,Above,kept
-300,PAYO,Payoneer Global Inc.,7.22,-0.6,77.0,82,25558072,2461434880,Leading,0.2,Pulling back,kept
-301,SPGI,S&P Global Inc.,470.6,-9.9,30.3,81,729190737,136426938368,Leading,1.8,Pulling back,kept
-302,MO,"Altria Group, Inc.",77.56,-3.4,41.8,81,593860391,129016160256,Leading,1.4,Pulling back,kept
-303,EMR,Emerson Electric Co.,164.77,-4.4,34.4,81,491069380,90464813056,Leading,2.1,Pulling back,kept
-304,TKO,"TKO Group Holdings, Inc.",225.37,-1.0,32.5,81,262922577,42504519680,Leading,5.6,Above,kept
-305,GEHC,GE HealthCare Technologies Inc.,80.4,-10.4,36.9,81,259557851,36351881216,Leading,1.2,Pulling back,kept
-306,ELAN,Elanco Animal Health Incorporated,26.38,-8.8,36.0,81,174945930,13185437696,Leading,-2.1,Below,kept
-307,SLAB,Silicon Laboratories Inc.,223.51,-1.1,72.0,81,103730348,7461713408,Leading,-0.2,Below,kept
-308,CUZ,Cousins Properties Incorporated,30.14,-8.5,43.3,81,48119959,4961817088,Leading,2.1,Pulling back,new
-309,IBM,International Business Machines Corporation,281.79,-15.2,41.5,80,1921966778,266325606400,Leading,4.2,Above,kept
-310,DHR,Danaher Corporation,239.1,-1.5,48.6,80,700674022,168214216704,Leading,2.9,Pulling back,kept
-311,NBIX,"Neurocrine Biosciences, Inc.",164.11,-11.8,34.4,80,269410988,16610991104,Leading,0.1,Pulling back,kept
-312,TOST,"Toast, Inc.",34.05,-8.5,53.0,80,245899830,19783049216,Leading,1.6,Pulling back,kept
-313,DT,"Dynatrace, Inc.",53.09,-19.9,67.8,80,239347873,15233863680,Leading,5.9,Above,kept
-314,JLL,Jones Lang LaSalle Incorporated,361.08,-8.8,39.0,80,172833997,16493888512,Leading,1.6,Pulling back,new
-315,CP,Canadian Pacific Kansas City Limited,93.75,-3.3,33.9,80,166498919,81597980672,Leading,2.5,Pulling back,new
-316,BRO,"Brown & Brown, Inc.",74.33,-8.8,38.1,80,165034757,24654655488,Leading,1.3,Pulling back,kept
-317,CWST,"Casella Waste Systems, Inc.",98.03,-9.2,32.4,80,49884615,6239035392,Leading,1.1,Pulling back,kept
-318,SPNT,SiriusPoint Ltd.,26.61,-3.4,39.0,80,26727019,3061003264,Leading,3.1,Above,new
+1,MRNA,"Moderna, Inc.",251.0,-11.2,763.7,99,2280842882,101559861248,Leading,4.6,Above,kept
+2,NTSK,"Netskope, Inc.",41.49,-0.5,441.3,99,464478813,17283850240,Leading,16.7,Above,kept
+3,CDNA,"CareDx, Inc.",82.92,-11.3,432.9,99,160741123,4356847616,Leading,-0.3,Below,kept
+4,XERS,"Xeris Biopharma Holdings, Inc.",20.95,-1.7,299.0,99,46590539,3827565824,Leading,7.6,Above,kept
+5,PANW,"Palo Alto Networks, Inc.",507.71,-1.2,263.8,98,3595290359,416829898752,Leading,10.8,Above,kept
+6,OKTA,"Okta, Inc.",242.5,-1.0,287.0,98,783922463,42428948480,Leading,11.3,Above,kept
+7,S,"SentinelOne, Inc.",36.58,-0.1,209.7,98,440390874,12690209792,Leading,15.1,Above,kept
+8,GKOS,Glaukos Corporation,275.97,-2.0,193.7,98,343704878,16336561152,Leading,4.0,Above,kept
+9,BB,BlackBerry Limited,12.95,-4.9,315.1,98,214120638,7563085824,Leading,11.3,Above,kept
+10,ORKA,"Oruka Therapeutics, Inc.",116.9,-6.1,363.3,98,202728562,9174433792,Leading,4.8,Above,kept
+11,TENB,"Tenable Holdings, Inc.",59.51,-0.8,278.3,98,179671169,6219248640,Leading,10.8,Above,kept
+12,HNGE,"Hinge Health, Inc.",132.27,-1.3,339.7,98,175000928,10749755392,Leading,6.3,Above,kept
+13,KOD,Kodiak Sciences Inc.,112.52,-23.1,438.9,98,152632756,7808387072,Leading,-2.6,Below,kept
+14,LIFE,Ethos Technologies Inc.,46.73,-6.5,394.5,98,78663727,3038160384,Leading,12.4,Above,kept
+15,REPL,"Replimune Group, Inc.",23.94,-12.1,1496.0,98,56478492,2269521664,Leading,2.2,Pulling back,kept
+16,XNCR,"Xencor, Inc.",35.4,-18.2,241.2,98,51240006,2656404992,Leading,-5.2,Below,kept
+17,RPD,"Rapid7, Inc.",22.76,-0.5,357.9,98,45966600,1559874048,Leading,18.9,Above,kept
+18,ETON,"Eton Pharmaceuticals, Inc.",66.84,-11.3,368.4,98,44957226,1927813632,Leading,0.5,Pulling back,kept
+19,PRCH,"Porch Group, Inc.",24.08,-0.9,278.6,98,35463153,2753111552,Leading,5.3,Above,kept
+20,ATEX,Anterix Inc.,105.98,-8.6,402.8,98,34199537,2084811008,Leading,2.9,Pulling back,kept
+21,GDYN,"Grid Dynamics Holdings, Inc.",15.6,-2.5,205.3,98,21059535,1253785216,Leading,5.3,Above,kept
+22,SN,"SharkNinja, Inc.",247.06,-8.3,155.1,97,671090928,34813595648,Leading,1.5,Pulling back,kept
+23,RBRK,"Rubrik, Inc.",149.42,-0.8,253.7,97,552758446,31254743040,Leading,18.5,Above,kept
+24,QLYS,"Qualys, Inc.",247.11,-3.5,231.6,97,181288025,8626465792,Leading,7.5,Above,kept
+25,ALKS,Alkermes plc,66.76,-4.5,147.3,97,157923209,11218586624,Leading,11.1,Above,kept
+26,NAVN,"Navan, Inc.",31.77,-9.0,292.0,97,154874145,8392786432,Leading,2.6,Pulling back,kept
+27,MGNI,"Magnite, Inc.",33.24,-1.9,207.2,97,128910470,4771917312,Leading,7.0,Above,kept
+28,BRZE,"Braze, Inc.",46.7,-0.2,206.0,97,124844317,5357387264,Leading,0.6,Pulling back,kept
+29,ERAS,"Erasca, Inc.",18.33,-24.5,445.5,97,123904089,6944049152,Leading,0.5,Pulling back,new
+30,LIND,"Lindblad Expeditions Holdings, Inc.",40.41,-0.8,190.5,97,111288895,2653375488,Leading,2.5,Pulling back,kept
+31,SYRE,"Spyre Therapeutics, Inc.",102.17,-8.1,264.9,97,103626512,9703001088,Leading,-1.1,Below,kept
+32,RLAY,"Relay Therapeutics, Inc.",25.25,-3.8,260.2,97,91458508,5579226624,Leading,11.6,Above,kept
+33,ATEN,"A10 Networks, Inc.",47.29,-0.9,181.5,97,89158148,3781928960,Leading,16.6,Above,kept
+34,VRDN,"Viridian Therapeutics, Inc.",40.4,-2.5,206.6,97,73461095,4588328960,Leading,4.6,Above,kept
+35,KNSA,"Kiniksa Pharmaceuticals International, plc",105.5,-5.3,185.0,97,62017083,8289314816,Leading,1.9,Pulling back,kept
+36,SG,"Sweetgreen, Inc.",12.98,-10.4,189.1,97,59503277,1547365632,Leading,2.7,Pulling back,kept
+37,ECO,Okeanis Eco Tankers Corp.,95.85,-6.5,201.9,97,50460878,3742430208,Leading,12.4,Above,kept
+38,APPN,Appian Corporation,57.88,-1.5,210.7,97,44480952,4131670784,Leading,4.0,Above,kept
+39,SGRY,"Surgery Partners, Inc.",27.69,-0.8,142.7,97,43559125,3624101120,Leading,4.1,Above,kept
+40,AMLX,"Amylyx Pharmaceuticals, Inc.",31.78,-22.8,193.4,97,40188332,4085729280,Leading,-0.7,Below,kept
+41,AMPL,"Amplitude, Inc.",19.23,-6.4,249.0,97,39840081,2451785472,Leading,2.5,Pulling back,kept
+42,VIA,"Via Transportation, Inc.",43.0,-11.1,232.0,97,36642872,3538551296,Leading,2.0,Pulling back,kept
+43,RDWR,Radware Ltd.,49.72,-1.1,125.8,97,29562675,2092341376,Leading,13.7,Above,kept
+44,IBTA,"Ibotta, Inc.",55.92,-15.8,192.8,97,22164549,1316761472,Leading,0.4,Pulling back,kept
+45,CRWD,"CrowdStrike Holdings, Inc.",263.13,-8.3,207.1,96,2611485407,271180873728,Leading,6.3,Above,kept
+46,ZS,"Zscaler, Inc.",293.71,-5.1,156.2,96,606106866,48206241792,Leading,8.5,Above,kept
+47,U,Unity Software Inc.,53.56,-4.7,219.2,96,499734955,23771465728,Leading,4.9,Above,kept
+48,FROG,JFrog Ltd.,120.58,-2.9,254.1,96,315281233,15026982912,Leading,5.9,Above,kept
+49,P,"Everpure, Inc.",135.64,-13.9,138.9,96,307068282,45387202560,Leading,9.4,Above,kept
+50,ANF,Abercrombie & Fitch Co.,189.46,-4.1,171.9,96,215521361,7904256512,Leading,5.3,Above,kept
+51,SAIL,"SailPoint, Inc.",28.22,-2.4,174.0,96,206682047,16235577344,Leading,9.4,Above,kept
+52,GMAB,Genmab A/S,53.06,-13.2,124.6,96,177773211,32823705600,Leading,-1.0,Below,kept
+53,ZETA,Zeta Global Holdings Corp.,36.76,-6.6,155.9,96,151844154,9665876992,Leading,2.4,Pulling back,kept
+54,LFST,"LifeStance Health Group, Inc.",14.7,-6.1,136.9,96,118747882,5573355520,Leading,0.9,Pulling back,kept
+55,MBX,"MBX Biosciences, Inc.",67.31,-21.6,157.5,96,105019701,3749908224,Leading,-3.0,Below,kept
+56,RXO,"RXO, Inc.",29.71,-1.0,165.7,96,102480378,4901834240,Leading,1.2,Pulling back,kept
+57,NSIT,"Insight Enterprises, Inc.",177.03,-2.8,178.3,96,93631133,5100315648,Leading,5.3,Above,kept
+58,AXGN,"Axogen, Inc.",66.89,-3.3,142.9,96,81855584,3995387648,Leading,5.1,Above,kept
+59,XMTR,"Xometry, Inc.",119.43,-6.3,233.1,96,71452064,6883983872,Leading,4.1,Above,kept
+60,HAE,Haemonetics Corporation,137.03,-0.1,168.7,96,70190381,6240005120,Leading,5.4,Above,kept
+61,FIGS,"FIGS, Inc.",22.22,-8.4,142.3,96,64602562,3683445248,Leading,0.5,Pulling back,kept
+62,EXTR,"Extreme Networks, Inc.",34.62,-0.3,156.8,96,53281796,4541828608,Leading,13.0,Above,kept
+63,CON,"Concentra Group Holdings Parent, Inc.",45.89,-0.9,140.9,96,44745368,5769186816,Leading,4.0,Above,kept
+64,UPBD,"Upbound Group, Inc.",30.93,-9.2,106.5,96,44456276,1803292672,Leading,3.1,Above,kept
+65,PGNY,"Progyny, Inc.",38.57,-0.8,139.6,96,40990933,2840577792,Leading,4.3,Above,kept
+66,VSTS,Vestis Corporation,16.75,-3.5,177.8,96,36203888,2213808128,Leading,3.1,Above,kept
+67,AZTA,"Azenta, Inc.",50.4,-3.0,216.4,96,35103050,2117077504,Leading,3.6,Above,kept
+68,PD,"PagerDuty, Inc.",17.23,-4.6,202.3,96,30216319,1344875392,Leading,4.9,Above,kept
+69,IRWD,"Ironwood Pharmaceuticals, Inc.",6.25,-5.9,111.9,96,22885378,1034692224,Leading,5.0,Above,kept
+70,NET,"Cloudflare, Inc.",397.54,-1.4,150.3,95,2051805353,142475264000,Leading,9.8,Above,kept
+71,HUM,Humana Inc.,445.49,-3.8,173.1,95,545372261,53504794624,Leading,4.1,Above,kept
+72,CRL,"Charles River Laboratories International, Inc.",361.58,-4.8,147.3,95,293797084,17325998080,Leading,4.5,Above,kept
+73,KYMR,"Kymera Therapeutics, Inc.",150.55,-17.4,127.4,95,291890349,14868072448,Leading,-2.4,Below,kept
+74,PAYC,"Paycom Software, Inc.",250.88,-8.8,139.2,95,258998523,11298327552,Leading,1.8,Pulling back,new
+75,GTLB,GitLab Inc.,53.18,-9.1,183.9,95,219858708,8843834368,Leading,3.7,Above,kept
+76,TGTX,"TG Therapeutics, Inc.",64.67,-9.8,141.7,95,183759584,9774729216,Leading,-1.2,Below,kept
+77,BOX,"Box, Inc.",45.63,-10.7,113.8,95,138010281,6306682368,Leading,-0.3,Below,kept
+78,FRO,Frontline plc,54.23,-9.2,164.9,95,127147807,12072839168,Leading,11.4,Above,kept
+79,CVLT,"Commvault Systems, Inc.",188.42,-0.4,162.6,95,121565802,7708750336,Leading,7.5,Above,kept
+80,INSW,"International Seaways, Inc.",118.14,-6.4,156.3,95,77277917,6043492864,Leading,12.5,Above,kept
+81,MANE,"Veradermics, Incorporated",148.84,-5.0,365.1,95,76098049,6280373760,Leading,4.8,Above,kept
+82,CRTO,Criteo S.A.,26.54,-0.7,90.3,95,65977564,1307826048,Leading,9.0,Above,kept
+83,VAC,Marriott Vacations Worldwide Corporation,127.65,-2.8,143.2,95,63836591,4393580544,Leading,5.8,Above,kept
+84,ACHC,"Acadia Healthcare Company, Inc.",36.91,-7.0,222.9,95,51301247,3431400448,Leading,3.7,Above,kept
+85,ATRC,"AtriCure, Inc.",59.82,-11.0,135.9,95,46681646,3046171136,Leading,0.1,Pulling back,new
+86,ADPT,Adaptive Biotechnologies Corporation,31.51,-6.3,162.6,95,46372008,5100734464,Leading,1.5,Pulling back,kept
+87,AVPT,"AvePoint, Inc.",19.42,-0.9,119.8,95,39933945,4079689216,Leading,5.4,Above,kept
+88,VCEL,Vericel Corporation,61.85,-4.1,113.6,95,37870509,3156190976,Leading,1.2,Pulling back,kept
+89,GCT,GigaCloud Technology Inc.,64.3,-12.3,106.9,95,33366384,2290624768,Leading,-3.5,Below,new
+90,BBNX,"Beta Bionics, Inc.",25.98,-20.3,195.2,95,30807079,1412456448,Leading,15.8,Above,kept
+91,BHC,Bausch Health Companies Inc.,8.58,-9.4,98.2,95,28449161,3211208448,Leading,-0.3,Below,kept
+92,FTRE,Fortrea Holdings Inc.,23.46,-10.3,174.4,95,27697054,2263889920,Leading,7.5,Above,kept
+93,ULCC,"Frontier Group Holdings, Inc.",8.11,-15.5,168.5,95,24702151,1868686208,Leading,-0.7,Below,kept
+94,CMBT,Cmb.Tech NV,21.71,-0.5,131.7,95,21601167,6299585024,Leading,11.9,Above,kept
+95,ANET,"Arista Networks, Inc.",232.72,-2.0,101.6,94,1521526041,294019006464,Leading,10.0,Above,kept
+96,VLO,Valero Energy Corporation,377.71,-18.2,134.6,94,918053431,105337430016,Leading,6.1,Above,kept
+97,REGN,"Regeneron Pharmaceuticals, Inc.",1048.05,-1.9,77.2,94,816630580,108418531328,Leading,2.8,Pulling back,kept
+98,BIIB,Biogen Inc.,305.87,-1.6,90.7,94,457422812,45213769728,Leading,4.6,Above,kept
+99,BAH,Booz Allen Hamilton Holding Corporation,108.64,-3.5,82.6,94,280906388,12884990976,Leading,5.8,Above,kept
+100,GEN,Gen Digital Inc.,33.33,-0.2,87.5,94,222727606,19773892608,Leading,5.3,Above,kept
+101,THC,Tenet Healthcare Corporation,308.05,-2.3,95.5,94,200603687,24517083136,Leading,4.7,Above,kept
+102,PCOR,"Procore Technologies, Inc.",75.66,-8.8,98.9,94,176500480,11318643712,Leading,0.8,Pulling back,kept
+103,BILL,"BILL Holdings, Inc.",61.69,-7.3,96.4,94,162502829,5308283392,Leading,0.9,Pulling back,kept
+104,ADT,ADT Inc.,9.99,-0.1,65.7,94,110897662,7307236864,Leading,1.0,Pulling back,kept
+105,RELY,"Remitly Global, Inc.",26.81,-5.6,121.6,94,106931825,5737676800,Leading,5.4,Above,kept
+106,DHT,"DHT Holdings, Inc.",25.42,-5.5,118.4,94,84987729,4528848896,Leading,12.1,Above,kept
+107,GEO,"The GEO Group, Inc.",33.92,-3.6,171.1,94,70756674,4464536064,Leading,2.0,Pulling back,kept
+108,CHEF,"The Chefs' Warehouse, Inc.",118.66,-1.5,109.8,94,49519457,5157307392,Leading,4.9,Above,kept
+109,EXPO,"Exponent, Inc.",93.69,-1.7,80.5,94,41025849,4455189504,Leading,1.3,Pulling back,kept
+110,NAT,Nordic American Tankers Limited,8.18,-7.9,143.5,94,41022576,1732120448,Leading,15.4,Above,kept
+111,TRMD,TORM plc,40.68,-6.1,109.1,94,32986560,4184992512,Leading,10.0,Above,kept
+112,NEO,"NeoGenomics, Inc.",18.38,-8.8,160.0,94,32014431,2378178304,Leading,3.1,Above,kept
+113,AVAH,Aveanna Healthcare Holdings Inc.,13.51,-8.2,127.8,94,28744101,2950713856,Leading,5.3,Above,kept
+114,ANRO,"Alto Neuroscience, Inc.",33.39,-10.9,140.0,94,22196128,1339293568,Leading,3.9,Above,kept
+115,PSX,Phillips 66,261.85,-12.5,105.9,93,777702126,102140444672,Leading,5.2,Above,new
+116,ROIV,Roivant Sciences Ltd.,42.67,-10.4,105.3,93,599612027,30917036032,Leading,-0.7,Below,kept
+117,NUE,Nucor Corporation,283.85,-1.3,83.0,93,373220283,63850405888,Leading,7.4,Above,kept
+118,NTAP,"NetApp, Inc.",201.59,-16.3,115.2,93,362939472,39400230912,Leading,7.1,Above,kept
+119,DOCU,"DocuSign, Inc.",80.95,-13.3,101.6,93,276562557,14997778432,Leading,0.4,Pulling back,new
+120,PTC,PTC Inc.,197.19,-0.0,81.7,93,239026081,21498775552,Leading,0.5,Pulling back,kept
+121,CDW,CDW Corporation,188.5,-1.5,94.1,93,221900820,23526557696,Leading,5.0,Above,kept
+122,ICLR,ICON Public Limited Company,214.79,-1.9,222.7,93,150850998,16081727488,Leading,2.9,Pulling back,kept
+123,RVTY,"Revvity, Inc.",158.08,-8.0,94.6,93,147678900,17647855616,Leading,1.8,Pulling back,kept
+124,ONC,BeOne Medicines AG,452.14,-1.2,78.0,93,134715241,51646181376,Leading,2.7,Pulling back,kept
+125,BIP,Brookfield Infrastructure Partners Inc.,50.98,-1.6,53.5,93,132602042,57405366272,Leading,7.1,Above,kept
+126,PCTY,Paylocity Holding Corporation,182.4,-4.9,96.2,93,97138254,9478108160,Leading,2.3,Pulling back,kept
+127,EXLS,"ExlService Holdings, Inc.",45.83,-2.4,84.4,93,73754263,6910647808,Leading,3.0,Above,kept
+128,FLYW,Flywire Corporation,21.8,-11.1,106.6,93,60333447,2712271872,Leading,-2.2,Below,kept
+129,AMRX,"Amneal Pharmaceuticals, Inc.",22.36,-6.4,90.9,93,51453600,7790509056,Leading,1.7,Pulling back,kept
+130,PLMR,"Palomar Holdings, Inc.",177.96,-0.2,76.5,93,39501866,4679449088,Leading,5.2,Above,kept
+131,LPG,Dorian LPG Ltd.,51.26,-14.5,114.8,93,28969611,2202297344,Leading,5.7,Above,kept
+132,PRG,"PROG Holdings, Inc.",46.87,-1.8,86.1,93,25175176,1827774208,Leading,6.2,Above,kept
+133,VERX,"Vertex, Inc.",17.62,-14.0,72.6,93,20659547,2859158272,Leading,0.9,Pulling back,kept
+134,MSI,"Motorola Solutions, Inc.",573.73,-0.1,53.0,92,558427729,94857035776,Leading,3.5,Above,kept
+135,GH,"Guardant Health, Inc.",173.55,-9.2,132.8,92,305692595,23478202368,Leading,2.2,Pulling back,kept
+136,CPAY,"Corpay, Inc.",468.93,-2.2,66.8,92,296134165,29998309376,Leading,2.4,Pulling back,kept
+137,BTSG,"BrightSpring Health Services, Inc.",69.14,-6.3,87.5,92,237458807,13757795328,Leading,1.5,Pulling back,kept
+138,LH,Labcorp Holdings Inc.,384.04,-1.2,56.8,92,229926084,31184048128,Leading,1.6,Pulling back,kept
+139,SIRI,Sirius XM Holdings Inc.,33.57,-2.6,69.8,92,119211313,11294176256,Leading,3.4,Above,kept
+140,RAL,Ralliant Corporation,79.98,-2.4,114.6,92,106972029,8868204544,Leading,6.0,Above,kept
+141,PI,"Impinj, Inc.",199.99,-8.1,128.9,92,82749896,6171607552,Leading,3.0,Pulling back,kept
+142,VNT,Vontier Corporation,44.58,-7.5,63.6,92,76206841,5920224256,Leading,2.2,Pulling back,kept
+143,WEN,The Wendy's Company,9.82,-0.7,65.3,92,59896088,1878005120,Leading,4.4,Above,kept
+144,GRDN,"Guardian Pharmacy Services, Inc.",51.2,-7.5,94.4,92,46365896,3243720704,Leading,-0.2,Below,kept
+145,TNK,Teekay Tankers Ltd.,99.57,-10.0,95.5,92,26308390,3454455296,Leading,8.8,Above,kept
+146,BJRI,"BJ's Restaurants, Inc.",67.26,-9.8,101.6,92,23850641,1472984576,Leading,5.0,Above,kept
+147,MCK,McKesson Corporation,1106.82,-1.3,52.9,91,693313047,127789735936,Leading,3.3,Above,kept
+148,ADP,"Automatic Data Processing, Inc.",321.36,-1.8,70.8,91,655007931,126859886592,Leading,2.8,Pulling back,kept
+149,HPQ,HP Inc.,32.68,-9.8,86.1,91,373399205,28948387840,Leading,6.3,Above,kept
+150,RYTM,"Rhythm Pharmaceuticals, Inc.",127.88,-0.9,71.7,91,313739243,8884977664,Leading,3.0,Above,kept
+151,ILMN,"Illumina, Inc.",234.54,-24.2,108.2,91,282119916,35462447104,Leading,4.8,Above,kept
+152,VRSN,"VeriSign, Inc.",349.15,-0.1,67.2,91,275732247,31318755328,Leading,5.4,Above,kept
+153,CHKP,Check Point Software Technologies Ltd.,189.71,-2.9,69.0,91,240355165,19369510912,Leading,8.6,Above,kept
+154,CLF,Cleveland-Cliffs Inc.,13.81,-10.0,78.7,91,227790045,7879778304,Leading,12.7,Above,kept
+155,IBN,ICICI Bank Limited,37.18,-2.5,48.2,91,223416432,133614419968,Leading,1.6,Pulling back,kept
+156,MOH,"Molina Healthcare, Inc.",232.46,-5.1,92.0,91,139089838,12134412288,Leading,6.5,Above,kept
+157,LIVN,LivaNova PLC,96.12,-4.2,70.3,91,56535969,5294944256,Leading,0.2,Pulling back,kept
+158,TPC,Tutor Perini Corporation,104.04,-0.9,55.8,91,56132056,5474033664,Leading,5.5,Above,kept
+159,REAL,"The RealReal, Inc.",13.49,-22.4,67.6,91,33528715,1682378752,Leading,6.3,Above,new
+160,HURN,Huron Consulting Group Inc.,180.9,-11.0,113.1,91,32881588,2854737664,Leading,0.9,Pulling back,kept
+161,PRGO,Perrigo Company plc,16.51,-3.3,78.9,91,30842882,2291618816,Leading,2.3,Pulling back,kept
+162,PACS,"PACS Group, Inc.",51.58,-1.3,75.7,91,30635648,8186960384,Leading,4.7,Above,kept
+163,TGLS,Tecnoglass Holdings Inc.,55.05,-8.1,61.7,91,26371948,2442266624,Leading,0.9,Pulling back,kept
+164,ENR,"Energizer Holdings, Inc.",27.12,-7.3,72.2,91,25611214,1869653888,Leading,1.0,Pulling back,kept
+165,PLTR,Palantir Technologies Inc.,208.53,-2.1,96.0,90,3449104456,502452518912,Leading,8.4,Above,kept
+166,SHOP,Shopify Inc.,177.28,-3.9,88.6,90,2798592304,228074618880,Leading,8.1,Above,kept
+167,DIS,The Walt Disney Company,135.5,-0.8,47.0,90,1554396401,231438024704,Leading,3.9,Above,kept
+168,ARGX,argenx SE,1154.35,-5.0,74.4,90,403766488,72592539648,Leading,3.3,Above,kept
+169,NDAQ,"Nasdaq, Inc.",115.51,-2.0,50.9,90,403332320,64103747584,Leading,3.2,Above,kept
+170,TRGP,Targa Resources Corp.,320.14,-0.1,84.4,90,391839575,68658642944,Leading,5.0,Above,kept
+171,TLN,Talen Energy Corporation,445.02,-1.1,59.1,90,358305777,19360733184,Leading,11.1,Above,kept
+172,BDX,"Becton, Dickinson and Company",214.39,-3.8,53.0,90,335445461,58229690368,Leading,1.6,Pulling back,kept
+173,DLTR,"Dollar Tree, Inc.",151.14,-3.7,76.0,90,309510810,28099876864,Leading,2.7,Pulling back,kept
+174,DGX,Quest Diagnostics Incorporated,273.31,-0.6,59.7,90,239779886,30069311488,Leading,2.1,Pulling back,kept
+175,AHR,"American Healthcare REIT, Inc.",65.61,-1.7,46.4,90,218361097,15226009600,Leading,4.6,Above,kept
+176,EAT,"Brinker International, Inc.",221.37,-13.2,77.2,90,184994918,9196307456,Leading,4.3,Above,kept
+177,DUOL,"Duolingo, Inc.",170.09,-11.8,93.5,90,154064517,8024549888,Leading,2.6,Pulling back,kept
+178,PTGX,"Protagonist Therapeutics, Inc.",150.21,-6.6,95.1,90,110927056,9804223488,Leading,3.4,Above,kept
+179,TFX,Teleflex Incorporated,161.18,-5.6,60.9,90,102174362,6392601600,Leading,-1.4,Below,kept
+180,ZIM,ZIM Integrated Shipping Services Ltd.,33.87,-0.3,68.8,90,44272813,4086383872,Leading,4.5,Above,kept
+181,SLDE,"Slide Insurance Holdings, Inc.",26.55,-8.9,68.9,90,36264726,3112951808,Leading,2.8,Pulling back,kept
+182,TDOC,"Teladoc Health, Inc.",8.19,-17.2,86.1,90,31248920,1492985216,Leading,0.4,Pulling back,kept
+183,V,Visa Inc.,446.89,-0.4,52.1,89,2479444031,833136689152,Leading,3.3,Above,kept
+184,LNG,"Cheniere Energy, Inc.",318.12,-3.8,68.0,89,1556400599,64961351680,Leading,2.1,Pulling back,kept
+185,ABNB,"Airbnb, Inc.",182.12,-8.0,57.6,89,783649703,108678684672,Leading,-0.3,Below,kept
+186,CAH,"Cardinal Health, Inc.",282.1,-1.5,56.3,89,541360275,65203650560,Leading,3.6,Above,kept
+187,WAT,Waters Corporation,485.47,-1.4,71.7,89,344372661,47714725888,Leading,1.9,Pulling back,kept
+188,IDXX,"IDEXX Laboratories, Inc.",729.25,-0.8,45.7,89,321684208,57454882816,Leading,2.5,Pulling back,kept
+189,A,"Agilent Technologies, Inc.",185.13,-2.0,70.9,89,290720406,52178784256,Leading,1.6,Pulling back,kept
+190,CACI,CACI International Inc,711.37,-4.1,63.6,89,171324406,15800834048,Leading,1.8,Pulling back,kept
+191,ARMK,Aramark,60.94,-2.7,69.1,89,143502231,16053179392,Leading,2.8,Pulling back,kept
+192,BAX,Baxter International Inc.,25.89,-13.7,64.6,89,126377924,13394144256,Leading,-0.3,Below,kept
+193,KNTK,Kinetik Holdings Inc.,59.69,-2.0,72.2,89,116296764,10280485888,Leading,3.2,Above,kept
+194,BCO,The Brink's Company,133.67,-2.0,46.8,89,64332091,5507311104,Leading,6.4,Above,kept
+195,PK,Park Hotels & Resorts Inc.,16.73,-4.5,65.0,89,53326860,3380833792,Leading,2.4,Pulling back,new
+196,CXW,"CoreCivic, Inc.",32.45,-11.2,106.2,89,44209509,2806862848,Leading,2.4,Pulling back,kept
+197,UNFI,"United Natural Foods, Inc.",54.05,-6.4,68.6,89,44121147,3245914624,Leading,1.4,Pulling back,kept
+198,ARQT,"Arcutis Biotherapeutics, Inc.",33.02,-5.1,71.1,89,39360751,4175545088,Leading,3.2,Above,kept
+199,PVLA,"Palvella Therapeutics, Inc.",162.07,-14.7,124.4,89,39138260,2369213440,Leading,-2.0,Below,kept
+200,UFPT,"UFP Technologies, Inc.",323.38,-5.5,86.0,89,28666367,2505220352,Leading,1.9,Pulling back,kept
+201,FWONA,Formula One Group,108.33,-4.9,47.0,89,26978475,27578855424,Leading,1.9,Pulling back,kept
+202,MA,Mastercard Incorporated,683.18,-0.4,47.1,88,1804728862,595170099200,Leading,2.8,Pulling back,kept
+203,AMGN,Amgen Inc.,476.59,-2.4,49.8,88,1240732136,257792999424,Leading,1.1,Pulling back,kept
+204,TMO,Thermo Fisher Scientific Inc.,729.65,-0.0,67.6,88,1211925063,270346911744,Leading,3.3,Above,kept
+205,SPOT,Spotify Technology S.A.,624.92,-5.0,54.3,88,695385862,128436961280,Leading,1.5,Pulling back,kept
+206,CTAS,Cintas Corporation,231.82,-0.7,43.8,88,489275158,92082159616,Leading,3.3,Above,kept
+207,IQV,IQVIA Holdings Inc.,276.31,-2.9,78.8,88,296579841,45535887360,Leading,3.5,Above,kept
+208,DRI,"Darden Restaurants, Inc.",247.38,-1.3,34.9,88,280334005,27989370880,Leading,3.5,Above,kept
+209,VLTO,Veralto Corporation,117.92,-3.3,47.3,88,215438066,28671283200,Leading,1.1,Pulling back,kept
+210,COKE,"Coca-Cola Consolidated, Inc.",232.82,-0.1,63.0,88,117417976,15497499648,Leading,6.1,Above,kept
+211,G,Genpact Limited,43.37,-10.4,61.5,88,97232212,7252634624,Leading,0.4,Pulling back,kept
+212,R,"Ryder System, Inc.",278.16,-9.4,50.3,88,80226224,10630918144,Leading,0.2,Pulling back,kept
+213,MSGK,MSG Knickerbockers Corp.,333.78,-2.1,77.3,88,77636173,8050445824,Leading,2.3,Pulling back,kept
+214,RELX,RELX PLC,42.96,-1.7,55.8,88,67757352,74422173696,Leading,3.0,Above,kept
+215,NWL,Newell Brands Inc.,5.72,-20.2,78.7,88,44894805,2436719872,Leading,2.4,Pulling back,new
+216,SONO,"Sonos, Inc.",20.05,-4.5,61.2,88,37376848,2358691840,Leading,3.7,Above,kept
+217,BATRK,"Atlanta Braves Holdings, Inc.",59.68,-0.1,56.5,88,26883995,3849301248,Leading,4.6,Above,kept
+218,PLUS,ePlus inc.,107.89,-0.4,47.6,88,24759555,2802829824,Leading,6.5,Above,kept
+219,TXN,Texas Instruments Incorporated,292.01,-12.6,68.4,87,1987949209,266830069760,Leading,1.7,Pulling back,kept
+220,URI,"United Rentals, Inc.",1131.71,-5.9,61.3,87,545278742,70071615488,Leading,2.7,Pulling back,kept
+221,MRSH,"Marsh & McLennan Companies, Inc.",215.53,-2.0,37.6,87,437596500,102487605248,Leading,2.4,Pulling back,kept
+222,AJG,Arthur J. Gallagher & Co.,288.36,-3.0,51.2,87,363478312,73939828736,Leading,2.2,Pulling back,kept
+223,AER,AerCap Holdings N.V.,176.94,-3.4,35.7,87,257291167,26870745088,Leading,2.3,Pulling back,kept
+224,IOT,Samsara Inc.,43.5,-4.0,86.1,87,203524811,25556240384,Leading,3.2,Above,kept
+225,EXPD,"Expeditors International of Washington, Inc.",204.52,-2.3,57.8,87,200544874,26405715968,Leading,1.9,Pulling back,kept
+226,BBIO,"BridgeBio Pharma, Inc.",87.26,-6.6,39.6,87,200263989,16998317056,Leading,-0.7,Below,kept
+227,TAK,Takeda Pharmaceutical Company Limited,21.58,-7.1,45.4,87,72812073,68945895424,Leading,-0.5,Below,kept
+228,WMG,Warner Music Group Corp.,33.82,-4.5,44.9,87,54125054,17789878272,Leading,1.6,Pulling back,kept
+229,OUT,OUTFRONT Media Inc.,34.38,-1.7,45.9,87,49184616,6056631296,Leading,3.1,Above,kept
+230,CPA,"Copa Holdings, S.A.",158.79,-2.0,47.8,87,37841685,6482033152,Leading,3.2,Above,kept
+231,HNI,HNI Corporation,50.91,-3.6,76.0,87,32220319,3679434752,Leading,2.1,Pulling back,kept
+232,TAC,TransAlta Corporation,15.53,-1.0,36.5,87,30814402,4912138752,Leading,5.3,Above,kept
+233,SMA,"SmartStop Self Storage REIT, Inc.",39.6,-4.7,34.6,87,27803230,2273475072,Leading,0.8,Pulling back,kept
+234,PAY,"Paymentus Holdings, Inc.",34.62,-23.6,72.2,87,23519285,4365967872,Leading,-0.5,Below,kept
+235,PLGO,Pelagos Insurance Capital Limit,27.15,-8.6,50.3,87,20090207,2154224640,Leading,0.9,Pulling back,kept
+236,COP,ConocoPhillips,139.56,-9.5,52.2,86,882215045,165006688256,Leading,3.9,Above,new
+237,WELL,Welltower Inc.,263.08,-1.7,45.0,86,772404153,192998064128,Leading,3.0,Above,kept
+238,EW,Edwards Lifesciences Corporation,105.3,-3.3,41.0,86,385944998,60547502080,Leading,0.0,Pulling back,kept
+239,GWW,"W.W. Grainger, Inc.",1433.09,-5.8,43.8,86,360884461,67088883712,Leading,0.5,Pulling back,kept
+240,TYL,"Tyler Technologies, Inc.",415.19,-10.6,53.4,86,254284188,16507756544,Leading,1.2,Pulling back,kept
+241,FWONK,Formula One Group,112.48,-4.6,40.3,86,210672415,28635371520,Leading,2.0,Pulling back,kept
+242,USFD,US Foods Holding Corp.,110.79,-4.4,49.4,86,200014045,23785699328,Leading,0.4,Pulling back,kept
+243,WTW,Willis Towers Watson Public Limited Company,357.67,-1.2,48.7,86,193715652,32982519808,Leading,2.7,Pulling back,kept
+244,CCC,CCC Intelligent Solutions Holdings Inc.,7.75,-10.7,90.0,86,87206944,4583614464,Leading,0.4,Pulling back,kept
+245,RYAN,"Ryan Specialty Holdings, Inc.",47.45,-11.3,62.1,86,72395210,12025310208,Leading,1.0,Pulling back,kept
+246,FRHC,Freedom Holdings Corp.,178.32,-11.0,65.1,86,55032385,11377671168,Leading,-2.0,Below,kept
+247,PBA,Pembina Pipeline Corporation,53.15,-0.2,46.8,86,44073805,30911455232,Leading,4.0,Above,kept
+248,SIGI,"Selective Insurance Group, Inc.",103.65,-2.2,42.4,86,42049390,6114959360,Leading,1.8,Pulling back,kept
+249,CALY,Callaway Golf Company,17.17,-15.3,49.0,86,40683962,3007772928,Leading,0.5,Pulling back,new
+250,ABM,ABM Industries Incorporated,53.89,-4.2,45.8,86,28694627,3161031424,Leading,0.6,Pulling back,new
+251,JOYY,JOYY Inc.,84.79,-3.4,56.3,86,28105879,4036079360,Leading,2.2,Pulling back,kept
+252,HMC,"Honda Motor Co., Ltd.",34.97,-5.2,50.4,86,21304298,45379604480,Leading,1.5,Pulling back,kept
+253,ABBV,AbbVie Inc.,295.04,-2.6,54.7,85,1523897221,521517531136,Leading,1.9,Pulling back,kept
+254,ALL,The Allstate Corporation,264.74,-5.8,38.5,85,462489073,65509777408,Leading,1.8,Pulling back,kept
+255,FOXA,Fox Corporation,74.25,-2.8,53.6,85,358159334,42167005184,Leading,5.2,Above,kept
+256,VIK,Viking Holdings Ltd,95.34,-13.4,45.2,85,328916047,42180521984,Leading,-1.5,Below,kept
+257,OMC,Omnicom Group Inc.,91.1,-5.7,37.3,85,258536733,24856401920,Leading,1.8,Pulling back,kept
+258,CCEP,Coca-Cola Europacific Partners PLC,116.91,-5.0,38.1,85,190129613,51197530112,Leading,-0.0,Below,kept
+259,KNSL,"Kinsale Capital Group, Inc.",408.98,-3.1,42.4,85,78521636,9206117376,Leading,1.5,Pulling back,kept
+260,FOX,Fox Corporation,66.26,-2.8,50.3,85,76028421,27948562432,Leading,5.1,Above,kept
+261,LOAR,Loar Holdings Inc.,78.76,-4.5,48.2,85,66029616,7379061760,Leading,3.3,Above,kept
+262,PAG,"Penske Automotive Group, Inc.",214.2,-5.6,52.9,85,58119187,14064742400,Leading,0.4,Pulling back,kept
+263,GSAT,"Globalstar, Inc.",87.69,-0.4,63.4,85,57998549,11366322176,Leading,0.8,Pulling back,kept
+264,AXTA,Axalta Coating Systems Ltd.,37.86,-4.2,51.8,85,57785369,8103747584,Leading,1.4,Pulling back,kept
+265,STNG,Scorpio Tankers Inc.,84.79,-11.3,73.3,85,54019994,4330975744,Leading,6.1,Above,kept
+266,LLYVK,"Liberty Live Holdings, Inc.",114.7,-1.7,45.8,85,44186247,10553016320,Leading,1.5,Pulling back,kept
+267,PRVA,"Privia Health Group, Inc.",26.18,-9.2,38.4,85,41217336,3344973824,Leading,-0.4,Below,kept
+268,LION,Lionsgate Studios Corp.,13.26,-20.6,68.1,85,34180657,3949589760,Leading,-0.1,Below,kept
+269,BH.A,Biglari Holdings Inc.,2150.48,-14.4,73.7,85,33582625,1419770496,Leading,3.7,Above,kept
+270,GRND,Grindr Inc.,17.28,-8.7,77.6,85,30550968,3053886464,Leading,2.6,Pulling back,kept
+271,TX,"Ternium S.A. Ternium S.A. American Depositary Shares (each representing ten shares, USD1.00 par value)",53.19,-11.7,44.0,85,20930266,,Leading,2.9,Pulling back,kept
+272,LYV,"Live Nation Entertainment, Inc.",194.38,-1.8,42.5,84,532303725,45814693888,Leading,1.6,Pulling back,kept
+273,MMM,3M Company,190.66,-3.2,36.8,84,505800646,98519662592,Leading,2.5,Pulling back,kept
+274,MSCI,MSCI Inc.,653.53,-4.0,30.4,84,300742633,46727397376,Leading,1.5,Pulling back,kept
+275,BR,"Broadridge Financial Solutions, Inc.",198.06,-13.8,48.0,84,269029131,22401820672,Leading,2.9,Pulling back,kept
+276,ITT,ITT Inc.,229.17,-1.9,32.7,84,221842762,20441964544,Leading,1.8,Pulling back,kept
+277,MTCH,"Match Group, Inc.",42.38,-9.2,47.1,84,148576102,9642699776,Leading,0.1,Pulling back,kept
+278,PFGC,Performance Food Group Company,112.19,-4.5,38.8,84,126718973,17701847040,Leading,1.1,Pulling back,kept
+279,ALH,Alliance Laundry Holdings Inc.,26.13,-7.4,40.2,84,61497685,5098291712,Leading,0.3,Pulling back,kept
+280,BWIN,"The Baldwin Insurance Group, Inc.",32.35,-1.1,103.7,84,37838638,4573362176,Leading,0.3,Pulling back,kept
+281,GIB,CGI Inc.,86.24,-9.4,44.6,84,33017287,17602400256,Leading,2.5,Pulling back,kept
+282,AMZN,"Amazon.com, Inc.",273.99,-4.6,39.8,83,10025152323,2962691457024,Leading,3.9,Above,kept
+283,VRSK,"Verisk Analytics, Inc.",214.82,-5.1,37.8,83,386910885,27558488064,Leading,2.9,Pulling back,kept
+284,ZBH,"Zimmer Biomet Holdings, Inc.",105.34,-6.4,33.1,83,196997340,19936004096,Leading,0.1,Pulling back,kept
+285,SONY,Sony Group Corporation,26.4,-7.9,36.6,83,121924512,153604489216,Leading,0.9,Pulling back,kept
+286,RGEN,Repligen Corporation,180.18,-9.4,78.4,83,120216549,11517777920,Leading,2.0,Pulling back,kept
+287,COLD,"Americold Realty Trust, Inc.",16.11,-4.8,50.6,83,112863959,4621933056,Leading,3.4,Above,kept
+288,BEKE,KE Holdings Inc.,18.54,-6.7,34.3,83,83597230,20299444224,Leading,-0.2,Below,kept
+289,CR,Crane Company,230.5,-1.6,44.4,83,79597794,13330543616,Leading,3.1,Above,kept
+290,CVCO,"Cavco Industries, Inc.",656.43,-8.8,48.1,83,73575592,5008830464,Leading,-0.7,Below,kept
+291,TNL,Travel + Leisure Co.,80.87,-6.3,32.6,83,62952668,4872796672,Leading,1.1,Pulling back,kept
+292,HRI,Herc Holdings Inc.,150.37,-20.2,70.0,83,53144855,5031890944,Leading,1.6,Pulling back,kept
+293,NATL,NCR Atleos Corporation,50.96,-0.1,41.8,83,46898773,3767976192,Leading,2.7,Pulling back,kept
+294,CVX,Chevron Corporation,215.13,-9.0,43.3,82,1575616753,419773218816,Leading,3.6,Above,new
+295,MO,"Altria Group, Inc.",77.78,-3.2,42.2,82,586667066,129382121472,Leading,1.5,Pulling back,kept
+296,EMR,Emerson Electric Co.,164.95,-4.3,34.5,82,471562063,90563641344,Leading,2.0,Pulling back,kept
+297,SHEL,Shell plc,99.25,-9.3,44.6,82,391141214,277612625920,Leading,3.0,Pulling back,new
+298,GRMN,Garmin Ltd.,285.73,-9.1,44.6,82,219780110,55058829312,Leading,1.6,Pulling back,kept
+299,MEDP,"Medpace Holdings, Inc.",646.88,-6.8,73.4,82,142327988,18094323712,Leading,2.2,Pulling back,kept
+300,CCK,"Crown Holdings, Inc.",122.27,-3.2,33.9,82,104837938,13211453440,Leading,1.0,Pulling back,kept
+301,PAYO,Payoneer Global Inc.,7.22,-0.6,77.0,82,26108251,2461434880,Leading,0.2,Pulling back,kept
+302,IBM,International Business Machines Corporation,284.51,-14.4,42.8,81,1843010334,268896337920,Leading,4.7,Above,kept
+303,SPGI,S&P Global Inc.,471.05,-9.8,30.5,81,706187681,136557387776,Leading,1.7,Pulling back,kept
+304,TKO,"TKO Group Holdings, Inc.",222.17,-2.4,30.6,81,257866101,41901006848,Leading,3.7,Above,kept
+305,GEHC,GE HealthCare Technologies Inc.,79.96,-10.9,36.1,81,251943390,36152938496,Leading,0.6,Pulling back,kept
+306,JLL,Jones Lang LaSalle Incorporated,360.9,-8.8,38.9,81,166983269,16485666816,Leading,1.4,Pulling back,kept
+307,SLAB,Silicon Laboratories Inc.,223.3,-1.2,71.8,81,98484419,7454703104,Leading,-0.3,Below,kept
+308,HQY,"HealthEquity, Inc.",101.32,-8.1,39.3,81,81211059,8291449344,Leading,1.2,Pulling back,kept
+309,LTC,"LTC Properties, Inc.",44.9,-4.3,32.6,81,31403278,2523005952,Leading,2.7,Pulling back,kept
+310,DHR,Danaher Corporation,239.68,-1.3,48.9,80,681265324,168622260224,Leading,2.8,Pulling back,kept
+311,PAYX,"Paychex, Inc.",114.23,-10.7,33.7,80,305633149,40663650304,Leading,2.0,Pulling back,new
+312,DT,"Dynatrace, Inc.",53.26,-19.7,68.4,80,230894594,15282643968,Leading,5.7,Above,kept
+313,NBIX,"Neurocrine Biosciences, Inc.",163.25,-12.3,33.7,80,192063090,16523942912,Leading,-0.4,Below,kept
+314,CP,Canadian Pacific Kansas City Limited,93.33,-3.7,33.3,80,163910817,81232429056,Leading,1.8,Pulling back,kept
+315,CWST,"Casella Waste Systems, Inc.",98.19,-9.0,32.6,80,48922752,6249218560,Leading,1.1,Pulling back,kept
+316,CUZ,Cousins Properties Incorporated,29.95,-9.1,42.4,80,46864898,4930538496,Leading,1.4,Pulling back,kept
+317,SPNT,SiriusPoint Ltd.,26.71,-3.0,39.5,80,26768011,3072506368,Leading,3.1,Above,kept

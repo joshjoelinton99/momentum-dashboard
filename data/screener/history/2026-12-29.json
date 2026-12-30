@@ -1,0 +1,3931 @@
+{
+ "session": "2026-12-29",
+ "short_list": [
+  {
+   "ticker": "MRNA",
+   "name": "Moderna, Inc.",
+   "rs": 99,
+   "price": 251.0
+  },
+  {
+   "ticker": "NTSK",
+   "name": "Netskope, Inc.",
+   "rs": 99,
+   "price": 41.49
+  },
+  {
+   "ticker": "CDNA",
+   "name": "CareDx, Inc.",
+   "rs": 99,
+   "price": 82.92
+  },
+  {
+   "ticker": "XERS",
+   "name": "Xeris Biopharma Holdings, Inc.",
+   "rs": 99,
+   "price": 20.95
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks, Inc.",
+   "rs": 98,
+   "price": 507.71
+  },
+  {
+   "ticker": "OKTA",
+   "name": "Okta, Inc.",
+   "rs": 98,
+   "price": 242.5
+  },
+  {
+   "ticker": "S",
+   "name": "SentinelOne, Inc.",
+   "rs": 98,
+   "price": 36.58
+  },
+  {
+   "ticker": "GKOS",
+   "name": "Glaukos Corporation",
+   "rs": 98,
+   "price": 275.97
+  },
+  {
+   "ticker": "BB",
+   "name": "BlackBerry Limited",
+   "rs": 98,
+   "price": 12.95
+  },
+  {
+   "ticker": "ORKA",
+   "name": "Oruka Therapeutics, Inc.",
+   "rs": 98,
+   "price": 116.9
+  },
+  {
+   "ticker": "TENB",
+   "name": "Tenable Holdings, Inc.",
+   "rs": 98,
+   "price": 59.51
+  },
+  {
+   "ticker": "HNGE",
+   "name": "Hinge Health, Inc.",
+   "rs": 98,
+   "price": 132.27
+  },
+  {
+   "ticker": "KOD",
+   "name": "Kodiak Sciences Inc.",
+   "rs": 98,
+   "price": 112.52
+  },
+  {
+   "ticker": "LIFE",
+   "name": "Ethos Technologies Inc.",
+   "rs": 98,
+   "price": 46.73
+  },
+  {
+   "ticker": "REPL",
+   "name": "Replimune Group, Inc.",
+   "rs": 98,
+   "price": 23.94
+  },
+  {
+   "ticker": "XNCR",
+   "name": "Xencor, Inc.",
+   "rs": 98,
+   "price": 35.4
+  },
+  {
+   "ticker": "RPD",
+   "name": "Rapid7, Inc.",
+   "rs": 98,
+   "price": 22.76
+  },
+  {
+   "ticker": "ETON",
+   "name": "Eton Pharmaceuticals, Inc.",
+   "rs": 98,
+   "price": 66.84
+  },
+  {
+   "ticker": "PRCH",
+   "name": "Porch Group, Inc.",
+   "rs": 98,
+   "price": 24.08
+  },
+  {
+   "ticker": "ATEX",
+   "name": "Anterix Inc.",
+   "rs": 98,
+   "price": 105.98
+  },
+  {
+   "ticker": "GDYN",
+   "name": "Grid Dynamics Holdings, Inc.",
+   "rs": 98,
+   "price": 15.6
+  },
+  {
+   "ticker": "SN",
+   "name": "SharkNinja, Inc.",
+   "rs": 97,
+   "price": 247.06
+  },
+  {
+   "ticker": "RBRK",
+   "name": "Rubrik, Inc.",
+   "rs": 97,
+   "price": 149.42
+  },
+  {
+   "ticker": "QLYS",
+   "name": "Qualys, Inc.",
+   "rs": 97,
+   "price": 247.11
+  },
+  {
+   "ticker": "ALKS",
+   "name": "Alkermes plc",
+   "rs": 97,
+   "price": 66.76
+  },
+  {
+   "ticker": "NAVN",
+   "name": "Navan, Inc.",
+   "rs": 97,
+   "price": 31.77
+  },
+  {
+   "ticker": "MGNI",
+   "name": "Magnite, Inc.",
+   "rs": 97,
+   "price": 33.24
+  },
+  {
+   "ticker": "BRZE",
+   "name": "Braze, Inc.",
+   "rs": 97,
+   "price": 46.7
+  },
+  {
+   "ticker": "ERAS",
+   "name": "Erasca, Inc.",
+   "rs": 97,
+   "price": 18.33
+  },
+  {
+   "ticker": "LIND",
+   "name": "Lindblad Expeditions Holdings, Inc.",
+   "rs": 97,
+   "price": 40.41
+  },
+  {
+   "ticker": "SYRE",
+   "name": "Spyre Therapeutics, Inc.",
+   "rs": 97,
+   "price": 102.17
+  },
+  {
+   "ticker": "RLAY",
+   "name": "Relay Therapeutics, Inc.",
+   "rs": 97,
+   "price": 25.25
+  },
+  {
+   "ticker": "ATEN",
+   "name": "A10 Networks, Inc.",
+   "rs": 97,
+   "price": 47.29
+  },
+  {
+   "ticker": "VRDN",
+   "name": "Viridian Therapeutics, Inc.",
+   "rs": 97,
+   "price": 40.4
+  },
+  {
+   "ticker": "KNSA",
+   "name": "Kiniksa Pharmaceuticals International, plc",
+   "rs": 97,
+   "price": 105.5
+  },
+  {
+   "ticker": "SG",
+   "name": "Sweetgreen, Inc.",
+   "rs": 97,
+   "price": 12.98
+  },
+  {
+   "ticker": "ECO",
+   "name": "Okeanis Eco Tankers Corp.",
+   "rs": 97,
+   "price": 95.85
+  },
+  {
+   "ticker": "APPN",
+   "name": "Appian Corporation",
+   "rs": 97,
+   "price": 57.88
+  },
+  {
+   "ticker": "SGRY",
+   "name": "Surgery Partners, Inc.",
+   "rs": 97,
+   "price": 27.69
+  },
+  {
+   "ticker": "AMLX",
+   "name": "Amylyx Pharmaceuticals, Inc.",
+   "rs": 97,
+   "price": 31.78
+  },
+  {
+   "ticker": "AMPL",
+   "name": "Amplitude, Inc.",
+   "rs": 97,
+   "price": 19.23
+  },
+  {
+   "ticker": "VIA",
+   "name": "Via Transportation, Inc.",
+   "rs": 97,
+   "price": 43.0
+  },
+  {
+   "ticker": "RDWR",
+   "name": "Radware Ltd.",
+   "rs": 97,
+   "price": 49.72
+  },
+  {
+   "ticker": "IBTA",
+   "name": "Ibotta, Inc.",
+   "rs": 97,
+   "price": 55.92
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike Holdings, Inc.",
+   "rs": 96,
+   "price": 263.13
+  },
+  {
+   "ticker": "ZS",
+   "name": "Zscaler, Inc.",
+   "rs": 96,
+   "price": 293.71
+  },
+  {
+   "ticker": "U",
+   "name": "Unity Software Inc.",
+   "rs": 96,
+   "price": 53.56
+  },
+  {
+   "ticker": "FROG",
+   "name": "JFrog Ltd.",
+   "rs": 96,
+   "price": 120.58
+  },
+  {
+   "ticker": "P",
+   "name": "Everpure, Inc.",
+   "rs": 96,
+   "price": 135.64
+  },
+  {
+   "ticker": "ANF",
+   "name": "Abercrombie & Fitch Co.",
+   "rs": 96,
+   "price": 189.46
+  },
+  {
+   "ticker": "SAIL",
+   "name": "SailPoint, Inc.",
+   "rs": 96,
+   "price": 28.22
+  },
+  {
+   "ticker": "GMAB",
+   "name": "Genmab A/S",
+   "rs": 96,
+   "price": 53.06
+  },
+  {
+   "ticker": "ZETA",
+   "name": "Zeta Global Holdings Corp.",
+   "rs": 96,
+   "price": 36.76
+  },
+  {
+   "ticker": "LFST",
+   "name": "LifeStance Health Group, Inc.",
+   "rs": 96,
+   "price": 14.7
+  },
+  {
+   "ticker": "MBX",
+   "name": "MBX Biosciences, Inc.",
+   "rs": 96,
+   "price": 67.31
+  },
+  {
+   "ticker": "RXO",
+   "name": "RXO, Inc.",
+   "rs": 96,
+   "price": 29.71
+  },
+  {
+   "ticker": "NSIT",
+   "name": "Insight Enterprises, Inc.",
+   "rs": 96,
+   "price": 177.03
+  },
+  {
+   "ticker": "AXGN",
+   "name": "Axogen, Inc.",
+   "rs": 96,
+   "price": 66.89
+  },
+  {
+   "ticker": "XMTR",
+   "name": "Xometry, Inc.",
+   "rs": 96,
+   "price": 119.43
+  },
+  {
+   "ticker": "HAE",
+   "name": "Haemonetics Corporation",
+   "rs": 96,
+   "price": 137.03
+  },
+  {
+   "ticker": "FIGS",
+   "name": "FIGS, Inc.",
+   "rs": 96,
+   "price": 22.22
+  },
+  {
+   "ticker": "EXTR",
+   "name": "Extreme Networks, Inc.",
+   "rs": 96,
+   "price": 34.62
+  },
+  {
+   "ticker": "CON",
+   "name": "Concentra Group Holdings Parent, Inc.",
+   "rs": 96,
+   "price": 45.89
+  },
+  {
+   "ticker": "UPBD",
+   "name": "Upbound Group, Inc.",
+   "rs": 96,
+   "price": 30.93
+  },
+  {
+   "ticker": "PGNY",
+   "name": "Progyny, Inc.",
+   "rs": 96,
+   "price": 38.57
+  },
+  {
+   "ticker": "VSTS",
+   "name": "Vestis Corporation",
+   "rs": 96,
+   "price": 16.75
+  },
+  {
+   "ticker": "AZTA",
+   "name": "Azenta, Inc.",
+   "rs": 96,
+   "price": 50.4
+  },
+  {
+   "ticker": "PD",
+   "name": "PagerDuty, Inc.",
+   "rs": 96,
+   "price": 17.23
+  },
+  {
+   "ticker": "IRWD",
+   "name": "Ironwood Pharmaceuticals, Inc.",
+   "rs": 96,
+   "price": 6.25
+  },
+  {
+   "ticker": "NET",
+   "name": "Cloudflare, Inc.",
+   "rs": 95,
+   "price": 397.54
+  },
+  {
+   "ticker": "HUM",
+   "name": "Humana Inc.",
+   "rs": 95,
+   "price": 445.49
+  },
+  {
+   "ticker": "CRL",
+   "name": "Charles River Laboratories International, Inc.",
+   "rs": 95,
+   "price": 361.58
+  },
+  {
+   "ticker": "KYMR",
+   "name": "Kymera Therapeutics, Inc.",
+   "rs": 95,
+   "price": 150.55
+  },
+  {
+   "ticker": "PAYC",
+   "name": "Paycom Software, Inc.",
+   "rs": 95,
+   "price": 250.88
+  },
+  {
+   "ticker": "GTLB",
+   "name": "GitLab Inc.",
+   "rs": 95,
+   "price": 53.18
+  },
+  {
+   "ticker": "TGTX",
+   "name": "TG Therapeutics, Inc.",
+   "rs": 95,
+   "price": 64.67
+  },
+  {
+   "ticker": "BOX",
+   "name": "Box, Inc.",
+   "rs": 95,
+   "price": 45.63
+  },
+  {
+   "ticker": "FRO",
+   "name": "Frontline plc",
+   "rs": 95,
+   "price": 54.23
+  },
+  {
+   "ticker": "CVLT",
+   "name": "Commvault Systems, Inc.",
+   "rs": 95,
+   "price": 188.42
+  },
+  {
+   "ticker": "INSW",
+   "name": "International Seaways, Inc.",
+   "rs": 95,
+   "price": 118.14
+  },
+  {
+   "ticker": "MANE",
+   "name": "Veradermics, Incorporated",
+   "rs": 95,
+   "price": 148.84
+  },
+  {
+   "ticker": "CRTO",
+   "name": "Criteo S.A.",
+   "rs": 95,
+   "price": 26.54
+  },
+  {
+   "ticker": "VAC",
+   "name": "Marriott Vacations Worldwide Corporation",
+   "rs": 95,
+   "price": 127.65
+  },
+  {
+   "ticker": "ACHC",
+   "name": "Acadia Healthcare Company, Inc.",
+   "rs": 95,
+   "price": 36.91
+  },
+  {
+   "ticker": "ATRC",
+   "name": "AtriCure, Inc.",
+   "rs": 95,
+   "price": 59.82
+  },
+  {
+   "ticker": "ADPT",
+   "name": "Adaptive Biotechnologies Corporation",
+   "rs": 95,
+   "price": 31.51
+  },
+  {
+   "ticker": "AVPT",
+   "name": "AvePoint, Inc.",
+   "rs": 95,
+   "price": 19.42
+  },
+  {
+   "ticker": "VCEL",
+   "name": "Vericel Corporation",
+   "rs": 95,
+   "price": 61.85
+  },
+  {
+   "ticker": "GCT",
+   "name": "GigaCloud Technology Inc.",
+   "rs": 95,
+   "price": 64.3
+  },
+  {
+   "ticker": "BBNX",
+   "name": "Beta Bionics, Inc.",
+   "rs": 95,
+   "price": 25.98
+  },
+  {
+   "ticker": "BHC",
+   "name": "Bausch Health Companies Inc.",
+   "rs": 95,
+   "price": 8.58
+  },
+  {
+   "ticker": "FTRE",
+   "name": "Fortrea Holdings Inc.",
+   "rs": 95,
+   "price": 23.46
+  },
+  {
+   "ticker": "ULCC",
+   "name": "Frontier Group Holdings, Inc.",
+   "rs": 95,
+   "price": 8.11
+  },
+  {
+   "ticker": "CMBT",
+   "name": "Cmb.Tech NV",
+   "rs": 95,
+   "price": 21.71
+  },
+  {
+   "ticker": "ANET",
+   "name": "Arista Networks, Inc.",
+   "rs": 94,
+   "price": 232.72
+  },
+  {
+   "ticker": "VLO",
+   "name": "Valero Energy Corporation",
+   "rs": 94,
+   "price": 377.71
+  },
+  {
+   "ticker": "REGN",
+   "name": "Regeneron Pharmaceuticals, Inc.",
+   "rs": 94,
+   "price": 1048.05
+  },
+  {
+   "ticker": "BIIB",
+   "name": "Biogen Inc.",
+   "rs": 94,
+   "price": 305.87
+  },
+  {
+   "ticker": "BAH",
+   "name": "Booz Allen Hamilton Holding Corporation",
+   "rs": 94,
+   "price": 108.64
+  },
+  {
+   "ticker": "GEN",
+   "name": "Gen Digital Inc.",
+   "rs": 94,
+   "price": 33.33
+  },
+  {
+   "ticker": "THC",
+   "name": "Tenet Healthcare Corporation",
+   "rs": 94,
+   "price": 308.05
+  },
+  {
+   "ticker": "PCOR",
+   "name": "Procore Technologies, Inc.",
+   "rs": 94,
+   "price": 75.66
+  },
+  {
+   "ticker": "BILL",
+   "name": "BILL Holdings, Inc.",
+   "rs": 94,
+   "price": 61.69
+  },
+  {
+   "ticker": "ADT",
+   "name": "ADT Inc.",
+   "rs": 94,
+   "price": 9.99
+  },
+  {
+   "ticker": "RELY",
+   "name": "Remitly Global, Inc.",
+   "rs": 94,
+   "price": 26.81
+  },
+  {
+   "ticker": "DHT",
+   "name": "DHT Holdings, Inc.",
+   "rs": 94,
+   "price": 25.42
+  },
+  {
+   "ticker": "GEO",
+   "name": "The GEO Group, Inc.",
+   "rs": 94,
+   "price": 33.92
+  },
+  {
+   "ticker": "CHEF",
+   "name": "The Chefs' Warehouse, Inc.",
+   "rs": 94,
+   "price": 118.66
+  },
+  {
+   "ticker": "EXPO",
+   "name": "Exponent, Inc.",
+   "rs": 94,
+   "price": 93.69
+  },
+  {
+   "ticker": "NAT",
+   "name": "Nordic American Tankers Limited",
+   "rs": 94,
+   "price": 8.18
+  },
+  {
+   "ticker": "TRMD",
+   "name": "TORM plc",
+   "rs": 94,
+   "price": 40.68
+  },
+  {
+   "ticker": "NEO",
+   "name": "NeoGenomics, Inc.",
+   "rs": 94,
+   "price": 18.38
+  },
+  {
+   "ticker": "AVAH",
+   "name": "Aveanna Healthcare Holdings Inc.",
+   "rs": 94,
+   "price": 13.51
+  },
+  {
+   "ticker": "ANRO",
+   "name": "Alto Neuroscience, Inc.",
+   "rs": 94,
+   "price": 33.39
+  },
+  {
+   "ticker": "PSX",
+   "name": "Phillips 66",
+   "rs": 93,
+   "price": 261.85
+  },
+  {
+   "ticker": "ROIV",
+   "name": "Roivant Sciences Ltd.",
+   "rs": 93,
+   "price": 42.67
+  },
+  {
+   "ticker": "NUE",
+   "name": "Nucor Corporation",
+   "rs": 93,
+   "price": 283.85
+  },
+  {
+   "ticker": "NTAP",
+   "name": "NetApp, Inc.",
+   "rs": 93,
+   "price": 201.59
+  },
+  {
+   "ticker": "DOCU",
+   "name": "DocuSign, Inc.",
+   "rs": 93,
+   "price": 80.95
+  },
+  {
+   "ticker": "PTC",
+   "name": "PTC Inc.",
+   "rs": 93,
+   "price": 197.19
+  },
+  {
+   "ticker": "CDW",
+   "name": "CDW Corporation",
+   "rs": 93,
+   "price": 188.5
+  },
+  {
+   "ticker": "ICLR",
+   "name": "ICON Public Limited Company",
+   "rs": 93,
+   "price": 214.79
+  },
+  {
+   "ticker": "RVTY",
+   "name": "Revvity, Inc.",
+   "rs": 93,
+   "price": 158.08
+  },
+  {
+   "ticker": "ONC",
+   "name": "BeOne Medicines AG",
+   "rs": 93,
+   "price": 452.14
+  },
+  {
+   "ticker": "BIP",
+   "name": "Brookfield Infrastructure Partners Inc.",
+   "rs": 93,
+   "price": 50.98
+  },
+  {
+   "ticker": "PCTY",
+   "name": "Paylocity Holding Corporation",
+   "rs": 93,
+   "price": 182.4
+  },
+  {
+   "ticker": "EXLS",
+   "name": "ExlService Holdings, Inc.",
+   "rs": 93,
+   "price": 45.83
+  },
+  {
+   "ticker": "FLYW",
+   "name": "Flywire Corporation",
+   "rs": 93,
+   "price": 21.8
+  },
+  {
+   "ticker": "AMRX",
+   "name": "Amneal Pharmaceuticals, Inc.",
+   "rs": 93,
+   "price": 22.36
+  },
+  {
+   "ticker": "PLMR",
+   "name": "Palomar Holdings, Inc.",
+   "rs": 93,
+   "price": 177.96
+  },
+  {
+   "ticker": "LPG",
+   "name": "Dorian LPG Ltd.",
+   "rs": 93,
+   "price": 51.26
+  },
+  {
+   "ticker": "PRG",
+   "name": "PROG Holdings, Inc.",
+   "rs": 93,
+   "price": 46.87
+  },
+  {
+   "ticker": "VERX",
+   "name": "Vertex, Inc.",
+   "rs": 93,
+   "price": 17.62
+  },
+  {
+   "ticker": "MSI",
+   "name": "Motorola Solutions, Inc.",
+   "rs": 92,
+   "price": 573.73
+  },
+  {
+   "ticker": "GH",
+   "name": "Guardant Health, Inc.",
+   "rs": 92,
+   "price": 173.55
+  },
+  {
+   "ticker": "CPAY",
+   "name": "Corpay, Inc.",
+   "rs": 92,
+   "price": 468.93
+  },
+  {
+   "ticker": "BTSG",
+   "name": "BrightSpring Health Services, Inc.",
+   "rs": 92,
+   "price": 69.14
+  },
+  {
+   "ticker": "LH",
+   "name": "Labcorp Holdings Inc.",
+   "rs": 92,
+   "price": 384.04
+  },
+  {
+   "ticker": "SIRI",
+   "name": "Sirius XM Holdings Inc.",
+   "rs": 92,
+   "price": 33.57
+  },
+  {
+   "ticker": "RAL",
+   "name": "Ralliant Corporation",
+   "rs": 92,
+   "price": 79.98
+  },
+  {
+   "ticker": "PI",
+   "name": "Impinj, Inc.",
+   "rs": 92,
+   "price": 199.99
+  },
+  {
+   "ticker": "VNT",
+   "name": "Vontier Corporation",
+   "rs": 92,
+   "price": 44.58
+  },
+  {
+   "ticker": "WEN",
+   "name": "The Wendy's Company",
+   "rs": 92,
+   "price": 9.82
+  },
+  {
+   "ticker": "GRDN",
+   "name": "Guardian Pharmacy Services, Inc.",
+   "rs": 92,
+   "price": 51.2
+  },
+  {
+   "ticker": "TNK",
+   "name": "Teekay Tankers Ltd.",
+   "rs": 92,
+   "price": 99.57
+  },
+  {
+   "ticker": "BJRI",
+   "name": "BJ's Restaurants, Inc.",
+   "rs": 92,
+   "price": 67.26
+  },
+  {
+   "ticker": "MCK",
+   "name": "McKesson Corporation",
+   "rs": 91,
+   "price": 1106.82
+  },
+  {
+   "ticker": "ADP",
+   "name": "Automatic Data Processing, Inc.",
+   "rs": 91,
+   "price": 321.36
+  },
+  {
+   "ticker": "HPQ",
+   "name": "HP Inc.",
+   "rs": 91,
+   "price": 32.68
+  },
+  {
+   "ticker": "RYTM",
+   "name": "Rhythm Pharmaceuticals, Inc.",
+   "rs": 91,
+   "price": 127.88
+  },
+  {
+   "ticker": "ILMN",
+   "name": "Illumina, Inc.",
+   "rs": 91,
+   "price": 234.54
+  },
+  {
+   "ticker": "VRSN",
+   "name": "VeriSign, Inc.",
+   "rs": 91,
+   "price": 349.15
+  },
+  {
+   "ticker": "CHKP",
+   "name": "Check Point Software Technologies Ltd.",
+   "rs": 91,
+   "price": 189.71
+  },
+  {
+   "ticker": "CLF",
+   "name": "Cleveland-Cliffs Inc.",
+   "rs": 91,
+   "price": 13.81
+  },
+  {
+   "ticker": "IBN",
+   "name": "ICICI Bank Limited",
+   "rs": 91,
+   "price": 37.18
+  },
+  {
+   "ticker": "MOH",
+   "name": "Molina Healthcare, Inc.",
+   "rs": 91,
+   "price": 232.46
+  },
+  {
+   "ticker": "LIVN",
+   "name": "LivaNova PLC",
+   "rs": 91,
+   "price": 96.12
+  },
+  {
+   "ticker": "TPC",
+   "name": "Tutor Perini Corporation",
+   "rs": 91,
+   "price": 104.04
+  },
+  {
+   "ticker": "REAL",
+   "name": "The RealReal, Inc.",
+   "rs": 91,
+   "price": 13.49
+  },
+  {
+   "ticker": "HURN",
+   "name": "Huron Consulting Group Inc.",
+   "rs": 91,
+   "price": 180.9
+  },
+  {
+   "ticker": "PRGO",
+   "name": "Perrigo Company plc",
+   "rs": 91,
+   "price": 16.51
+  },
+  {
+   "ticker": "PACS",
+   "name": "PACS Group, Inc.",
+   "rs": 91,
+   "price": 51.58
+  },
+  {
+   "ticker": "TGLS",
+   "name": "Tecnoglass Holdings Inc.",
+   "rs": 91,
+   "price": 55.05
+  },
+  {
+   "ticker": "ENR",
+   "name": "Energizer Holdings, Inc.",
+   "rs": 91,
+   "price": 27.12
+  },
+  {
+   "ticker": "PLTR",
+   "name": "Palantir Technologies Inc.",
+   "rs": 90,
+   "price": 208.53
+  },
+  {
+   "ticker": "SHOP",
+   "name": "Shopify Inc.",
+   "rs": 90,
+   "price": 177.28
+  },
+  {
+   "ticker": "DIS",
+   "name": "The Walt Disney Company",
+   "rs": 90,
+   "price": 135.5
+  },
+  {
+   "ticker": "ARGX",
+   "name": "argenx SE",
+   "rs": 90,
+   "price": 1154.35
+  },
+  {
+   "ticker": "NDAQ",
+   "name": "Nasdaq, Inc.",
+   "rs": 90,
+   "price": 115.51
+  },
+  {
+   "ticker": "TRGP",
+   "name": "Targa Resources Corp.",
+   "rs": 90,
+   "price": 320.14
+  },
+  {
+   "ticker": "TLN",
+   "name": "Talen Energy Corporation",
+   "rs": 90,
+   "price": 445.02
+  },
+  {
+   "ticker": "BDX",
+   "name": "Becton, Dickinson and Company",
+   "rs": 90,
+   "price": 214.39
+  },
+  {
+   "ticker": "DLTR",
+   "name": "Dollar Tree, Inc.",
+   "rs": 90,
+   "price": 151.14
+  },
+  {
+   "ticker": "DGX",
+   "name": "Quest Diagnostics Incorporated",
+   "rs": 90,
+   "price": 273.31
+  },
+  {
+   "ticker": "AHR",
+   "name": "American Healthcare REIT, Inc.",
+   "rs": 90,
+   "price": 65.61
+  },
+  {
+   "ticker": "EAT",
+   "name": "Brinker International, Inc.",
+   "rs": 90,
+   "price": 221.37
+  },
+  {
+   "ticker": "DUOL",
+   "name": "Duolingo, Inc.",
+   "rs": 90,
+   "price": 170.09
+  },
+  {
+   "ticker": "PTGX",
+   "name": "Protagonist Therapeutics, Inc.",
+   "rs": 90,
+   "price": 150.21
+  },
+  {
+   "ticker": "TFX",
+   "name": "Teleflex Incorporated",
+   "rs": 90,
+   "price": 161.18
+  },
+  {
+   "ticker": "ZIM",
+   "name": "ZIM Integrated Shipping Services Ltd.",
+   "rs": 90,
+   "price": 33.87
+  },
+  {
+   "ticker": "SLDE",
+   "name": "Slide Insurance Holdings, Inc.",
+   "rs": 90,
+   "price": 26.55
+  },
+  {
+   "ticker": "TDOC",
+   "name": "Teladoc Health, Inc.",
+   "rs": 90,
+   "price": 8.19
+  },
+  {
+   "ticker": "V",
+   "name": "Visa Inc.",
+   "rs": 89,
+   "price": 446.89
+  },
+  {
+   "ticker": "LNG",
+   "name": "Cheniere Energy, Inc.",
+   "rs": 89,
+   "price": 318.12
+  },
+  {
+   "ticker": "ABNB",
+   "name": "Airbnb, Inc.",
+   "rs": 89,
+   "price": 182.12
+  },
+  {
+   "ticker": "CAH",
+   "name": "Cardinal Health, Inc.",
+   "rs": 89,
+   "price": 282.1
+  },
+  {
+   "ticker": "WAT",
+   "name": "Waters Corporation",
+   "rs": 89,
+   "price": 485.47
+  },
+  {
+   "ticker": "IDXX",
+   "name": "IDEXX Laboratories, Inc.",
+   "rs": 89,
+   "price": 729.25
+  },
+  {
+   "ticker": "A",
+   "name": "Agilent Technologies, Inc.",
+   "rs": 89,
+   "price": 185.13
+  },
+  {
+   "ticker": "CACI",
+   "name": "CACI International Inc",
+   "rs": 89,
+   "price": 711.37
+  },
+  {
+   "ticker": "ARMK",
+   "name": "Aramark",
+   "rs": 89,
+   "price": 60.94
+  },
+  {
+   "ticker": "BAX",
+   "name": "Baxter International Inc.",
+   "rs": 89,
+   "price": 25.89
+  },
+  {
+   "ticker": "KNTK",
+   "name": "Kinetik Holdings Inc.",
+   "rs": 89,
+   "price": 59.69
+  },
+  {
+   "ticker": "BCO",
+   "name": "The Brink's Company",
+   "rs": 89,
+   "price": 133.67
+  },
+  {
+   "ticker": "PK",
+   "name": "Park Hotels & Resorts Inc.",
+   "rs": 89,
+   "price": 16.73
+  },
+  {
+   "ticker": "CXW",
+   "name": "CoreCivic, Inc.",
+   "rs": 89,
+   "price": 32.45
+  },
+  {
+   "ticker": "UNFI",
+   "name": "United Natural Foods, Inc.",
+   "rs": 89,
+   "price": 54.05
+  },
+  {
+   "ticker": "ARQT",
+   "name": "Arcutis Biotherapeutics, Inc.",
+   "rs": 89,
+   "price": 33.02
+  },
+  {
+   "ticker": "PVLA",
+   "name": "Palvella Therapeutics, Inc.",
+   "rs": 89,
+   "price": 162.07
+  },
+  {
+   "ticker": "UFPT",
+   "name": "UFP Technologies, Inc.",
+   "rs": 89,
+   "price": 323.38
+  },
+  {
+   "ticker": "FWONA",
+   "name": "Formula One Group",
+   "rs": 89,
+   "price": 108.33
+  },
+  {
+   "ticker": "MA",
+   "name": "Mastercard Incorporated",
+   "rs": 88,
+   "price": 683.18
+  },
+  {
+   "ticker": "AMGN",
+   "name": "Amgen Inc.",
+   "rs": 88,
+   "price": 476.59
+  },
+  {
+   "ticker": "TMO",
+   "name": "Thermo Fisher Scientific Inc.",
+   "rs": 88,
+   "price": 729.65
+  },
+  {
+   "ticker": "SPOT",
+   "name": "Spotify Technology S.A.",
+   "rs": 88,
+   "price": 624.92
+  },
+  {
+   "ticker": "CTAS",
+   "name": "Cintas Corporation",
+   "rs": 88,
+   "price": 231.82
+  },
+  {
+   "ticker": "IQV",
+   "name": "IQVIA Holdings Inc.",
+   "rs": 88,
+   "price": 276.31
+  },
+  {
+   "ticker": "DRI",
+   "name": "Darden Restaurants, Inc.",
+   "rs": 88,
+   "price": 247.38
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto Corporation",
+   "rs": 88,
+   "price": 117.92
+  },
+  {
+   "ticker": "COKE",
+   "name": "Coca-Cola Consolidated, Inc.",
+   "rs": 88,
+   "price": 232.82
+  },
+  {
+   "ticker": "G",
+   "name": "Genpact Limited",
+   "rs": 88,
+   "price": 43.37
+  },
+  {
+   "ticker": "R",
+   "name": "Ryder System, Inc.",
+   "rs": 88,
+   "price": 278.16
+  },
+  {
+   "ticker": "MSGK",
+   "name": "MSG Knickerbockers Corp.",
+   "rs": 88,
+   "price": 333.78
+  },
+  {
+   "ticker": "RELX",
+   "name": "RELX PLC",
+   "rs": 88,
+   "price": 42.96
+  },
+  {
+   "ticker": "NWL",
+   "name": "Newell Brands Inc.",
+   "rs": 88,
+   "price": 5.72
+  },
+  {
+   "ticker": "SONO",
+   "name": "Sonos, Inc.",
+   "rs": 88,
+   "price": 20.05
+  },
+  {
+   "ticker": "BATRK",
+   "name": "Atlanta Braves Holdings, Inc.",
+   "rs": 88,
+   "price": 59.68
+  },
+  {
+   "ticker": "PLUS",
+   "name": "ePlus inc.",
+   "rs": 88,
+   "price": 107.89
+  },
+  {
+   "ticker": "TXN",
+   "name": "Texas Instruments Incorporated",
+   "rs": 87,
+   "price": 292.01
+  },
+  {
+   "ticker": "URI",
+   "name": "United Rentals, Inc.",
+   "rs": 87,
+   "price": 1131.71
+  },
+  {
+   "ticker": "MRSH",
+   "name": "Marsh & McLennan Companies, Inc.",
+   "rs": 87,
+   "price": 215.53
+  },
+  {
+   "ticker": "AJG",
+   "name": "Arthur J. Gallagher & Co.",
+   "rs": 87,
+   "price": 288.36
+  },
+  {
+   "ticker": "AER",
+   "name": "AerCap Holdings N.V.",
+   "rs": 87,
+   "price": 176.94
+  },
+  {
+   "ticker": "IOT",
+   "name": "Samsara Inc.",
+   "rs": 87,
+   "price": 43.5
+  },
+  {
+   "ticker": "EXPD",
+   "name": "Expeditors International of Washington, Inc.",
+   "rs": 87,
+   "price": 204.52
+  },
+  {
+   "ticker": "BBIO",
+   "name": "BridgeBio Pharma, Inc.",
+   "rs": 87,
+   "price": 87.26
+  },
+  {
+   "ticker": "TAK",
+   "name": "Takeda Pharmaceutical Company Limited",
+   "rs": 87,
+   "price": 21.58
+  },
+  {
+   "ticker": "WMG",
+   "name": "Warner Music Group Corp.",
+   "rs": 87,
+   "price": 33.82
+  },
+  {
+   "ticker": "OUT",
+   "name": "OUTFRONT Media Inc.",
+   "rs": 87,
+   "price": 34.38
+  },
+  {
+   "ticker": "CPA",
+   "name": "Copa Holdings, S.A.",
+   "rs": 87,
+   "price": 158.79
+  },
+  {
+   "ticker": "HNI",
+   "name": "HNI Corporation",
+   "rs": 87,
+   "price": 50.91
+  },
+  {
+   "ticker": "TAC",
+   "name": "TransAlta Corporation",
+   "rs": 87,
+   "price": 15.53
+  },
+  {
+   "ticker": "SMA",
+   "name": "SmartStop Self Storage REIT, Inc.",
+   "rs": 87,
+   "price": 39.6
+  },
+  {
+   "ticker": "PAY",
+   "name": "Paymentus Holdings, Inc.",
+   "rs": 87,
+   "price": 34.62
+  },
+  {
+   "ticker": "PLGO",
+   "name": "Pelagos Insurance Capital Limit",
+   "rs": 87,
+   "price": 27.15
+  },
+  {
+   "ticker": "COP",
+   "name": "ConocoPhillips",
+   "rs": 86,
+   "price": 139.56
+  },
+  {
+   "ticker": "WELL",
+   "name": "Welltower Inc.",
+   "rs": 86,
+   "price": 263.08
+  },
+  {
+   "ticker": "EW",
+   "name": "Edwards Lifesciences Corporation",
+   "rs": 86,
+   "price": 105.3
+  },
+  {
+   "ticker": "GWW",
+   "name": "W.W. Grainger, Inc.",
+   "rs": 86,
+   "price": 1433.09
+  },
+  {
+   "ticker": "TYL",
+   "name": "Tyler Technologies, Inc.",
+   "rs": 86,
+   "price": 415.19
+  },
+  {
+   "ticker": "FWONK",
+   "name": "Formula One Group",
+   "rs": 86,
+   "price": 112.48
+  },
+  {
+   "ticker": "USFD",
+   "name": "US Foods Holding Corp.",
+   "rs": 86,
+   "price": 110.79
+  },
+  {
+   "ticker": "WTW",
+   "name": "Willis Towers Watson Public Limited Company",
+   "rs": 86,
+   "price": 357.67
+  },
+  {
+   "ticker": "CCC",
+   "name": "CCC Intelligent Solutions Holdings Inc.",
+   "rs": 86,
+   "price": 7.75
+  },
+  {
+   "ticker": "RYAN",
+   "name": "Ryan Specialty Holdings, Inc.",
+   "rs": 86,
+   "price": 47.45
+  },
+  {
+   "ticker": "FRHC",
+   "name": "Freedom Holdings Corp.",
+   "rs": 86,
+   "price": 178.32
+  },
+  {
+   "ticker": "PBA",
+   "name": "Pembina Pipeline Corporation",
+   "rs": 86,
+   "price": 53.15
+  },
+  {
+   "ticker": "SIGI",
+   "name": "Selective Insurance Group, Inc.",
+   "rs": 86,
+   "price": 103.65
+  },
+  {
+   "ticker": "CALY",
+   "name": "Callaway Golf Company",
+   "rs": 86,
+   "price": 17.17
+  },
+  {
+   "ticker": "ABM",
+   "name": "ABM Industries Incorporated",
+   "rs": 86,
+   "price": 53.89
+  },
+  {
+   "ticker": "JOYY",
+   "name": "JOYY Inc.",
+   "rs": 86,
+   "price": 84.79
+  },
+  {
+   "ticker": "HMC",
+   "name": "Honda Motor Co., Ltd.",
+   "rs": 86,
+   "price": 34.97
+  },
+  {
+   "ticker": "ABBV",
+   "name": "AbbVie Inc.",
+   "rs": 85,
+   "price": 295.04
+  },
+  {
+   "ticker": "ALL",
+   "name": "The Allstate Corporation",
+   "rs": 85,
+   "price": 264.74
+  },
+  {
+   "ticker": "FOXA",
+   "name": "Fox Corporation",
+   "rs": 85,
+   "price": 74.25
+  },
+  {
+   "ticker": "VIK",
+   "name": "Viking Holdings Ltd",
+   "rs": 85,
+   "price": 95.34
+  },
+  {
+   "ticker": "OMC",
+   "name": "Omnicom Group Inc.",
+   "rs": 85,
+   "price": 91.1
+  },
+  {
+   "ticker": "CCEP",
+   "name": "Coca-Cola Europacific Partners PLC",
+   "rs": 85,
+   "price": 116.91
+  },
+  {
+   "ticker": "KNSL",
+   "name": "Kinsale Capital Group, Inc.",
+   "rs": 85,
+   "price": 408.98
+  },
+  {
+   "ticker": "FOX",
+   "name": "Fox Corporation",
+   "rs": 85,
+   "price": 66.26
+  },
+  {
+   "ticker": "LOAR",
+   "name": "Loar Holdings Inc.",
+   "rs": 85,
+   "price": 78.76
+  },
+  {
+   "ticker": "PAG",
+   "name": "Penske Automotive Group, Inc.",
+   "rs": 85,
+   "price": 214.2
+  },
+  {
+   "ticker": "GSAT",
+   "name": "Globalstar, Inc.",
+   "rs": 85,
+   "price": 87.69
+  },
+  {
+   "ticker": "AXTA",
+   "name": "Axalta Coating Systems Ltd.",
+   "rs": 85,
+   "price": 37.86
+  },
+  {
+   "ticker": "STNG",
+   "name": "Scorpio Tankers Inc.",
+   "rs": 85,
+   "price": 84.79
+  },
+  {
+   "ticker": "LLYVK",
+   "name": "Liberty Live Holdings, Inc.",
+   "rs": 85,
+   "price": 114.7
+  },
+  {
+   "ticker": "PRVA",
+   "name": "Privia Health Group, Inc.",
+   "rs": 85,
+   "price": 26.18
+  },
+  {
+   "ticker": "LION",
+   "name": "Lionsgate Studios Corp.",
+   "rs": 85,
+   "price": 13.26
+  },
+  {
+   "ticker": "BH.A",
+   "name": "Biglari Holdings Inc.",
+   "rs": 85,
+   "price": 2150.48
+  },
+  {
+   "ticker": "GRND",
+   "name": "Grindr Inc.",
+   "rs": 85,
+   "price": 17.28
+  },
+  {
+   "ticker": "TX",
+   "name": "Ternium S.A. Ternium S.A. American Depositary Shares (each representing ten shares, USD1.00 par value)",
+   "rs": 85,
+   "price": 53.19
+  },
+  {
+   "ticker": "LYV",
+   "name": "Live Nation Entertainment, Inc.",
+   "rs": 84,
+   "price": 194.38
+  },
+  {
+   "ticker": "MMM",
+   "name": "3M Company",
+   "rs": 84,
+   "price": 190.66
+  },
+  {
+   "ticker": "MSCI",
+   "name": "MSCI Inc.",
+   "rs": 84,
+   "price": 653.53
+  },
+  {
+   "ticker": "BR",
+   "name": "Broadridge Financial Solutions, Inc.",
+   "rs": 84,
+   "price": 198.06
+  },
+  {
+   "ticker": "ITT",
+   "name": "ITT Inc.",
+   "rs": 84,
+   "price": 229.17
+  },
+  {
+   "ticker": "MTCH",
+   "name": "Match Group, Inc.",
+   "rs": 84,
+   "price": 42.38
+  },
+  {
+   "ticker": "PFGC",
+   "name": "Performance Food Group Company",
+   "rs": 84,
+   "price": 112.19
+  },
+  {
+   "ticker": "ALH",
+   "name": "Alliance Laundry Holdings Inc.",
+   "rs": 84,
+   "price": 26.13
+  },
+  {
+   "ticker": "BWIN",
+   "name": "The Baldwin Insurance Group, Inc.",
+   "rs": 84,
+   "price": 32.35
+  },
+  {
+   "ticker": "GIB",
+   "name": "CGI Inc.",
+   "rs": 84,
+   "price": 86.24
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon.com, Inc.",
+   "rs": 83,
+   "price": 273.99
+  },
+  {
+   "ticker": "VRSK",
+   "name": "Verisk Analytics, Inc.",
+   "rs": 83,
+   "price": 214.82
+  },
+  {
+   "ticker": "ZBH",
+   "name": "Zimmer Biomet Holdings, Inc.",
+   "rs": 83,
+   "price": 105.34
+  },
+  {
+   "ticker": "SONY",
+   "name": "Sony Group Corporation",
+   "rs": 83,
+   "price": 26.4
+  },
+  {
+   "ticker": "RGEN",
+   "name": "Repligen Corporation",
+   "rs": 83,
+   "price": 180.18
+  },
+  {
+   "ticker": "COLD",
+   "name": "Americold Realty Trust, Inc.",
+   "rs": 83,
+   "price": 16.11
+  },
+  {
+   "ticker": "BEKE",
+   "name": "KE Holdings Inc.",
+   "rs": 83,
+   "price": 18.54
+  },
+  {
+   "ticker": "CR",
+   "name": "Crane Company",
+   "rs": 83,
+   "price": 230.5
+  },
+  {
+   "ticker": "CVCO",
+   "name": "Cavco Industries, Inc.",
+   "rs": 83,
+   "price": 656.43
+  },
+  {
+   "ticker": "TNL",
+   "name": "Travel + Leisure Co.",
+   "rs": 83,
+   "price": 80.87
+  },
+  {
+   "ticker": "HRI",
+   "name": "Herc Holdings Inc.",
+   "rs": 83,
+   "price": 150.37
+  },
+  {
+   "ticker": "NATL",
+   "name": "NCR Atleos Corporation",
+   "rs": 83,
+   "price": 50.96
+  },
+  {
+   "ticker": "CVX",
+   "name": "Chevron Corporation",
+   "rs": 82,
+   "price": 215.13
+  },
+  {
+   "ticker": "MO",
+   "name": "Altria Group, Inc.",
+   "rs": 82,
+   "price": 77.78
+  },
+  {
+   "ticker": "EMR",
+   "name": "Emerson Electric Co.",
+   "rs": 82,
+   "price": 164.95
+  },
+  {
+   "ticker": "SHEL",
+   "name": "Shell plc",
+   "rs": 82,
+   "price": 99.25
+  },
+  {
+   "ticker": "GRMN",
+   "name": "Garmin Ltd.",
+   "rs": 82,
+   "price": 285.73
+  },
+  {
+   "ticker": "MEDP",
+   "name": "Medpace Holdings, Inc.",
+   "rs": 82,
+   "price": 646.88
+  },
+  {
+   "ticker": "CCK",
+   "name": "Crown Holdings, Inc.",
+   "rs": 82,
+   "price": 122.27
+  },
+  {
+   "ticker": "PAYO",
+   "name": "Payoneer Global Inc.",
+   "rs": 82,
+   "price": 7.22
+  },
+  {
+   "ticker": "IBM",
+   "name": "International Business Machines Corporation",
+   "rs": 81,
+   "price": 284.51
+  },
+  {
+   "ticker": "SPGI",
+   "name": "S&P Global Inc.",
+   "rs": 81,
+   "price": 471.05
+  },
+  {
+   "ticker": "TKO",
+   "name": "TKO Group Holdings, Inc.",
+   "rs": 81,
+   "price": 222.17
+  },
+  {
+   "ticker": "GEHC",
+   "name": "GE HealthCare Technologies Inc.",
+   "rs": 81,
+   "price": 79.96
+  },
+  {
+   "ticker": "JLL",
+   "name": "Jones Lang LaSalle Incorporated",
+   "rs": 81,
+   "price": 360.9
+  },
+  {
+   "ticker": "SLAB",
+   "name": "Silicon Laboratories Inc.",
+   "rs": 81,
+   "price": 223.3
+  },
+  {
+   "ticker": "HQY",
+   "name": "HealthEquity, Inc.",
+   "rs": 81,
+   "price": 101.32
+  },
+  {
+   "ticker": "LTC",
+   "name": "LTC Properties, Inc.",
+   "rs": 81,
+   "price": 44.9
+  },
+  {
+   "ticker": "DHR",
+   "name": "Danaher Corporation",
+   "rs": 80,
+   "price": 239.68
+  },
+  {
+   "ticker": "PAYX",
+   "name": "Paychex, Inc.",
+   "rs": 80,
+   "price": 114.23
+  },
+  {
+   "ticker": "DT",
+   "name": "Dynatrace, Inc.",
+   "rs": 80,
+   "price": 53.26
+  },
+  {
+   "ticker": "NBIX",
+   "name": "Neurocrine Biosciences, Inc.",
+   "rs": 80,
+   "price": 163.25
+  },
+  {
+   "ticker": "CP",
+   "name": "Canadian Pacific Kansas City Limited",
+   "rs": 80,
+   "price": 93.33
+  },
+  {
+   "ticker": "CWST",
+   "name": "Casella Waste Systems, Inc.",
+   "rs": 80,
+   "price": 98.19
+  },
+  {
+   "ticker": "CUZ",
+   "name": "Cousins Properties Incorporated",
+   "rs": 80,
+   "price": 29.95
+  },
+  {
+   "ticker": "SPNT",
+   "name": "SiriusPoint Ltd.",
+   "rs": 80,
+   "price": 26.71
+  }
+ ],
+ "rs70_list": [
+  {
+   "ticker": "MRNA",
+   "name": "Moderna, Inc.",
+   "rs": 99,
+   "price": 251.0
+  },
+  {
+   "ticker": "NTSK",
+   "name": "Netskope, Inc.",
+   "rs": 99,
+   "price": 41.49
+  },
+  {
+   "ticker": "CDNA",
+   "name": "CareDx, Inc.",
+   "rs": 99,
+   "price": 82.92
+  },
+  {
+   "ticker": "XERS",
+   "name": "Xeris Biopharma Holdings, Inc.",
+   "rs": 99,
+   "price": 20.95
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks, Inc.",
+   "rs": 98,
+   "price": 507.71
+  },
+  {
+   "ticker": "OKTA",
+   "name": "Okta, Inc.",
+   "rs": 98,
+   "price": 242.5
+  },
+  {
+   "ticker": "S",
+   "name": "SentinelOne, Inc.",
+   "rs": 98,
+   "price": 36.58
+  },
+  {
+   "ticker": "GKOS",
+   "name": "Glaukos Corporation",
+   "rs": 98,
+   "price": 275.97
+  },
+  {
+   "ticker": "BB",
+   "name": "BlackBerry Limited",
+   "rs": 98,
+   "price": 12.95
+  },
+  {
+   "ticker": "ORKA",
+   "name": "Oruka Therapeutics, Inc.",
+   "rs": 98,
+   "price": 116.9
+  },
+  {
+   "ticker": "TENB",
+   "name": "Tenable Holdings, Inc.",
+   "rs": 98,
+   "price": 59.51
+  },
+  {
+   "ticker": "HNGE",
+   "name": "Hinge Health, Inc.",
+   "rs": 98,
+   "price": 132.27
+  },
+  {
+   "ticker": "KOD",
+   "name": "Kodiak Sciences Inc.",
+   "rs": 98,
+   "price": 112.52
+  },
+  {
+   "ticker": "LIFE",
+   "name": "Ethos Technologies Inc.",
+   "rs": 98,
+   "price": 46.73
+  },
+  {
+   "ticker": "REPL",
+   "name": "Replimune Group, Inc.",
+   "rs": 98,
+   "price": 23.94
+  },
+  {
+   "ticker": "XNCR",
+   "name": "Xencor, Inc.",
+   "rs": 98,
+   "price": 35.4
+  },
+  {
+   "ticker": "RPD",
+   "name": "Rapid7, Inc.",
+   "rs": 98,
+   "price": 22.76
+  },
+  {
+   "ticker": "ETON",
+   "name": "Eton Pharmaceuticals, Inc.",
+   "rs": 98,
+   "price": 66.84
+  },
+  {
+   "ticker": "PRCH",
+   "name": "Porch Group, Inc.",
+   "rs": 98,
+   "price": 24.08
+  },
+  {
+   "ticker": "ATEX",
+   "name": "Anterix Inc.",
+   "rs": 98,
+   "price": 105.98
+  },
+  {
+   "ticker": "GDYN",
+   "name": "Grid Dynamics Holdings, Inc.",
+   "rs": 98,
+   "price": 15.6
+  },
+  {
+   "ticker": "SN",
+   "name": "SharkNinja, Inc.",
+   "rs": 97,
+   "price": 247.06
+  },
+  {
+   "ticker": "RBRK",
+   "name": "Rubrik, Inc.",
+   "rs": 97,
+   "price": 149.42
+  },
+  {
+   "ticker": "QLYS",
+   "name": "Qualys, Inc.",
+   "rs": 97,
+   "price": 247.11
+  },
+  {
+   "ticker": "ALKS",
+   "name": "Alkermes plc",
+   "rs": 97,
+   "price": 66.76
+  },
+  {
+   "ticker": "NAVN",
+   "name": "Navan, Inc.",
+   "rs": 97,
+   "price": 31.77
+  },
+  {
+   "ticker": "MGNI",
+   "name": "Magnite, Inc.",
+   "rs": 97,
+   "price": 33.24
+  },
+  {
+   "ticker": "BRZE",
+   "name": "Braze, Inc.",
+   "rs": 97,
+   "price": 46.7
+  },
+  {
+   "ticker": "ERAS",
+   "name": "Erasca, Inc.",
+   "rs": 97,
+   "price": 18.33
+  },
+  {
+   "ticker": "LIND",
+   "name": "Lindblad Expeditions Holdings, Inc.",
+   "rs": 97,
+   "price": 40.41
+  },
+  {
+   "ticker": "SYRE",
+   "name": "Spyre Therapeutics, Inc.",
+   "rs": 97,
+   "price": 102.17
+  },
+  {
+   "ticker": "RLAY",
+   "name": "Relay Therapeutics, Inc.",
+   "rs": 97,
+   "price": 25.25
+  },
+  {
+   "ticker": "ATEN",
+   "name": "A10 Networks, Inc.",
+   "rs": 97,
+   "price": 47.29
+  },
+  {
+   "ticker": "VRDN",
+   "name": "Viridian Therapeutics, Inc.",
+   "rs": 97,
+   "price": 40.4
+  },
+  {
+   "ticker": "KNSA",
+   "name": "Kiniksa Pharmaceuticals International, plc",
+   "rs": 97,
+   "price": 105.5
+  },
+  {
+   "ticker": "SG",
+   "name": "Sweetgreen, Inc.",
+   "rs": 97,
+   "price": 12.98
+  },
+  {
+   "ticker": "ECO",
+   "name": "Okeanis Eco Tankers Corp.",
+   "rs": 97,
+   "price": 95.85
+  },
+  {
+   "ticker": "APPN",
+   "name": "Appian Corporation",
+   "rs": 97,
+   "price": 57.88
+  },
+  {
+   "ticker": "SGRY",
+   "name": "Surgery Partners, Inc.",
+   "rs": 97,
+   "price": 27.69
+  },
+  {
+   "ticker": "AMLX",
+   "name": "Amylyx Pharmaceuticals, Inc.",
+   "rs": 97,
+   "price": 31.78
+  },
+  {
+   "ticker": "AMPL",
+   "name": "Amplitude, Inc.",
+   "rs": 97,
+   "price": 19.23
+  },
+  {
+   "ticker": "VIA",
+   "name": "Via Transportation, Inc.",
+   "rs": 97,
+   "price": 43.0
+  },
+  {
+   "ticker": "RDWR",
+   "name": "Radware Ltd.",
+   "rs": 97,
+   "price": 49.72
+  },
+  {
+   "ticker": "IBTA",
+   "name": "Ibotta, Inc.",
+   "rs": 97,
+   "price": 55.92
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike Holdings, Inc.",
+   "rs": 96,
+   "price": 263.13
+  },
+  {
+   "ticker": "ZS",
+   "name": "Zscaler, Inc.",
+   "rs": 96,
+   "price": 293.71
+  },
+  {
+   "ticker": "U",
+   "name": "Unity Software Inc.",
+   "rs": 96,
+   "price": 53.56
+  },
+  {
+   "ticker": "FROG",
+   "name": "JFrog Ltd.",
+   "rs": 96,
+   "price": 120.58
+  },
+  {
+   "ticker": "P",
+   "name": "Everpure, Inc.",
+   "rs": 96,
+   "price": 135.64
+  },
+  {
+   "ticker": "ANF",
+   "name": "Abercrombie & Fitch Co.",
+   "rs": 96,
+   "price": 189.46
+  },
+  {
+   "ticker": "SAIL",
+   "name": "SailPoint, Inc.",
+   "rs": 96,
+   "price": 28.22
+  },
+  {
+   "ticker": "GMAB",
+   "name": "Genmab A/S",
+   "rs": 96,
+   "price": 53.06
+  },
+  {
+   "ticker": "ZETA",
+   "name": "Zeta Global Holdings Corp.",
+   "rs": 96,
+   "price": 36.76
+  },
+  {
+   "ticker": "LFST",
+   "name": "LifeStance Health Group, Inc.",
+   "rs": 96,
+   "price": 14.7
+  },
+  {
+   "ticker": "MBX",
+   "name": "MBX Biosciences, Inc.",
+   "rs": 96,
+   "price": 67.31
+  },
+  {
+   "ticker": "RXO",
+   "name": "RXO, Inc.",
+   "rs": 96,
+   "price": 29.71
+  },
+  {
+   "ticker": "NSIT",
+   "name": "Insight Enterprises, Inc.",
+   "rs": 96,
+   "price": 177.03
+  },
+  {
+   "ticker": "AXGN",
+   "name": "Axogen, Inc.",
+   "rs": 96,
+   "price": 66.89
+  },
+  {
+   "ticker": "XMTR",
+   "name": "Xometry, Inc.",
+   "rs": 96,
+   "price": 119.43
+  },
+  {
+   "ticker": "HAE",
+   "name": "Haemonetics Corporation",
+   "rs": 96,
+   "price": 137.03
+  },
+  {
+   "ticker": "FIGS",
+   "name": "FIGS, Inc.",
+   "rs": 96,
+   "price": 22.22
+  },
+  {
+   "ticker": "EXTR",
+   "name": "Extreme Networks, Inc.",
+   "rs": 96,
+   "price": 34.62
+  },
+  {
+   "ticker": "CON",
+   "name": "Concentra Group Holdings Parent, Inc.",
+   "rs": 96,
+   "price": 45.89
+  },
+  {
+   "ticker": "UPBD",
+   "name": "Upbound Group, Inc.",
+   "rs": 96,
+   "price": 30.93
+  },
+  {
+   "ticker": "PGNY",
+   "name": "Progyny, Inc.",
+   "rs": 96,
+   "price": 38.57
+  },
+  {
+   "ticker": "VSTS",
+   "name": "Vestis Corporation",
+   "rs": 96,
+   "price": 16.75
+  },
+  {
+   "ticker": "AZTA",
+   "name": "Azenta, Inc.",
+   "rs": 96,
+   "price": 50.4
+  },
+  {
+   "ticker": "PD",
+   "name": "PagerDuty, Inc.",
+   "rs": 96,
+   "price": 17.23
+  },
+  {
+   "ticker": "IRWD",
+   "name": "Ironwood Pharmaceuticals, Inc.",
+   "rs": 96,
+   "price": 6.25
+  },
+  {
+   "ticker": "NET",
+   "name": "Cloudflare, Inc.",
+   "rs": 95,
+   "price": 397.54
+  },
+  {
+   "ticker": "HUM",
+   "name": "Humana Inc.",
+   "rs": 95,
+   "price": 445.49
+  },
+  {
+   "ticker": "CRL",
+   "name": "Charles River Laboratories International, Inc.",
+   "rs": 95,
+   "price": 361.58
+  },
+  {
+   "ticker": "KYMR",
+   "name": "Kymera Therapeutics, Inc.",
+   "rs": 95,
+   "price": 150.55
+  },
+  {
+   "ticker": "PAYC",
+   "name": "Paycom Software, Inc.",
+   "rs": 95,
+   "price": 250.88
+  },
+  {
+   "ticker": "GTLB",
+   "name": "GitLab Inc.",
+   "rs": 95,
+   "price": 53.18
+  },
+  {
+   "ticker": "TGTX",
+   "name": "TG Therapeutics, Inc.",
+   "rs": 95,
+   "price": 64.67
+  },
+  {
+   "ticker": "BOX",
+   "name": "Box, Inc.",
+   "rs": 95,
+   "price": 45.63
+  },
+  {
+   "ticker": "FRO",
+   "name": "Frontline plc",
+   "rs": 95,
+   "price": 54.23
+  },
+  {
+   "ticker": "CVLT",
+   "name": "Commvault Systems, Inc.",
+   "rs": 95,
+   "price": 188.42
+  },
+  {
+   "ticker": "INSW",
+   "name": "International Seaways, Inc.",
+   "rs": 95,
+   "price": 118.14
+  },
+  {
+   "ticker": "MANE",
+   "name": "Veradermics, Incorporated",
+   "rs": 95,
+   "price": 148.84
+  },
+  {
+   "ticker": "CRTO",
+   "name": "Criteo S.A.",
+   "rs": 95,
+   "price": 26.54
+  },
+  {
+   "ticker": "VAC",
+   "name": "Marriott Vacations Worldwide Corporation",
+   "rs": 95,
+   "price": 127.65
+  },
+  {
+   "ticker": "ACHC",
+   "name": "Acadia Healthcare Company, Inc.",
+   "rs": 95,
+   "price": 36.91
+  },
+  {
+   "ticker": "ATRC",
+   "name": "AtriCure, Inc.",
+   "rs": 95,
+   "price": 59.82
+  },
+  {
+   "ticker": "ADPT",
+   "name": "Adaptive Biotechnologies Corporation",
+   "rs": 95,
+   "price": 31.51
+  },
+  {
+   "ticker": "AVPT",
+   "name": "AvePoint, Inc.",
+   "rs": 95,
+   "price": 19.42
+  },
+  {
+   "ticker": "VCEL",
+   "name": "Vericel Corporation",
+   "rs": 95,
+   "price": 61.85
+  },
+  {
+   "ticker": "GCT",
+   "name": "GigaCloud Technology Inc.",
+   "rs": 95,
+   "price": 64.3
+  },
+  {
+   "ticker": "BBNX",
+   "name": "Beta Bionics, Inc.",
+   "rs": 95,
+   "price": 25.98
+  },
+  {
+   "ticker": "BHC",
+   "name": "Bausch Health Companies Inc.",
+   "rs": 95,
+   "price": 8.58
+  },
+  {
+   "ticker": "FTRE",
+   "name": "Fortrea Holdings Inc.",
+   "rs": 95,
+   "price": 23.46
+  },
+  {
+   "ticker": "ULCC",
+   "name": "Frontier Group Holdings, Inc.",
+   "rs": 95,
+   "price": 8.11
+  },
+  {
+   "ticker": "CMBT",
+   "name": "Cmb.Tech NV",
+   "rs": 95,
+   "price": 21.71
+  },
+  {
+   "ticker": "ANET",
+   "name": "Arista Networks, Inc.",
+   "rs": 94,
+   "price": 232.72
+  },
+  {
+   "ticker": "VLO",
+   "name": "Valero Energy Corporation",
+   "rs": 94,
+   "price": 377.71
+  },
+  {
+   "ticker": "REGN",
+   "name": "Regeneron Pharmaceuticals, Inc.",
+   "rs": 94,
+   "price": 1048.05
+  },
+  {
+   "ticker": "BIIB",
+   "name": "Biogen Inc.",
+   "rs": 94,
+   "price": 305.87
+  },
+  {
+   "ticker": "BAH",
+   "name": "Booz Allen Hamilton Holding Corporation",
+   "rs": 94,
+   "price": 108.64
+  },
+  {
+   "ticker": "GEN",
+   "name": "Gen Digital Inc.",
+   "rs": 94,
+   "price": 33.33
+  },
+  {
+   "ticker": "THC",
+   "name": "Tenet Healthcare Corporation",
+   "rs": 94,
+   "price": 308.05
+  },
+  {
+   "ticker": "PCOR",
+   "name": "Procore Technologies, Inc.",
+   "rs": 94,
+   "price": 75.66
+  },
+  {
+   "ticker": "BILL",
+   "name": "BILL Holdings, Inc.",
+   "rs": 94,
+   "price": 61.69
+  },
+  {
+   "ticker": "ADT",
+   "name": "ADT Inc.",
+   "rs": 94,
+   "price": 9.99
+  },
+  {
+   "ticker": "RELY",
+   "name": "Remitly Global, Inc.",
+   "rs": 94,
+   "price": 26.81
+  },
+  {
+   "ticker": "DHT",
+   "name": "DHT Holdings, Inc.",
+   "rs": 94,
+   "price": 25.42
+  },
+  {
+   "ticker": "GEO",
+   "name": "The GEO Group, Inc.",
+   "rs": 94,
+   "price": 33.92
+  },
+  {
+   "ticker": "CHEF",
+   "name": "The Chefs' Warehouse, Inc.",
+   "rs": 94,
+   "price": 118.66
+  },
+  {
+   "ticker": "EXPO",
+   "name": "Exponent, Inc.",
+   "rs": 94,
+   "price": 93.69
+  },
+  {
+   "ticker": "NAT",
+   "name": "Nordic American Tankers Limited",
+   "rs": 94,
+   "price": 8.18
+  },
+  {
+   "ticker": "TRMD",
+   "name": "TORM plc",
+   "rs": 94,
+   "price": 40.68
+  },
+  {
+   "ticker": "NEO",
+   "name": "NeoGenomics, Inc.",
+   "rs": 94,
+   "price": 18.38
+  },
+  {
+   "ticker": "AVAH",
+   "name": "Aveanna Healthcare Holdings Inc.",
+   "rs": 94,
+   "price": 13.51
+  },
+  {
+   "ticker": "ANRO",
+   "name": "Alto Neuroscience, Inc.",
+   "rs": 94,
+   "price": 33.39
+  },
+  {
+   "ticker": "PSX",
+   "name": "Phillips 66",
+   "rs": 93,
+   "price": 261.85
+  },
+  {
+   "ticker": "ROIV",
+   "name": "Roivant Sciences Ltd.",
+   "rs": 93,
+   "price": 42.67
+  },
+  {
+   "ticker": "NUE",
+   "name": "Nucor Corporation",
+   "rs": 93,
+   "price": 283.85
+  },
+  {
+   "ticker": "NTAP",
+   "name": "NetApp, Inc.",
+   "rs": 93,
+   "price": 201.59
+  },
+  {
+   "ticker": "DOCU",
+   "name": "DocuSign, Inc.",
+   "rs": 93,
+   "price": 80.95
+  },
+  {
+   "ticker": "PTC",
+   "name": "PTC Inc.",
+   "rs": 93,
+   "price": 197.19
+  },
+  {
+   "ticker": "CDW",
+   "name": "CDW Corporation",
+   "rs": 93,
+   "price": 188.5
+  },
+  {
+   "ticker": "ICLR",
+   "name": "ICON Public Limited Company",
+   "rs": 93,
+   "price": 214.79
+  },
+  {
+   "ticker": "RVTY",
+   "name": "Revvity, Inc.",
+   "rs": 93,
+   "price": 158.08
+  },
+  {
+   "ticker": "ONC",
+   "name": "BeOne Medicines AG",
+   "rs": 93,
+   "price": 452.14
+  },
+  {
+   "ticker": "BIP",
+   "name": "Brookfield Infrastructure Partners Inc.",
+   "rs": 93,
+   "price": 50.98
+  },
+  {
+   "ticker": "PCTY",
+   "name": "Paylocity Holding Corporation",
+   "rs": 93,
+   "price": 182.4
+  },
+  {
+   "ticker": "EXLS",
+   "name": "ExlService Holdings, Inc.",
+   "rs": 93,
+   "price": 45.83
+  },
+  {
+   "ticker": "FLYW",
+   "name": "Flywire Corporation",
+   "rs": 93,
+   "price": 21.8
+  },
+  {
+   "ticker": "AMRX",
+   "name": "Amneal Pharmaceuticals, Inc.",
+   "rs": 93,
+   "price": 22.36
+  },
+  {
+   "ticker": "PLMR",
+   "name": "Palomar Holdings, Inc.",
+   "rs": 93,
+   "price": 177.96
+  },
+  {
+   "ticker": "LPG",
+   "name": "Dorian LPG Ltd.",
+   "rs": 93,
+   "price": 51.26
+  },
+  {
+   "ticker": "PRG",
+   "name": "PROG Holdings, Inc.",
+   "rs": 93,
+   "price": 46.87
+  },
+  {
+   "ticker": "VERX",
+   "name": "Vertex, Inc.",
+   "rs": 93,
+   "price": 17.62
+  },
+  {
+   "ticker": "MSI",
+   "name": "Motorola Solutions, Inc.",
+   "rs": 92,
+   "price": 573.73
+  },
+  {
+   "ticker": "GH",
+   "name": "Guardant Health, Inc.",
+   "rs": 92,
+   "price": 173.55
+  },
+  {
+   "ticker": "CPAY",
+   "name": "Corpay, Inc.",
+   "rs": 92,
+   "price": 468.93
+  },
+  {
+   "ticker": "BTSG",
+   "name": "BrightSpring Health Services, Inc.",
+   "rs": 92,
+   "price": 69.14
+  },
+  {
+   "ticker": "LH",
+   "name": "Labcorp Holdings Inc.",
+   "rs": 92,
+   "price": 384.04
+  },
+  {
+   "ticker": "SIRI",
+   "name": "Sirius XM Holdings Inc.",
+   "rs": 92,
+   "price": 33.57
+  },
+  {
+   "ticker": "RAL",
+   "name": "Ralliant Corporation",
+   "rs": 92,
+   "price": 79.98
+  },
+  {
+   "ticker": "PI",
+   "name": "Impinj, Inc.",
+   "rs": 92,
+   "price": 199.99
+  },
+  {
+   "ticker": "VNT",
+   "name": "Vontier Corporation",
+   "rs": 92,
+   "price": 44.58
+  },
+  {
+   "ticker": "WEN",
+   "name": "The Wendy's Company",
+   "rs": 92,
+   "price": 9.82
+  },
+  {
+   "ticker": "GRDN",
+   "name": "Guardian Pharmacy Services, Inc.",
+   "rs": 92,
+   "price": 51.2
+  },
+  {
+   "ticker": "TNK",
+   "name": "Teekay Tankers Ltd.",
+   "rs": 92,
+   "price": 99.57
+  },
+  {
+   "ticker": "BJRI",
+   "name": "BJ's Restaurants, Inc.",
+   "rs": 92,
+   "price": 67.26
+  },
+  {
+   "ticker": "MCK",
+   "name": "McKesson Corporation",
+   "rs": 91,
+   "price": 1106.82
+  },
+  {
+   "ticker": "ADP",
+   "name": "Automatic Data Processing, Inc.",
+   "rs": 91,
+   "price": 321.36
+  },
+  {
+   "ticker": "HPQ",
+   "name": "HP Inc.",
+   "rs": 91,
+   "price": 32.68
+  },
+  {
+   "ticker": "RYTM",
+   "name": "Rhythm Pharmaceuticals, Inc.",
+   "rs": 91,
+   "price": 127.88
+  },
+  {
+   "ticker": "ILMN",
+   "name": "Illumina, Inc.",
+   "rs": 91,
+   "price": 234.54
+  },
+  {
+   "ticker": "VRSN",
+   "name": "VeriSign, Inc.",
+   "rs": 91,
+   "price": 349.15
+  },
+  {
+   "ticker": "CHKP",
+   "name": "Check Point Software Technologies Ltd.",
+   "rs": 91,
+   "price": 189.71
+  },
+  {
+   "ticker": "CLF",
+   "name": "Cleveland-Cliffs Inc.",
+   "rs": 91,
+   "price": 13.81
+  },
+  {
+   "ticker": "IBN",
+   "name": "ICICI Bank Limited",
+   "rs": 91,
+   "price": 37.18
+  },
+  {
+   "ticker": "MOH",
+   "name": "Molina Healthcare, Inc.",
+   "rs": 91,
+   "price": 232.46
+  },
+  {
+   "ticker": "LIVN",
+   "name": "LivaNova PLC",
+   "rs": 91,
+   "price": 96.12
+  },
+  {
+   "ticker": "TPC",
+   "name": "Tutor Perini Corporation",
+   "rs": 91,
+   "price": 104.04
+  },
+  {
+   "ticker": "REAL",
+   "name": "The RealReal, Inc.",
+   "rs": 91,
+   "price": 13.49
+  },
+  {
+   "ticker": "HURN",
+   "name": "Huron Consulting Group Inc.",
+   "rs": 91,
+   "price": 180.9
+  },
+  {
+   "ticker": "PRGO",
+   "name": "Perrigo Company plc",
+   "rs": 91,
+   "price": 16.51
+  },
+  {
+   "ticker": "PACS",
+   "name": "PACS Group, Inc.",
+   "rs": 91,
+   "price": 51.58
+  },
+  {
+   "ticker": "TGLS",
+   "name": "Tecnoglass Holdings Inc.",
+   "rs": 91,
+   "price": 55.05
+  },
+  {
+   "ticker": "ENR",
+   "name": "Energizer Holdings, Inc.",
+   "rs": 91,
+   "price": 27.12
+  },
+  {
+   "ticker": "PLTR",
+   "name": "Palantir Technologies Inc.",
+   "rs": 90,
+   "price": 208.53
+  },
+  {
+   "ticker": "SHOP",
+   "name": "Shopify Inc.",
+   "rs": 90,
+   "price": 177.28
+  },
+  {
+   "ticker": "DIS",
+   "name": "The Walt Disney Company",
+   "rs": 90,
+   "price": 135.5
+  },
+  {
+   "ticker": "ARGX",
+   "name": "argenx SE",
+   "rs": 90,
+   "price": 1154.35
+  },
+  {
+   "ticker": "NDAQ",
+   "name": "Nasdaq, Inc.",
+   "rs": 90,
+   "price": 115.51
+  },
+  {
+   "ticker": "TRGP",
+   "name": "Targa Resources Corp.",
+   "rs": 90,
+   "price": 320.14
+  },
+  {
+   "ticker": "TLN",
+   "name": "Talen Energy Corporation",
+   "rs": 90,
+   "price": 445.02
+  },
+  {
+   "ticker": "BDX",
+   "name": "Becton, Dickinson and Company",
+   "rs": 90,
+   "price": 214.39
+  },
+  {
+   "ticker": "DLTR",
+   "name": "Dollar Tree, Inc.",
+   "rs": 90,
+   "price": 151.14
+  },
+  {
+   "ticker": "DGX",
+   "name": "Quest Diagnostics Incorporated",
+   "rs": 90,
+   "price": 273.31
+  },
+  {
+   "ticker": "AHR",
+   "name": "American Healthcare REIT, Inc.",
+   "rs": 90,
+   "price": 65.61
+  },
+  {
+   "ticker": "EAT",
+   "name": "Brinker International, Inc.",
+   "rs": 90,
+   "price": 221.37
+  },
+  {
+   "ticker": "DUOL",
+   "name": "Duolingo, Inc.",
+   "rs": 90,
+   "price": 170.09
+  },
+  {
+   "ticker": "PTGX",
+   "name": "Protagonist Therapeutics, Inc.",
+   "rs": 90,
+   "price": 150.21
+  },
+  {
+   "ticker": "TFX",
+   "name": "Teleflex Incorporated",
+   "rs": 90,
+   "price": 161.18
+  },
+  {
+   "ticker": "ZIM",
+   "name": "ZIM Integrated Shipping Services Ltd.",
+   "rs": 90,
+   "price": 33.87
+  },
+  {
+   "ticker": "SLDE",
+   "name": "Slide Insurance Holdings, Inc.",
+   "rs": 90,
+   "price": 26.55
+  },
+  {
+   "ticker": "TDOC",
+   "name": "Teladoc Health, Inc.",
+   "rs": 90,
+   "price": 8.19
+  },
+  {
+   "ticker": "V",
+   "name": "Visa Inc.",
+   "rs": 89,
+   "price": 446.89
+  },
+  {
+   "ticker": "LNG",
+   "name": "Cheniere Energy, Inc.",
+   "rs": 89,
+   "price": 318.12
+  },
+  {
+   "ticker": "ABNB",
+   "name": "Airbnb, Inc.",
+   "rs": 89,
+   "price": 182.12
+  },
+  {
+   "ticker": "CAH",
+   "name": "Cardinal Health, Inc.",
+   "rs": 89,
+   "price": 282.1
+  },
+  {
+   "ticker": "WAT",
+   "name": "Waters Corporation",
+   "rs": 89,
+   "price": 485.47
+  },
+  {
+   "ticker": "IDXX",
+   "name": "IDEXX Laboratories, Inc.",
+   "rs": 89,
+   "price": 729.25
+  },
+  {
+   "ticker": "A",
+   "name": "Agilent Technologies, Inc.",
+   "rs": 89,
+   "price": 185.13
+  },
+  {
+   "ticker": "CACI",
+   "name": "CACI International Inc",
+   "rs": 89,
+   "price": 711.37
+  },
+  {
+   "ticker": "ARMK",
+   "name": "Aramark",
+   "rs": 89,
+   "price": 60.94
+  },
+  {
+   "ticker": "BAX",
+   "name": "Baxter International Inc.",
+   "rs": 89,
+   "price": 25.89
+  },
+  {
+   "ticker": "KNTK",
+   "name": "Kinetik Holdings Inc.",
+   "rs": 89,
+   "price": 59.69
+  },
+  {
+   "ticker": "BCO",
+   "name": "The Brink's Company",
+   "rs": 89,
+   "price": 133.67
+  },
+  {
+   "ticker": "PK",
+   "name": "Park Hotels & Resorts Inc.",
+   "rs": 89,
+   "price": 16.73
+  },
+  {
+   "ticker": "CXW",
+   "name": "CoreCivic, Inc.",
+   "rs": 89,
+   "price": 32.45
+  },
+  {
+   "ticker": "UNFI",
+   "name": "United Natural Foods, Inc.",
+   "rs": 89,
+   "price": 54.05
+  },
+  {
+   "ticker": "ARQT",
+   "name": "Arcutis Biotherapeutics, Inc.",
+   "rs": 89,
+   "price": 33.02
+  },
+  {
+   "ticker": "PVLA",
+   "name": "Palvella Therapeutics, Inc.",
+   "rs": 89,
+   "price": 162.07
+  },
+  {
+   "ticker": "UFPT",
+   "name": "UFP Technologies, Inc.",
+   "rs": 89,
+   "price": 323.38
+  },
+  {
+   "ticker": "FWONA",
+   "name": "Formula One Group",
+   "rs": 89,
+   "price": 108.33
+  },
+  {
+   "ticker": "MA",
+   "name": "Mastercard Incorporated",
+   "rs": 88,
+   "price": 683.18
+  },
+  {
+   "ticker": "AMGN",
+   "name": "Amgen Inc.",
+   "rs": 88,
+   "price": 476.59
+  },
+  {
+   "ticker": "TMO",
+   "name": "Thermo Fisher Scientific Inc.",
+   "rs": 88,
+   "price": 729.65
+  },
+  {
+   "ticker": "SPOT",
+   "name": "Spotify Technology S.A.",
+   "rs": 88,
+   "price": 624.92
+  },
+  {
+   "ticker": "CTAS",
+   "name": "Cintas Corporation",
+   "rs": 88,
+   "price": 231.82
+  },
+  {
+   "ticker": "IQV",
+   "name": "IQVIA Holdings Inc.",
+   "rs": 88,
+   "price": 276.31
+  },
+  {
+   "ticker": "DRI",
+   "name": "Darden Restaurants, Inc.",
+   "rs": 88,
+   "price": 247.38
+  },
+  {
+   "ticker": "VLTO",
+   "name": "Veralto Corporation",
+   "rs": 88,
+   "price": 117.92
+  },
+  {
+   "ticker": "COKE",
+   "name": "Coca-Cola Consolidated, Inc.",
+   "rs": 88,
+   "price": 232.82
+  },
+  {
+   "ticker": "G",
+   "name": "Genpact Limited",
+   "rs": 88,
+   "price": 43.37
+  },
+  {
+   "ticker": "R",
+   "name": "Ryder System, Inc.",
+   "rs": 88,
+   "price": 278.16
+  },
+  {
+   "ticker": "MSGK",
+   "name": "MSG Knickerbockers Corp.",
+   "rs": 88,
+   "price": 333.78
+  },
+  {
+   "ticker": "RELX",
+   "name": "RELX PLC",
+   "rs": 88,
+   "price": 42.96
+  },
+  {
+   "ticker": "NWL",
+   "name": "Newell Brands Inc.",
+   "rs": 88,
+   "price": 5.72
+  },
+  {
+   "ticker": "SONO",
+   "name": "Sonos, Inc.",
+   "rs": 88,
+   "price": 20.05
+  },
+  {
+   "ticker": "BATRK",
+   "name": "Atlanta Braves Holdings, Inc.",
+   "rs": 88,
+   "price": 59.68
+  },
+  {
+   "ticker": "PLUS",
+   "name": "ePlus inc.",
+   "rs": 88,
+   "price": 107.89
+  },
+  {
+   "ticker": "TXN",
+   "name": "Texas Instruments Incorporated",
+   "rs": 87,
+   "price": 292.01
+  },
+  {
+   "ticker": "URI",
+   "name": "United Rentals, Inc.",
+   "rs": 87,
+   "price": 1131.71
+  },
+  {
+   "ticker": "MRSH",
+   "name": "Marsh & McLennan Companies, Inc.",
+   "rs": 87,
+   "price": 215.53
+  },
+  {
+   "ticker": "AJG",
+   "name": "Arthur J. Gallagher & Co.",
+   "rs": 87,
+   "price": 288.36
+  },
+  {
+   "ticker": "AER",
+   "name": "AerCap Holdings N.V.",
+   "rs": 87,
+   "price": 176.94
+  },
+  {
+   "ticker": "IOT",
+   "name": "Samsara Inc.",
+   "rs": 87,
+   "price": 43.5
+  },
+  {
+   "ticker": "EXPD",
+   "name": "Expeditors International of Washington, Inc.",
+   "rs": 87,
+   "price": 204.52
+  },
+  {
+   "ticker": "BBIO",
+   "name": "BridgeBio Pharma, Inc.",
+   "rs": 87,
+   "price": 87.26
+  },
+  {
+   "ticker": "TAK",
+   "name": "Takeda Pharmaceutical Company Limited",
+   "rs": 87,
+   "price": 21.58
+  },
+  {
+   "ticker": "WMG",
+   "name": "Warner Music Group Corp.",
+   "rs": 87,
+   "price": 33.82
+  },
+  {
+   "ticker": "OUT",
+   "name": "OUTFRONT Media Inc.",
+   "rs": 87,
+   "price": 34.38
+  },
+  {
+   "ticker": "CPA",
+   "name": "Copa Holdings, S.A.",
+   "rs": 87,
+   "price": 158.79
+  },
+  {
+   "ticker": "HNI",
+   "name": "HNI Corporation",
+   "rs": 87,
+   "price": 50.91
+  },
+  {
+   "ticker": "TAC",
+   "name": "TransAlta Corporation",
+   "rs": 87,
+   "price": 15.53
+  },
+  {
+   "ticker": "SMA",
+   "name": "SmartStop Self Storage REIT, Inc.",
+   "rs": 87,
+   "price": 39.6
+  },
+  {
+   "ticker": "PAY",
+   "name": "Paymentus Holdings, Inc.",
+   "rs": 87,
+   "price": 34.62
+  },
+  {
+   "ticker": "PLGO",
+   "name": "Pelagos Insurance Capital Limit",
+   "rs": 87,
+   "price": 27.15
+  },
+  {
+   "ticker": "COP",
+   "name": "ConocoPhillips",
+   "rs": 86,
+   "price": 139.56
+  },
+  {
+   "ticker": "WELL",
+   "name": "Welltower Inc.",
+   "rs": 86,
+   "price": 263.08
+  },
+  {
+   "ticker": "EW",
+   "name": "Edwards Lifesciences Corporation",
+   "rs": 86,
+   "price": 105.3
+  },
+  {
+   "ticker": "GWW",
+   "name": "W.W. Grainger, Inc.",
+   "rs": 86,
+   "price": 1433.09
+  },
+  {
+   "ticker": "TYL",
+   "name": "Tyler Technologies, Inc.",
+   "rs": 86,
+   "price": 415.19
+  },
+  {
+   "ticker": "FWONK",
+   "name": "Formula One Group",
+   "rs": 86,
+   "price": 112.48
+  },
+  {
+   "ticker": "USFD",
+   "name": "US Foods Holding Corp.",
+   "rs": 86,
+   "price": 110.79
+  },
+  {
+   "ticker": "WTW",
+   "name": "Willis Towers Watson Public Limited Company",
+   "rs": 86,
+   "price": 357.67
+  },
+  {
+   "ticker": "CCC",
+   "name": "CCC Intelligent Solutions Holdings Inc.",
+   "rs": 86,
+   "price": 7.75
+  },
+  {
+   "ticker": "RYAN",
+   "name": "Ryan Specialty Holdings, Inc.",
+   "rs": 86,
+   "price": 47.45
+  },
+  {
+   "ticker": "FRHC",
+   "name": "Freedom Holdings Corp.",
+   "rs": 86,
+   "price": 178.32
+  },
+  {
+   "ticker": "PBA",
+   "name": "Pembina Pipeline Corporation",
+   "rs": 86,
+   "price": 53.15
+  },
+  {
+   "ticker": "SIGI",
+   "name": "Selective Insurance Group, Inc.",
+   "rs": 86,
+   "price": 103.65
+  },
+  {
+   "ticker": "CALY",
+   "name": "Callaway Golf Company",
+   "rs": 86,
+   "price": 17.17
+  },
+  {
+   "ticker": "ABM",
+   "name": "ABM Industries Incorporated",
+   "rs": 86,
+   "price": 53.89
+  },
+  {
+   "ticker": "JOYY",
+   "name": "JOYY Inc.",
+   "rs": 86,
+   "price": 84.79
+  },
+  {
+   "ticker": "HMC",
+   "name": "Honda Motor Co., Ltd.",
+   "rs": 86,
+   "price": 34.97
+  },
+  {
+   "ticker": "ABBV",
+   "name": "AbbVie Inc.",
+   "rs": 85,
+   "price": 295.04
+  },
+  {
+   "ticker": "ALL",
+   "name": "The Allstate Corporation",
+   "rs": 85,
+   "price": 264.74
+  },
+  {
+   "ticker": "FOXA",
+   "name": "Fox Corporation",
+   "rs": 85,
+   "price": 74.25
+  },
+  {
+   "ticker": "VIK",
+   "name": "Viking Holdings Ltd",
+   "rs": 85,
+   "price": 95.34
+  },
+  {
+   "ticker": "OMC",
+   "name": "Omnicom Group Inc.",
+   "rs": 85,
+   "price": 91.1
+  },
+  {
+   "ticker": "CCEP",
+   "name": "Coca-Cola Europacific Partners PLC",
+   "rs": 85,
+   "price": 116.91
+  },
+  {
+   "ticker": "KNSL",
+   "name": "Kinsale Capital Group, Inc.",
+   "rs": 85,
+   "price": 408.98
+  },
+  {
+   "ticker": "FOX",
+   "name": "Fox Corporation",
+   "rs": 85,
+   "price": 66.26
+  },
+  {
+   "ticker": "LOAR",
+   "name": "Loar Holdings Inc.",
+   "rs": 85,
+   "price": 78.76
+  },
+  {
+   "ticker": "PAG",
+   "name": "Penske Automotive Group, Inc.",
+   "rs": 85,
+   "price": 214.2
+  },
+  {
+   "ticker": "GSAT",
+   "name": "Globalstar, Inc.",
+   "rs": 85,
+   "price": 87.69
+  },
+  {
+   "ticker": "AXTA",
+   "name": "Axalta Coating Systems Ltd.",
+   "rs": 85,
+   "price": 37.86
+  },
+  {
+   "ticker": "STNG",
+   "name": "Scorpio Tankers Inc.",
+   "rs": 85,
+   "price": 84.79
+  },
+  {
+   "ticker": "LLYVK",
+   "name": "Liberty Live Holdings, Inc.",
+   "rs": 85,
+   "price": 114.7
+  },
+  {
+   "ticker": "PRVA",
+   "name": "Privia Health Group, Inc.",
+   "rs": 85,
+   "price": 26.18
+  },
+  {
+   "ticker": "LION",
+   "name": "Lionsgate Studios Corp.",
+   "rs": 85,
+   "price": 13.26
+  },
+  {
+   "ticker": "BH.A",
+   "name": "Biglari Holdings Inc.",
+   "rs": 85,
+   "price": 2150.48
+  },
+  {
+   "ticker": "GRND",
+   "name": "Grindr Inc.",
+   "rs": 85,
+   "price": 17.28
+  },
+  {
+   "ticker": "TX",
+   "name": "Ternium S.A. Ternium S.A. American Depositary Shares (each representing ten shares, USD1.00 par value)",
+   "rs": 85,
+   "price": 53.19
+  },
+  {
+   "ticker": "LYV",
+   "name": "Live Nation Entertainment, Inc.",
+   "rs": 84,
+   "price": 194.38
+  },
+  {
+   "ticker": "MMM",
+   "name": "3M Company",
+   "rs": 84,
+   "price": 190.66
+  },
+  {
+   "ticker": "MSCI",
+   "name": "MSCI Inc.",
+   "rs": 84,
+   "price": 653.53
+  },
+  {
+   "ticker": "BR",
+   "name": "Broadridge Financial Solutions, Inc.",
+   "rs": 84,
+   "price": 198.06
+  },
+  {
+   "ticker": "ITT",
+   "name": "ITT Inc.",
+   "rs": 84,
+   "price": 229.17
+  },
+  {
+   "ticker": "MTCH",
+   "name": "Match Group, Inc.",
+   "rs": 84,
+   "price": 42.38
+  },
+  {
+   "ticker": "PFGC",
+   "name": "Performance Food Group Company",
+   "rs": 84,
+   "price": 112.19
+  },
+  {
+   "ticker": "ALH",
+   "name": "Alliance Laundry Holdings Inc.",
+   "rs": 84,
+   "price": 26.13
+  },
+  {
+   "ticker": "BWIN",
+   "name": "The Baldwin Insurance Group, Inc.",
+   "rs": 84,
+   "price": 32.35
+  },
+  {
+   "ticker": "GIB",
+   "name": "CGI Inc.",
+   "rs": 84,
+   "price": 86.24
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon.com, Inc.",
+   "rs": 83,
+   "price": 273.99
+  },
+  {
+   "ticker": "VRSK",
+   "name": "Verisk Analytics, Inc.",
+   "rs": 83,
+   "price": 214.82
+  },
+  {
+   "ticker": "ZBH",
+   "name": "Zimmer Biomet Holdings, Inc.",
+   "rs": 83,
+   "price": 105.34
+  },
+  {
+   "ticker": "SONY",
+   "name": "Sony Group Corporation",
+   "rs": 83,
+   "price": 26.4
+  },
+  {
+   "ticker": "RGEN",
+   "name": "Repligen Corporation",
+   "rs": 83,
+   "price": 180.18
+  },
+  {
+   "ticker": "COLD",
+   "name": "Americold Realty Trust, Inc.",
+   "rs": 83,
+   "price": 16.11
+  },
+  {
+   "ticker": "BEKE",
+   "name": "KE Holdings Inc.",
+   "rs": 83,
+   "price": 18.54
+  },
+  {
+   "ticker": "CR",
+   "name": "Crane Company",
+   "rs": 83,
+   "price": 230.5
+  },
+  {
+   "ticker": "CVCO",
+   "name": "Cavco Industries, Inc.",
+   "rs": 83,
+   "price": 656.43
+  },
+  {
+   "ticker": "TNL",
+   "name": "Travel + Leisure Co.",
+   "rs": 83,
+   "price": 80.87
+  },
+  {
+   "ticker": "HRI",
+   "name": "Herc Holdings Inc.",
+   "rs": 83,
+   "price": 150.37
+  },
+  {
+   "ticker": "NATL",
+   "name": "NCR Atleos Corporation",
+   "rs": 83,
+   "price": 50.96
+  },
+  {
+   "ticker": "CVX",
+   "name": "Chevron Corporation",
+   "rs": 82,
+   "price": 215.13
+  },
+  {
+   "ticker": "MO",
+   "name": "Altria Group, Inc.",
+   "rs": 82,
+   "price": 77.78
+  },
+  {
+   "ticker": "EMR",
+   "name": "Emerson Electric Co.",
+   "rs": 82,
+   "price": 164.95
+  },
+  {
+   "ticker": "SHEL",
+   "name": "Shell plc",
+   "rs": 82,
+   "price": 99.25
+  },
+  {
+   "ticker": "GRMN",
+   "name": "Garmin Ltd.",
+   "rs": 82,
+   "price": 285.73
+  },
+  {
+   "ticker": "MEDP",
+   "name": "Medpace Holdings, Inc.",
+   "rs": 82,
+   "price": 646.88
+  },
+  {
+   "ticker": "CCK",
+   "name": "Crown Holdings, Inc.",
+   "rs": 82,
+   "price": 122.27
+  },
+  {
+   "ticker": "PAYO",
+   "name": "Payoneer Global Inc.",
+   "rs": 82,
+   "price": 7.22
+  },
+  {
+   "ticker": "IBM",
+   "name": "International Business Machines Corporation",
+   "rs": 81,
+   "price": 284.51
+  },
+  {
+   "ticker": "SPGI",
+   "name": "S&P Global Inc.",
+   "rs": 81,
+   "price": 471.05
+  },
+  {
+   "ticker": "TKO",
+   "name": "TKO Group Holdings, Inc.",
+   "rs": 81,
+   "price": 222.17
+  },
+  {
+   "ticker": "GEHC",
+   "name": "GE HealthCare Technologies Inc.",
+   "rs": 81,
+   "price": 79.96
+  },
+  {
+   "ticker": "JLL",
+   "name": "Jones Lang LaSalle Incorporated",
+   "rs": 81,
+   "price": 360.9
+  },
+  {
+   "ticker": "SLAB",
+   "name": "Silicon Laboratories Inc.",
+   "rs": 81,
+   "price": 223.3
+  },
+  {
+   "ticker": "HQY",
+   "name": "HealthEquity, Inc.",
+   "rs": 81,
+   "price": 101.32
+  },
+  {
+   "ticker": "LTC",
+   "name": "LTC Properties, Inc.",
+   "rs": 81,
+   "price": 44.9
+  },
+  {
+   "ticker": "DHR",
+   "name": "Danaher Corporation",
+   "rs": 80,
+   "price": 239.68
+  },
+  {
+   "ticker": "PAYX",
+   "name": "Paychex, Inc.",
+   "rs": 80,
+   "price": 114.23
+  },
+  {
+   "ticker": "DT",
+   "name": "Dynatrace, Inc.",
+   "rs": 80,
+   "price": 53.26
+  },
+  {
+   "ticker": "NBIX",
+   "name": "Neurocrine Biosciences, Inc.",
+   "rs": 80,
+   "price": 163.25
+  },
+  {
+   "ticker": "CP",
+   "name": "Canadian Pacific Kansas City Limited",
+   "rs": 80,
+   "price": 93.33
+  },
+  {
+   "ticker": "CWST",
+   "name": "Casella Waste Systems, Inc.",
+   "rs": 80,
+   "price": 98.19
+  },
+  {
+   "ticker": "CUZ",
+   "name": "Cousins Properties Incorporated",
+   "rs": 80,
+   "price": 29.95
+  },
+  {
+   "ticker": "SPNT",
+   "name": "SiriusPoint Ltd.",
+   "rs": 80,
+   "price": 26.71
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms, Inc.",
+   "rs": 79,
+   "price": 722.07
+  },
+  {
+   "ticker": "CCL",
+   "name": "Carnival Corporation Ltd.",
+   "rs": 79,
+   "price": 29.85
+  },
+  {
+   "ticker": "TOST",
+   "name": "Toast, Inc.",
+   "rs": 79,
+   "price": 33.68
+  },
+  {
+   "ticker": "BRO",
+   "name": "Brown & Brown, Inc.",
+   "rs": 79,
+   "price": 74.23
+  },
+  {
+   "ticker": "NDSN",
+   "name": "Nordson Corporation",
+   "rs": 79,
+   "price": 325.11
+  },
+  {
+   "ticker": "VVV",
+   "name": "Valvoline Inc.",
+   "rs": 79,
+   "price": 36.4
+  },
+  {
+   "ticker": "SOLV",
+   "name": "Solventum Corporation",
+   "rs": 79,
+   "price": 89.08
+  },
+  {
+   "ticker": "PAA",
+   "name": "Plains All American Pipeline, L.P.",
+   "rs": 79,
+   "price": 24.66
+  },
+  {
+   "ticker": "WAY",
+   "name": "Waystar Holding Corp.",
+   "rs": 79,
+   "price": 27.99
+  },
+  {
+   "ticker": "CMG",
+   "name": "Chipotle Mexican Grill, Inc.",
+   "rs": 78,
+   "price": 37.26
+  },
+  {
+   "ticker": "WAB",
+   "name": "Westinghouse Air Brake Technologies Corporation",
+   "rs": 78,
+   "price": 289.93
+  },
+  {
+   "ticker": "IEX",
+   "name": "IDEX Corporation",
+   "rs": 78,
+   "price": 231.72
+  },
+  {
+   "ticker": "SSNC",
+   "name": "SS&C Technologies Holdings, Inc.",
+   "rs": 77,
+   "price": 81.83
+  },
+  {
+   "ticker": "HEI",
+   "name": "HEICO Corporation",
+   "rs": 77,
+   "price": 345.62
+  },
+  {
+   "ticker": "SKY",
+   "name": "Champion Homes, Inc.",
+   "rs": 77,
+   "price": 92.87
+  },
+  {
+   "ticker": "RACE",
+   "name": "Ferrari N.V.",
+   "rs": 76,
+   "price": 411.94
+  },
+  {
+   "ticker": "BMRN",
+   "name": "BioMarin Pharmaceutical Inc.",
+   "rs": 76,
+   "price": 64.22
+  },
+  {
+   "ticker": "BMI",
+   "name": "Badger Meter, Inc.",
+   "rs": 76,
+   "price": 158.72
+  },
+  {
+   "ticker": "DORM",
+   "name": "Dorman Products, Inc.",
+   "rs": 75,
+   "price": 132.35
+  },
+  {
+   "ticker": "TARS",
+   "name": "Tarsus Pharmaceuticals, Inc.",
+   "rs": 71,
+   "price": 76.37
+  }
+ ]
+}

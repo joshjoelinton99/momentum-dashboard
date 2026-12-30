@@ -7,7 +7,7 @@
  "price_start": "1997-01-01",
  "note": "Same price, dollar-volume, trend-template, and relative-strength rules as the live screen. Market cap is today's cap scaled by the split-adjusted price, so share-count changes are missed. Delisted stocks are not in the history, and relative strength is ranked among names that are still listed. The 10-day and 21-day lines are averages of the daily count. Each new session from the daily run replaces that day with the live count.",
  "first_date": "1997-12-31",
- "last_date": "2026-12-28",
+ "last_date": "2026-12-29",
  "anchor_check": {
   "date": "2026-12-18",
   "backfill": {
@@ -72954,7 +72954,17 @@
    "dv100": 172,
    "rs70_dv50": 243,
    "rs70_dv100": 180
+  },
+  {
+   "date": "2026-12-29",
+   "source": "live",
+   "rs80": 317,
+   "rs70": 337,
+   "dv50": 227,
+   "dv100": 170,
+   "rs70_dv50": 242,
+   "rs70_dv100": 182
   }
  ],
- "sessions": 7291
+ "sessions": 7292
 }

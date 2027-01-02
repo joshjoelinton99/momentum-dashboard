@@ -49,7 +49,7 @@ rank,ticker,name,price,pct_from_52w_high,pct_above_52w_low,rs,avg_dollar_volume_
 48,SAIL,"SailPoint, Inc.",29.45,-3.9,185.9,96,219304467,16943223808,Leading,11.4,Above,kept
 49,ANF,Abercrombie & Fitch Co.,185.14,-6.3,165.7,96,198175012,7724025856,Leading,2.4,Pulling back,kept
 50,ALKS,Alkermes plc,65.03,-7.0,140.9,96,155896119,10927870976,Leading,6.6,Above,kept
-51,ZETA,Zeta Global Holdings Corp.,36.48,-7.3,154.0,96,147326794,9592252416,Leading,1.4,Pulling back,kept
+51,ZETA,Zeta Global Holdings Corp.,36.48,-7.3,154.0,96,147326794,9692136448,Leading,1.4,Pulling back,kept
 52,CVLT,"Commvault Systems, Inc.",200.12,-1.5,178.9,96,134544536,8187427840,Leading,11.6,Above,kept
 53,RXO,"RXO, Inc.",30.04,-0.6,168.7,96,98793050,4956280832,Leading,2.0,Pulling back,kept
 54,NSIT,"Insight Enterprises, Inc.",172.43,-5.3,171.0,96,87785140,4967787520,Leading,1.9,Pulling back,kept
@@ -219,7 +219,7 @@ rank,ticker,name,price,pct_from_52w_high,pct_above_52w_low,rs,avg_dollar_volume_
 218,SIGI,"Selective Insurance Group, Inc.",102.44,-3.4,40.8,86,41440047,6043573760,Leading,0.5,Pulling back,kept
 219,BWIN,"The Baldwin Insurance Group, Inc.",32.47,-0.7,104.5,86,39694278,4590327296,Leading,0.6,Pulling back,kept
 220,CPA,"Copa Holdings, S.A.",156.44,-3.4,45.6,86,35859783,6386103296,Leading,1.2,Pulling back,kept
-221,BH.A,Biglari Holdings Inc.,2197.4,-12.6,77.5,86,32635071,1450747648,Leading,4.7,Above,kept
+221,BH.A,Biglari Holdings Inc.,2197.4,-12.6,77.5,86,32635291,1450747648,Leading,4.7,Above,kept
 222,HNI,HNI Corporation,49.3,-6.6,70.4,86,31647275,3563074560,Leading,-1.1,Below,kept
 223,TAC,TransAlta Corporation,15.29,-2.5,34.4,86,30239708,4836227072,Leading,3.0,Pulling back,kept
 224,JOYY,JOYY Inc.,82.44,-6.1,52.0,86,28003939,3924217344,Leading,-0.5,Below,kept
@@ -251,7 +251,7 @@ rank,ticker,name,price,pct_from_52w_high,pct_above_52w_low,rs,avg_dollar_volume_
 250,AMZN,"Amazon.com, Inc.",270.02,-6.0,37.8,83,9212137826,2919763279872,Leading,1.9,Pulling back,kept
 251,LYV,"Live Nation Entertainment, Inc.",186.73,-5.7,36.9,83,533621403,44011614208,Leading,-2.3,Below,kept
 252,VRSK,"Verisk Analytics, Inc.",213.49,-5.7,36.9,83,379765885,27387867136,Leading,1.8,Pulling back,kept
-253,SHEL,Shell plc,99.26,-9.2,44.6,83,367481156,277471297536,Leading,2.5,Pulling back,kept
+253,SHEL,Shell plc,99.26,-9.2,44.6,83,367483171,277368012800,Leading,2.5,Pulling back,kept
 254,MEDP,"Medpace Holdings, Inc.",646.32,-6.9,73.3,83,128194410,18078660608,Leading,1.7,Pulling back,kept
 255,SLAB,Silicon Laboratories Inc.,222.7,-1.5,71.3,83,95526969,7434672128,Mediocre,-0.5,Below,kept
 256,KNSL,"Kinsale Capital Group, Inc.",405.23,-4.0,41.1,83,76699205,9121704960,Leading,0.4,Pulling back,kept
